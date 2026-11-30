@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cinema Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo" aria-hidden="true"></span>Cinema Studio</div>
+      <p class="tagline">Nhập yêu cầu, giao cho agent trên máy này và xem video ngay khi render xong.</p>
+    </header>
+
+    <main class="layout">
+      <div class="column">
+        <section class="panel" aria-labelledby="composer-title">
+          <h2 id="composer-title">Yêu cầu video</h2>
+          <form id="job-form" novalidate>
+            <fieldset class="agents">
+              <legend>Agent thực hiện</legend>
+              <div id="agent-list" class="agent-list" role="radiogroup" aria-label="Agent">
+                <p class="muted">Đang dò các CLI trên máy…</p>
+              </div>
+              <button type="button" id="refresh-agents" class="link">Dò lại</button>
+            </fieldset>
+
+            <label for="prompt" class="field-label">Prompt</label>
+            <textarea
+              id="prompt"
+              name="prompt"
+              rows="9"
+              required
+              placeholder="Ví dụ: Làm phim tài liệu tiếng Anh 60 giây giải thích vì sao có thuỷ triều."
+            ></textarea>
+            <div id="examples" class="examples" aria-label="Prompt mẫu"></div>
+
+            <details class="options">
+              <summary>Tuỳ chọn</summary>
+              <label for="model" class="field-label">Model (tuỳ chọn)</label>
+              <input id="model" name="model" autocomplete="off" spellcheck="false" placeholder="Để trống để dùng model mặc định của CLI" />
+              <label class="check">
+                <input type="checkbox" id="full-access" checked />
+                <span>Toàn quyền chạy lệnh: bỏ sandbox của Codex, <code>--yolo</code> cho Copilot, <code>--force</code> cho Cursor. Cần để agent tự chạy render.</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" id="auto-approve" checked />
+                <span>Tự duyệt preview và render bản cuối. Bỏ chọn để agent chỉ render một đoạn preview ngắn.</span>
+              </label>
+            </details>
+
+            <div class="actions">
+              <button type="submit" id="run" class="primary">Chạy</button>
+              <button type="button" id="cancel" class="danger" hidden>Dừng</button>
+              <span class="hint">Ctrl + Enter</span>
+            </div>
+            <p id="form-error" class="error" role="alert" hidden></p>
+          </form>
+        </section>
+
+        <section class="panel" aria-labelledby="history-title">
+          <div class="panel-head">
+            <h2 id="history-title">Lịch sử chạy</h2>
+          </div>
+          <ul id="job-list" class="item-list"></ul>
+        </section>
+
+        <section class="panel" aria-labelledby="library-title">
+          <div class="panel-head">
+            <h2 id="library-title">Thư viện video</h2>
+            <button type="button" id="refresh-videos" class="link">Làm mới</button>
+          </div>
+          <ul id="video-list" class="item-list"></ul>
+        </section>
+      </div>
+
+      <div class="column wide">
+        <section class="panel" aria-labelledby="preview-title">
+          <div class="panel-head">
+            <h2 id="preview-title">Xem trước</h2>
+            <span id="preview-name" class="muted ellipsis"></span>
+            <a id="download" class="button small" hidden>Tải xuống</a>
+          </div>
+          <div class="player">
+            <video id="player" controls preload="metadata" playsinline hidden></video>
+            <p id="player-empty" class="player-empty">Video sẽ hiện ở đây khi agent render xong.</p>
+          </div>
+          <div id="job-videos" class="chips" aria-label="Video của lượt chạy này"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="run-title">
+          <div class="panel-head">
+            <h2 id="run-title">Tiến trình</h2>
+            <span id="status" class="badge" aria-live="polite">Chưa chạy</span>
+            <span id="elapsed" class="muted"></span>
+            <label class="check inline"><input type="checkbox" id="autoscroll" checked /> Tự cuộn</label>
+          </div>
+          <p id="job-prompt" class="job-prompt" hidden></p>
+          <div id="log" class="log" tabindex="0" aria-label="Nhật ký agent"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

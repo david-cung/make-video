@@ -65,6 +65,16 @@ The English film uses [the Titanic storyboard](storyboards/titanic-en.json), [re
 
 The narration, shot timing and English SRT are written together in the working directory printed by the render command.
 
+## Prompt UI
+
+`npm run ui` starts a local web app at <http://localhost:4318> (`--port` or `CINEMA_UI_PORT` changes the port). Type a request, choose an agent CLI found on this machine, and press **Chạy**. The UI detects Codex CLI (`codex`), Cursor CLI (`cursor-agent` or `agent`) and GitHub Copilot CLI (`copilot`) on `PATH`; `CODEX_BIN`, `CURSOR_AGENT_BIN` and `COPILOT_BIN` override the paths. Each CLI must already be signed in.
+
+- The server writes the request to `.cache/ui-jobs/<id>/request.md` and starts the agent non-interactively in the repository root: `codex exec`, `cursor-agent -p` or `copilot -p`. The request asks the agent to follow `AGENTS.md`, save the video under `output/` and print `FINAL_VIDEO: <path>`.
+- The agent log streams live. When the run ends, the UI loads the reported video, or otherwise the newest MP4 created in `output/`, into the player. Earlier runs and every video in `output/` stay available for preview and download.
+- **Toàn quyền chạy lệnh** (on by default) disables the Codex sandbox and passes `--yolo` to Copilot and `--force` to Cursor so the agent can run the render pipeline unattended. Turn it off to use the Codex `workspace-write` sandbox and Copilot `--allow-all-tools`; Cursor then rejects shell commands that need approval.
+- **Tự duyệt preview** lets the agent approve its own preview and render the final film. Turn it off to stop after a short preview MP4.
+- Only one run executes at a time, and **Dừng** stops the agent and its child processes. The server listens on `127.0.0.1` only and rejects requests from other hosts or origins. The full log and run metadata stay in `.cache/ui-jobs/<id>/`.
+
 ## Side Street Specials animation studio
 
 The studio has a separate entrypoint under [animation-studio](animation-studio/docs/stack-and-reference.md). It uses reusable SVG actors, frame-based motion, local TTS and Rhubarb dialogue cues. The tabletop release gate measures the hand trajectory before any pilot render. The model-independent authored episode remains the reproducible pilot source.

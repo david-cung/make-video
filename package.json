@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "ui": "node ui/server.mjs",
     "studio": "remotion studio src/index.tsx",
     "typecheck": "tsc --noEmit",
     "create": "node scripts/create-video.mjs",
