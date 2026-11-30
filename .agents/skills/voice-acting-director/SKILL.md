@@ -38,3 +38,7 @@ Do not silently substitute an unavailable voice. Correct casting or fail with th
 ## Integration
 
 Hand off validated episode JSON to `animation-studio/scripts/studio.mjs`. Use `output/animation-timeline.json` and the matching rendered artifact for review.
+
+## Creative pilot acting
+
+Use intention, subtext, emotional transition and reaction time in `animation-studio/creative-v2/story.json`. Run the measured take workflow in its README. Generate alternate takes for the reversal and final callback, preserve Southern phrasing, and place silence at the turn. Score word integrity and artifacts. Verify emotional authenticity through listening rather than giving instruction tags to the speaker. Use measured WAVs for the selected mouth cues.

@@ -1,5 +1,5 @@
 import {parseArgs} from "node:util";
-import {existsSync,mkdirSync,readdirSync,renameSync,rmSync} from "node:fs";
+import {existsSync,linkSync,mkdirSync,readdirSync,renameSync,rmSync} from "node:fs";
 import {join,relative,resolve} from "node:path";
 import {pathToFileURL} from "node:url";
 import {bundle} from "@remotion/bundler";
@@ -14,6 +14,7 @@ const argv=parseArgs({options:{
   episode:{type:"string"},topic:{type:"string"},duration:{type:"string"},language:{type:"string",default:"en"},model:{type:"string",default:"llama3.2:latest"},
   gates:{type:"boolean"},pilot:{type:"boolean"},assets:{type:"boolean"},validate:{type:"boolean"},
   "prepare-only":{type:"boolean"},output:{type:"string"},review:{type:"string"},timeline:{type:"string"},
+  "voice-plan":{type:"string"},"artifact-dir":{type:"string"},
   concurrency:{type:"string",default:"6"},help:{type:"boolean"},
 }});
 const {values:opts}=argv;
@@ -95,12 +96,13 @@ function reviewMarkdown(episode,report,rig){
   ].join("\n");
 }
 
-async function perform(episode,dest,exportFinal=false){
+async function perform(episode,dest,exportFinal=false,voicePlan,artifactDir){
   validateEpisode(episode);
-  const key=hash(JSON.stringify([episode,engineHash()]));
+  if(voicePlan&&existsSync(dest)&&!opts["prepare-only"])throw new Error(`Output already exists: ${dest}`);
+  const key=hash(JSON.stringify([episode,engineHash(),...(voicePlan?[voicePlan]:[])]));
   const work=join(cache,"productions",key);
   console.log(`[PLAN] ${episode.id} · ${episode.duration}s · ${episode.scenes.length} scene(s)`);
-  const timeline=await compile(episode,work);
+  const timeline=await compile(episode,work,voicePlan);
   const {jointAudit}=await authorTools();
   const rig=timeline.scenes.map(scene=>({id:scene.id,...jointAudit(scenePicture(scene))}));
   writeJson(join(work,"rig-audit.json"),rig);
@@ -125,6 +127,12 @@ async function perform(episode,dest,exportFinal=false){
   }
   const mix=mixTimeline(timeline,work);
   if(exportFinal)writeJson(join(output,"audio-cue-sheet.json"),readJson(join(work,"audio-cue-sheet.json")));
+  if(artifactDir){
+    mkdirSync(artifactDir,{recursive:true});
+    writeJson(join(artifactDir,"timeline.json"),timeline);
+    writeJson(join(artifactDir,"rig-audit.json"),rig);
+    writeJson(join(artifactDir,"audio-cue-sheet.json"),readJson(join(work,"audio-cue-sheet.json")));
+  }
   if(opts["prepare-only"])return {work,timeline};
   const segments=[];
   for(const scene of timeline.scenes)segments.push(await sceneVideo(scenePicture(scene)));
@@ -137,7 +145,9 @@ async function perform(episode,dest,exportFinal=false){
       "-map","0:v:0","-map","1:a:0","-c:v","copy","-c:a","aac","-b:a","192k","-t",String(episode.duration),"-movflags","+faststart",temp],
       {timeout:600000});
     const report=inspectRender(temp,timeline,work);
-    renameSync(temp,dest);
+    if(voicePlan)linkSync(temp,dest);
+    else renameSync(temp,dest);
+    if(artifactDir)writeJson(join(artifactDir,"review.json"),report);
     if(exportFinal)atomicWrite(join(output,"quality-review.md"),reviewMarkdown(episode,report,rig));
     console.log("[PASS] "+relative(root,dest)+" · "+shortReport(report));
     return {timeline,report,work,rig};
@@ -146,10 +156,12 @@ async function perform(episode,dest,exportFinal=false){
 
 async function main(){
   if(opts.help){
-    console.log("npm run animation:create -- --gates | --pilot | --assets | --episode FILE | --topic TEXT --duration 60..90 --language en|vi\nAdd --prepare-only, --validate, --concurrency N or --output PATH.");
+    console.log("npm run animation:create -- --gates | --pilot | --assets | --episode FILE | --topic TEXT --duration 60..90 --language en|vi\nAdd --prepare-only, --validate, --concurrency N or --output PATH. Finalized dialogue: --voice-plan FILE --artifact-dir DIR.");
     return;
   }
   if(!Number.isInteger(Number(opts.concurrency))||Number(opts.concurrency)<1)throw new Error("Use a positive render concurrency.");
+  if((opts["voice-plan"]||opts["artifact-dir"])&&!opts.episode)
+    throw new Error("Voice and artifact options require --episode.");
   mkdirSync(output,{recursive:true});
   mkdirSync(cache,{recursive:true});
   if(opts.review){
@@ -189,7 +201,8 @@ async function main(){
   if(opts.validate){validateEpisode(episode);console.log("[PASS] schema and continuity");return;}
   const target=resolve(opts.output??join(output,`${episode.id}.mp4`));
   if(!target.endsWith(".mp4"))throw new Error("Output must end in .mp4");
-  return perform(episode,target,true);
+  const voicePlan=opts["voice-plan"]?readJson(resolve(opts["voice-plan"])):undefined;
+  return perform(episode,target,!voicePlan,voicePlan,opts["artifact-dir"]&&resolve(opts["artifact-dir"]));
 }
 
 try{await main();}catch(error){console.error(error.stack??error);process.exitCode=1;}

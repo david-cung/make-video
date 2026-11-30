@@ -1,0 +1,14 @@
+{
+  "waiting": {"intention": "Đòi biết còn chờ bao lâu", "emotion": "neutral", "transition": "sốt ruột → dò hỏi", "rate": 1.07, "emphasis": "đâu rồi", "reaction": "chỉ về phía quầy"},
+  "counter": {"intention": "Đặt sự thật ngay trước mặt khách", "emotion": "neutral", "transition": "bình thản", "rate": 0.96, "reaction": "chỉ tô"},
+  "app": {"intention": "Chống chế bằng bằng chứng trên app", "emotion": "surprised", "transition": "giật mình → phản đối", "rate": 1.02, "priority": "important", "pauseAfter": "Ủa?", "pauseMs": 170, "reaction": "nhìn điện thoại"},
+  "driver": {"intention": "Bắt khách tự thấy chuyện vô lý", "emotion": "sarcastic", "transition": "đáp gọn → chọc nhẹ", "rate": 1.0, "reaction": "nhún vai"},
+  "cut-off": {"intention": "Nói dở một lời bào chữa", "emotion": "confused", "transition": "bối rối → ngập ngừng", "rate": 1.08, "interrupts": "interrupt", "reaction": "chuẩn bị nói tiếp"},
+  "interrupt": {"intention": "Cướp hai chữ cuối câu", "emotion": "neutral", "transition": "điềm nhiên", "rate": 1.02, "leadFrames": 2, "reaction": "gật đặt tô"},
+  "fee": {"intention": "Đòi giải thích khoản phí", "emotion": "angry", "transition": "sốc → bực", "rate": 1.10, "priority": "important", "emphasis": "tiền giao", "reaction": "nhoài người"},
+  "receipt": {"intention": "Làm như khoản phí hoàn toàn hợp lý", "emotion": "sarcastic", "transition": "đính chính nghiêm túc → chọc", "rate": 1.06, "reaction": "chỉ hóa đơn"},
+  "refund": {"intention": "Thử xin hoàn tiền", "emotion": "confused", "transition": "ngập ngừng → lấy can đảm", "rate": 0.95, "pauseAfter": "Vậy giờ…", "pauseMs": 250, "reaction": "nhún vai"},
+  "punchline": {"intention": "Giả vờ đồng ý trước khi lật nghĩa", "emotion": "sarcastic", "transition": "nhượng bộ → tỉnh bơ", "rate": 1.0, "priority": "punchline", "pauseAfter": "tài xế…", "pauseMs": 440, "emphasis": "tưởng tượng", "reaction": "giữ mắt nhìn thẳng"},
+  "eats": {"intention": "Bỏ cuộc và lo ăn", "emotion": "neutral", "transition": "quê → xuôi", "rate": 1.03, "reaction": "nhìn tô"},
+  "tag": {"intention": "Lặp lại lời chọc khi khách mất cảnh giác", "emotion": "sarcastic", "transition": "tử tế giả vờ → chốt", "rate": 1.02, "reaction": "gật, giữ khóe miệng"}
+}

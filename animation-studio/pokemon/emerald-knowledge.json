@@ -1,0 +1,2363 @@
+{
+  "game": "emerald",
+  "region": "hoenn",
+  "generation": 3,
+  "versionId": 9,
+  "versionGroupId": 6,
+  "species": {
+    "mudkip": {
+      "name": "Mudkip",
+      "dex": 258,
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        "torrent"
+      ],
+      "catchRate": 45,
+      "baseStats": {
+        "hp": 50,
+        "attack": 70,
+        "defense": 50,
+        "speed": 40,
+        "special-attack": 50,
+        "special-defense": 50
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "132",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "growl",
+          "level": 1
+        },
+        {
+          "move": "mud-slap",
+          "level": 6
+        },
+        {
+          "move": "water-gun",
+          "level": 10
+        },
+        {
+          "move": "bide",
+          "level": 15
+        },
+        {
+          "move": "foresight",
+          "level": 19
+        },
+        {
+          "move": "mud-sport",
+          "level": 24
+        },
+        {
+          "move": "take-down",
+          "level": 28
+        },
+        {
+          "move": "whirlpool",
+          "level": 33
+        },
+        {
+          "move": "protect",
+          "level": 37
+        },
+        {
+          "move": "hydro-pump",
+          "level": 42
+        },
+        {
+          "move": "endeavor",
+          "level": 46
+        }
+      ],
+      "versionMoves": [
+        "stomp",
+        "tackle",
+        "body-slam",
+        "take-down",
+        "double-edge",
+        "growl",
+        "water-gun",
+        "hydro-pump",
+        "surf",
+        "ice-beam",
+        "blizzard",
+        "strength",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "defense-curl",
+        "bide",
+        "waterfall",
+        "rest",
+        "substitute",
+        "snore",
+        "curse",
+        "protect",
+        "mud-slap",
+        "foresight",
+        "icy-wind",
+        "endure",
+        "rollout",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "iron-tail",
+        "hidden-power",
+        "rain-dance",
+        "mirror-coat",
+        "rock-smash",
+        "whirlpool",
+        "uproar",
+        "hail",
+        "facade",
+        "endeavor",
+        "refresh",
+        "secret-power",
+        "dive",
+        "mud-sport",
+        "ice-ball",
+        "rock-tomb",
+        "water-pulse"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/mudkip/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "marshtomp": {
+      "name": "Marshtomp",
+      "dex": 259,
+      "types": [
+        "water",
+        "ground"
+      ],
+      "abilities": [
+        "torrent"
+      ],
+      "catchRate": 45,
+      "baseStats": {
+        "hp": 70,
+        "attack": 85,
+        "defense": 70,
+        "speed": 50,
+        "special-attack": 60,
+        "special-defense": 70
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "132",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "growl",
+          "level": 1
+        },
+        {
+          "move": "mud-slap",
+          "level": 1
+        },
+        {
+          "move": "water-gun",
+          "level": 1
+        },
+        {
+          "move": "mud-slap",
+          "level": 6
+        },
+        {
+          "move": "water-gun",
+          "level": 10
+        },
+        {
+          "move": "bide",
+          "level": 15
+        },
+        {
+          "move": "mud-shot",
+          "level": 16
+        },
+        {
+          "move": "foresight",
+          "level": 20
+        },
+        {
+          "move": "mud-sport",
+          "level": 25
+        },
+        {
+          "move": "take-down",
+          "level": 31
+        },
+        {
+          "move": "muddy-water",
+          "level": 37
+        },
+        {
+          "move": "protect",
+          "level": 42
+        },
+        {
+          "move": "earthquake",
+          "level": 46
+        },
+        {
+          "move": "endeavor",
+          "level": 53
+        }
+      ],
+      "versionMoves": [
+        "mega-punch",
+        "ice-punch",
+        "mega-kick",
+        "tackle",
+        "body-slam",
+        "take-down",
+        "double-edge",
+        "growl",
+        "water-gun",
+        "surf",
+        "ice-beam",
+        "blizzard",
+        "counter",
+        "seismic-toss",
+        "strength",
+        "earthquake",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "defense-curl",
+        "bide",
+        "waterfall",
+        "rest",
+        "rock-slide",
+        "substitute",
+        "snore",
+        "protect",
+        "mud-slap",
+        "foresight",
+        "icy-wind",
+        "endure",
+        "rollout",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "dynamic-punch",
+        "iron-tail",
+        "hidden-power",
+        "rain-dance",
+        "rock-smash",
+        "hail",
+        "facade",
+        "endeavor",
+        "secret-power",
+        "dive",
+        "mud-sport",
+        "rock-tomb",
+        "muddy-water",
+        "mud-shot",
+        "water-pulse"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/marshtomp/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "swampert": {
+      "name": "Swampert",
+      "dex": 260,
+      "types": [
+        "water",
+        "ground"
+      ],
+      "abilities": [
+        "torrent"
+      ],
+      "catchRate": 45,
+      "baseStats": {
+        "hp": 100,
+        "attack": 110,
+        "defense": 90,
+        "speed": 60,
+        "special-attack": 85,
+        "special-defense": 90
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "132",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "growl",
+          "level": 1
+        },
+        {
+          "move": "mud-slap",
+          "level": 1
+        },
+        {
+          "move": "water-gun",
+          "level": 1
+        },
+        {
+          "move": "mud-slap",
+          "level": 6
+        },
+        {
+          "move": "water-gun",
+          "level": 10
+        },
+        {
+          "move": "bide",
+          "level": 15
+        },
+        {
+          "move": "mud-shot",
+          "level": 16
+        },
+        {
+          "move": "foresight",
+          "level": 20
+        },
+        {
+          "move": "mud-sport",
+          "level": 25
+        },
+        {
+          "move": "take-down",
+          "level": 31
+        },
+        {
+          "move": "muddy-water",
+          "level": 39
+        },
+        {
+          "move": "protect",
+          "level": 46
+        },
+        {
+          "move": "earthquake",
+          "level": 52
+        },
+        {
+          "move": "endeavor",
+          "level": 61
+        }
+      ],
+      "versionMoves": [
+        "mega-punch",
+        "ice-punch",
+        "mega-kick",
+        "tackle",
+        "body-slam",
+        "take-down",
+        "double-edge",
+        "growl",
+        "roar",
+        "water-gun",
+        "surf",
+        "ice-beam",
+        "blizzard",
+        "hyper-beam",
+        "counter",
+        "seismic-toss",
+        "strength",
+        "earthquake",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "defense-curl",
+        "bide",
+        "waterfall",
+        "rest",
+        "rock-slide",
+        "substitute",
+        "snore",
+        "protect",
+        "mud-slap",
+        "foresight",
+        "icy-wind",
+        "endure",
+        "rollout",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "dynamic-punch",
+        "iron-tail",
+        "hidden-power",
+        "rain-dance",
+        "rock-smash",
+        "hail",
+        "facade",
+        "focus-punch",
+        "brick-break",
+        "endeavor",
+        "secret-power",
+        "dive",
+        "mud-sport",
+        "rock-tomb",
+        "muddy-water",
+        "mud-shot",
+        "water-pulse"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/swampert/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "poochyena": {
+      "name": "Poochyena",
+      "dex": 261,
+      "types": [
+        "dark"
+      ],
+      "abilities": [
+        "run-away"
+      ],
+      "catchRate": 255,
+      "baseStats": {
+        "hp": 35,
+        "attack": 55,
+        "defense": 35,
+        "speed": 35,
+        "special-attack": 30,
+        "special-defense": 30
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "133",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "howl",
+          "level": 5
+        },
+        {
+          "move": "sand-attack",
+          "level": 9
+        },
+        {
+          "move": "bite",
+          "level": 13
+        },
+        {
+          "move": "odor-sleuth",
+          "level": 17
+        },
+        {
+          "move": "roar",
+          "level": 21
+        },
+        {
+          "move": "swagger",
+          "level": 25
+        },
+        {
+          "move": "scary-face",
+          "level": 29
+        },
+        {
+          "move": "take-down",
+          "level": 33
+        },
+        {
+          "move": "taunt",
+          "level": 37
+        },
+        {
+          "move": "crunch",
+          "level": 41
+        },
+        {
+          "move": "thief",
+          "level": 45
+        }
+      ],
+      "versionMoves": [
+        "sand-attack",
+        "tackle",
+        "body-slam",
+        "take-down",
+        "double-edge",
+        "leer",
+        "bite",
+        "roar",
+        "counter",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "rest",
+        "substitute",
+        "thief",
+        "snore",
+        "protect",
+        "scary-face",
+        "mud-slap",
+        "endure",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "iron-tail",
+        "hidden-power",
+        "rain-dance",
+        "sunny-day",
+        "crunch",
+        "psych-up",
+        "shadow-ball",
+        "rock-smash",
+        "torment",
+        "facade",
+        "taunt",
+        "yawn",
+        "snatch",
+        "secret-power",
+        "poison-fang",
+        "astonish",
+        "odor-sleuth",
+        "howl",
+        "covet"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/poochyena/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "mightyena": {
+      "name": "Mightyena",
+      "dex": 262,
+      "types": [
+        "dark"
+      ],
+      "abilities": [
+        "intimidate"
+      ],
+      "catchRate": 127,
+      "baseStats": {
+        "hp": 70,
+        "attack": 90,
+        "defense": 70,
+        "speed": 70,
+        "special-attack": 60,
+        "special-defense": 60
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "133",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "howl",
+          "level": 1
+        },
+        {
+          "move": "sand-attack",
+          "level": 1
+        },
+        {
+          "move": "bite",
+          "level": 1
+        },
+        {
+          "move": "howl",
+          "level": 5
+        },
+        {
+          "move": "sand-attack",
+          "level": 9
+        },
+        {
+          "move": "bite",
+          "level": 13
+        },
+        {
+          "move": "odor-sleuth",
+          "level": 17
+        },
+        {
+          "move": "roar",
+          "level": 22
+        },
+        {
+          "move": "swagger",
+          "level": 27
+        },
+        {
+          "move": "scary-face",
+          "level": 32
+        },
+        {
+          "move": "take-down",
+          "level": 37
+        },
+        {
+          "move": "taunt",
+          "level": 42
+        },
+        {
+          "move": "crunch",
+          "level": 47
+        },
+        {
+          "move": "thief",
+          "level": 52
+        }
+      ],
+      "versionMoves": [
+        "sand-attack",
+        "tackle",
+        "body-slam",
+        "take-down",
+        "double-edge",
+        "bite",
+        "roar",
+        "hyper-beam",
+        "counter",
+        "strength",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "rest",
+        "substitute",
+        "thief",
+        "snore",
+        "protect",
+        "scary-face",
+        "mud-slap",
+        "endure",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "iron-tail",
+        "hidden-power",
+        "rain-dance",
+        "sunny-day",
+        "crunch",
+        "psych-up",
+        "shadow-ball",
+        "rock-smash",
+        "torment",
+        "facade",
+        "taunt",
+        "snatch",
+        "secret-power",
+        "odor-sleuth",
+        "howl"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/mightyena/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "shroomish": {
+      "name": "Shroomish",
+      "dex": 285,
+      "types": [
+        "grass"
+      ],
+      "abilities": [
+        "effect-spore"
+      ],
+      "catchRate": 255,
+      "baseStats": {
+        "hp": 60,
+        "attack": 40,
+        "defense": 60,
+        "speed": 35,
+        "special-attack": 40,
+        "special-defense": 60
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "142",
+      "levelUp": [
+        {
+          "move": "absorb",
+          "level": 1
+        },
+        {
+          "move": "tackle",
+          "level": 4
+        },
+        {
+          "move": "stun-spore",
+          "level": 7
+        },
+        {
+          "move": "leech-seed",
+          "level": 10
+        },
+        {
+          "move": "mega-drain",
+          "level": 16
+        },
+        {
+          "move": "headbutt",
+          "level": 22
+        },
+        {
+          "move": "poison-powder",
+          "level": 28
+        },
+        {
+          "move": "growth",
+          "level": 36
+        },
+        {
+          "move": "giga-drain",
+          "level": 45
+        },
+        {
+          "move": "spore",
+          "level": 54
+        }
+      ],
+      "versionMoves": [
+        "swords-dance",
+        "headbutt",
+        "tackle",
+        "body-slam",
+        "double-edge",
+        "absorb",
+        "mega-drain",
+        "leech-seed",
+        "growth",
+        "solar-beam",
+        "poison-powder",
+        "stun-spore",
+        "toxic",
+        "mimic",
+        "double-team",
+        "spore",
+        "flash",
+        "rest",
+        "substitute",
+        "snore",
+        "protect",
+        "sludge-bomb",
+        "giga-drain",
+        "endure",
+        "charm",
+        "false-swipe",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "safeguard",
+        "hidden-power",
+        "sunny-day",
+        "facade",
+        "helping-hand",
+        "snatch",
+        "secret-power",
+        "fake-tears",
+        "bullet-seed"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/shroomish/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "breloom": {
+      "name": "Breloom",
+      "dex": 286,
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "abilities": [
+        "effect-spore"
+      ],
+      "catchRate": 90,
+      "baseStats": {
+        "hp": 60,
+        "attack": 130,
+        "defense": 80,
+        "speed": 70,
+        "special-attack": 60,
+        "special-defense": 60
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "142",
+      "levelUp": [
+        {
+          "move": "absorb",
+          "level": 1
+        },
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "stun-spore",
+          "level": 1
+        },
+        {
+          "move": "leech-seed",
+          "level": 1
+        },
+        {
+          "move": "tackle",
+          "level": 4
+        },
+        {
+          "move": "stun-spore",
+          "level": 7
+        },
+        {
+          "move": "leech-seed",
+          "level": 10
+        },
+        {
+          "move": "mega-drain",
+          "level": 16
+        },
+        {
+          "move": "headbutt",
+          "level": 22
+        },
+        {
+          "move": "mach-punch",
+          "level": 23
+        },
+        {
+          "move": "counter",
+          "level": 28
+        },
+        {
+          "move": "sky-uppercut",
+          "level": 36
+        },
+        {
+          "move": "mind-reader",
+          "level": 45
+        },
+        {
+          "move": "dynamic-punch",
+          "level": 54
+        }
+      ],
+      "versionMoves": [
+        "mega-punch",
+        "thunder-punch",
+        "swords-dance",
+        "cut",
+        "mega-kick",
+        "headbutt",
+        "tackle",
+        "body-slam",
+        "double-edge",
+        "hyper-beam",
+        "counter",
+        "seismic-toss",
+        "strength",
+        "absorb",
+        "mega-drain",
+        "leech-seed",
+        "solar-beam",
+        "stun-spore",
+        "toxic",
+        "mimic",
+        "double-team",
+        "flash",
+        "rest",
+        "substitute",
+        "mind-reader",
+        "snore",
+        "protect",
+        "mach-punch",
+        "sludge-bomb",
+        "mud-slap",
+        "giga-drain",
+        "endure",
+        "swagger",
+        "fury-cutter",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "safeguard",
+        "dynamic-punch",
+        "iron-tail",
+        "hidden-power",
+        "sunny-day",
+        "rock-smash",
+        "facade",
+        "focus-punch",
+        "brick-break",
+        "snatch",
+        "secret-power",
+        "sky-uppercut",
+        "bullet-seed",
+        "bulk-up"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/breloom/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "geodude": {
+      "name": "Geodude",
+      "dex": 74,
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "abilities": [
+        "rock-head",
+        "sturdy"
+      ],
+      "catchRate": 255,
+      "baseStats": {
+        "hp": 40,
+        "attack": 80,
+        "defense": 100,
+        "speed": 20,
+        "special-attack": 30,
+        "special-defense": 30
+      },
+      "introduced": "generation-i",
+      "evolutionFamily": "31",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "defense-curl",
+          "level": 1
+        },
+        {
+          "move": "mud-sport",
+          "level": 6
+        },
+        {
+          "move": "rock-throw",
+          "level": 11
+        },
+        {
+          "move": "magnitude",
+          "level": 16
+        },
+        {
+          "move": "self-destruct",
+          "level": 21
+        },
+        {
+          "move": "rollout",
+          "level": 26
+        },
+        {
+          "move": "rock-blast",
+          "level": 31
+        },
+        {
+          "move": "earthquake",
+          "level": 36
+        },
+        {
+          "move": "explosion",
+          "level": 41
+        },
+        {
+          "move": "double-edge",
+          "level": 46
+        }
+      ],
+      "versionMoves": [
+        "mega-punch",
+        "fire-punch",
+        "tackle",
+        "body-slam",
+        "double-edge",
+        "flamethrower",
+        "counter",
+        "seismic-toss",
+        "strength",
+        "rock-throw",
+        "earthquake",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "defense-curl",
+        "metronome",
+        "self-destruct",
+        "fire-blast",
+        "explosion",
+        "rest",
+        "rock-slide",
+        "substitute",
+        "snore",
+        "protect",
+        "mud-slap",
+        "sandstorm",
+        "endure",
+        "rollout",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "magnitude",
+        "dynamic-punch",
+        "hidden-power",
+        "sunny-day",
+        "rock-smash",
+        "facade",
+        "focus-punch",
+        "brick-break",
+        "secret-power",
+        "mud-sport",
+        "rock-tomb",
+        "block",
+        "rock-blast"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/geodude/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "graveler": {
+      "name": "Graveler",
+      "dex": 75,
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "abilities": [
+        "rock-head",
+        "sturdy"
+      ],
+      "catchRate": 120,
+      "baseStats": {
+        "hp": 55,
+        "attack": 95,
+        "defense": 115,
+        "speed": 35,
+        "special-attack": 45,
+        "special-defense": 45
+      },
+      "introduced": "generation-i",
+      "evolutionFamily": "31",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "defense-curl",
+          "level": 1
+        },
+        {
+          "move": "mud-sport",
+          "level": 1
+        },
+        {
+          "move": "rock-throw",
+          "level": 1
+        },
+        {
+          "move": "mud-sport",
+          "level": 6
+        },
+        {
+          "move": "rock-throw",
+          "level": 11
+        },
+        {
+          "move": "magnitude",
+          "level": 16
+        },
+        {
+          "move": "self-destruct",
+          "level": 21
+        },
+        {
+          "move": "rollout",
+          "level": 29
+        },
+        {
+          "move": "rock-blast",
+          "level": 37
+        },
+        {
+          "move": "earthquake",
+          "level": 45
+        },
+        {
+          "move": "explosion",
+          "level": 53
+        },
+        {
+          "move": "double-edge",
+          "level": 62
+        }
+      ],
+      "versionMoves": [
+        "mega-punch",
+        "fire-punch",
+        "tackle",
+        "body-slam",
+        "double-edge",
+        "flamethrower",
+        "counter",
+        "seismic-toss",
+        "strength",
+        "rock-throw",
+        "earthquake",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "defense-curl",
+        "metronome",
+        "self-destruct",
+        "fire-blast",
+        "explosion",
+        "rest",
+        "rock-slide",
+        "substitute",
+        "snore",
+        "protect",
+        "mud-slap",
+        "sandstorm",
+        "endure",
+        "rollout",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "magnitude",
+        "dynamic-punch",
+        "hidden-power",
+        "sunny-day",
+        "rock-smash",
+        "facade",
+        "focus-punch",
+        "brick-break",
+        "secret-power",
+        "mud-sport",
+        "rock-tomb",
+        "rock-blast"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/graveler/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "golem": {
+      "name": "Golem",
+      "dex": 76,
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "abilities": [
+        "rock-head",
+        "sturdy"
+      ],
+      "catchRate": 45,
+      "baseStats": {
+        "hp": 80,
+        "attack": 110,
+        "defense": 130,
+        "speed": 45,
+        "special-attack": 55,
+        "special-defense": 65
+      },
+      "introduced": "generation-i",
+      "evolutionFamily": "31",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "defense-curl",
+          "level": 1
+        },
+        {
+          "move": "mud-sport",
+          "level": 1
+        },
+        {
+          "move": "rock-throw",
+          "level": 1
+        },
+        {
+          "move": "mud-sport",
+          "level": 6
+        },
+        {
+          "move": "rock-throw",
+          "level": 11
+        },
+        {
+          "move": "magnitude",
+          "level": 16
+        },
+        {
+          "move": "self-destruct",
+          "level": 21
+        },
+        {
+          "move": "rollout",
+          "level": 29
+        },
+        {
+          "move": "rock-blast",
+          "level": 37
+        },
+        {
+          "move": "earthquake",
+          "level": 45
+        },
+        {
+          "move": "explosion",
+          "level": 53
+        },
+        {
+          "move": "double-edge",
+          "level": 62
+        }
+      ],
+      "versionMoves": [
+        "mega-punch",
+        "fire-punch",
+        "mega-kick",
+        "tackle",
+        "body-slam",
+        "double-edge",
+        "roar",
+        "flamethrower",
+        "hyper-beam",
+        "counter",
+        "seismic-toss",
+        "strength",
+        "rock-throw",
+        "earthquake",
+        "dig",
+        "toxic",
+        "mimic",
+        "double-team",
+        "defense-curl",
+        "metronome",
+        "self-destruct",
+        "fire-blast",
+        "explosion",
+        "rest",
+        "rock-slide",
+        "substitute",
+        "snore",
+        "protect",
+        "mud-slap",
+        "sandstorm",
+        "endure",
+        "rollout",
+        "swagger",
+        "fury-cutter",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "magnitude",
+        "dynamic-punch",
+        "hidden-power",
+        "sunny-day",
+        "rock-smash",
+        "facade",
+        "focus-punch",
+        "brick-break",
+        "secret-power",
+        "mud-sport",
+        "rock-tomb",
+        "rock-blast"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/golem/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    },
+    "nosepass": {
+      "name": "Nosepass",
+      "dex": 299,
+      "types": [
+        "rock"
+      ],
+      "abilities": [
+        "sturdy",
+        "magnet-pull"
+      ],
+      "catchRate": 255,
+      "baseStats": {
+        "hp": 30,
+        "attack": 45,
+        "defense": 135,
+        "speed": 30,
+        "special-attack": 45,
+        "special-defense": 90
+      },
+      "introduced": "generation-iii",
+      "evolutionFamily": "147",
+      "levelUp": [
+        {
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "move": "harden",
+          "level": 7
+        },
+        {
+          "move": "rock-throw",
+          "level": 13
+        },
+        {
+          "move": "block",
+          "level": 16
+        },
+        {
+          "move": "thunder-wave",
+          "level": 22
+        },
+        {
+          "move": "rock-slide",
+          "level": 28
+        },
+        {
+          "move": "sandstorm",
+          "level": 31
+        },
+        {
+          "move": "rest",
+          "level": 37
+        },
+        {
+          "move": "zap-cannon",
+          "level": 43
+        },
+        {
+          "move": "lock-on",
+          "level": 46
+        }
+      ],
+      "versionMoves": [
+        "fire-punch",
+        "ice-punch",
+        "thunder-punch",
+        "tackle",
+        "body-slam",
+        "double-edge",
+        "strength",
+        "thunderbolt",
+        "thunder-wave",
+        "thunder",
+        "rock-throw",
+        "earthquake",
+        "toxic",
+        "mimic",
+        "double-team",
+        "harden",
+        "defense-curl",
+        "explosion",
+        "rest",
+        "rock-slide",
+        "substitute",
+        "snore",
+        "protect",
+        "mud-slap",
+        "zap-cannon",
+        "lock-on",
+        "sandstorm",
+        "endure",
+        "rollout",
+        "swagger",
+        "attract",
+        "sleep-talk",
+        "return",
+        "frustration",
+        "magnitude",
+        "dynamic-punch",
+        "hidden-power",
+        "sunny-day",
+        "rock-smash",
+        "torment",
+        "facade",
+        "taunt",
+        "secret-power",
+        "rock-tomb",
+        "block",
+        "shock-wave"
+      ],
+      "sources": [
+        "https://pokeapi.co/api/v2/pokemon/nosepass/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h"
+      ]
+    }
+  },
+  "moves": {
+    "water-gun": {
+      "name": "Water Gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "class": "special",
+      "effect": "hit",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/water-gun/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "rock-tomb": {
+      "name": "Rock Tomb",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 80,
+      "pp": 10,
+      "priority": 0,
+      "class": "physical",
+      "effect": "speed-down-hit",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/rock-tomb/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "absorb": {
+      "name": "Absorb",
+      "type": "grass",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "class": "special",
+      "effect": "absorb",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/absorb/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "tackle": {
+      "name": "Tackle",
+      "type": "normal",
+      "power": 35,
+      "accuracy": 95,
+      "pp": 35,
+      "priority": 0,
+      "class": "physical",
+      "effect": "hit",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/tackle/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "growl": {
+      "name": "Growl",
+      "type": "normal",
+      "power": 0,
+      "accuracy": 100,
+      "pp": 40,
+      "priority": 0,
+      "class": "status",
+      "effect": "attack-down",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/growl/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "harden": {
+      "name": "Harden",
+      "type": "normal",
+      "power": 0,
+      "accuracy": 0,
+      "pp": 30,
+      "priority": 0,
+      "class": "status",
+      "effect": "defense-up",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/harden/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "block": {
+      "name": "Block",
+      "type": "normal",
+      "power": 0,
+      "accuracy": 100,
+      "pp": 5,
+      "priority": 0,
+      "class": "status",
+      "effect": "mean-look",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/block/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "rock-throw": {
+      "name": "Rock Throw",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 90,
+      "pp": 15,
+      "priority": 0,
+      "class": "physical",
+      "effect": "hit",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/rock-throw/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "defense-curl": {
+      "name": "Defense Curl",
+      "type": "normal",
+      "power": 0,
+      "accuracy": 0,
+      "pp": 40,
+      "priority": 0,
+      "class": "status",
+      "effect": "defense-curl",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/defense-curl/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "leech-seed": {
+      "name": "Leech Seed",
+      "type": "grass",
+      "power": 0,
+      "accuracy": 90,
+      "pp": 10,
+      "priority": 0,
+      "class": "status",
+      "effect": "leech-seed",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/leech-seed/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "stun-spore": {
+      "name": "Stun Spore",
+      "type": "grass",
+      "power": 0,
+      "accuracy": 75,
+      "pp": 30,
+      "priority": 0,
+      "class": "status",
+      "effect": "paralyze",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/stun-spore/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "mud-slap": {
+      "name": "Mud-Slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "class": "physical",
+      "effect": "accuracy-down-hit",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/mud-slap/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    },
+    "bide": {
+      "name": "Bide",
+      "type": "normal",
+      "power": 1,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "class": "physical",
+      "effect": "bide",
+      "sources": [
+        "https://pokeapi.co/api/v2/move/bide/",
+        "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h"
+      ]
+    }
+  },
+  "typeChart": {
+    "water": {
+      "water": 0.5,
+      "grass": 0.5,
+      "dragon": 0.5,
+      "ground": 2,
+      "rock": 2,
+      "fire": 2
+    },
+    "rock": {
+      "fighting": 0.5,
+      "ground": 0.5,
+      "steel": 0.5,
+      "flying": 2,
+      "bug": 2,
+      "fire": 2,
+      "ice": 2
+    },
+    "ground": {
+      "flying": 0,
+      "bug": 0.5,
+      "grass": 0.5,
+      "poison": 2,
+      "rock": 2,
+      "steel": 2,
+      "fire": 2,
+      "electric": 2
+    },
+    "grass": {
+      "flying": 0.5,
+      "poison": 0.5,
+      "bug": 0.5,
+      "steel": 0.5,
+      "fire": 0.5,
+      "grass": 0.5,
+      "dragon": 0.5,
+      "ground": 2,
+      "rock": 2,
+      "water": 2
+    },
+    "dark": {
+      "fighting": 0.5,
+      "dark": 0.5,
+      "steel": 0.5,
+      "ghost": 2,
+      "psychic": 2
+    },
+    "normal": {
+      "ghost": 0,
+      "rock": 0.5,
+      "steel": 0.5
+    },
+    "electric": {
+      "ground": 0,
+      "grass": 0.5,
+      "electric": 0.5,
+      "dragon": 0.5,
+      "flying": 2,
+      "water": 2
+    },
+    "fighting": {
+      "ghost": 0,
+      "flying": 0.5,
+      "poison": 0.5,
+      "bug": 0.5,
+      "psychic": 0.5,
+      "normal": 2,
+      "rock": 2,
+      "steel": 2,
+      "ice": 2,
+      "dark": 2
+    },
+    "ghost": {
+      "normal": 0,
+      "dark": 0.5,
+      "steel": 0.5,
+      "ghost": 2,
+      "psychic": 2
+    },
+    "steel": {
+      "steel": 0.5,
+      "fire": 0.5,
+      "water": 0.5,
+      "electric": 0.5,
+      "rock": 2,
+      "ice": 2
+    },
+    "fire": {
+      "rock": 0.5,
+      "fire": 0.5,
+      "water": 0.5,
+      "dragon": 0.5,
+      "bug": 2,
+      "steel": 2,
+      "grass": 2,
+      "ice": 2
+    },
+    "psychic": {
+      "dark": 0,
+      "steel": 0.5,
+      "psychic": 0.5,
+      "fighting": 2,
+      "poison": 2
+    },
+    "ice": {
+      "steel": 0.5,
+      "fire": 0.5,
+      "water": 0.5,
+      "ice": 0.5,
+      "flying": 2,
+      "ground": 2,
+      "grass": 2,
+      "dragon": 2
+    },
+    "bug": {
+      "fighting": 0.5,
+      "flying": 0.5,
+      "poison": 0.5,
+      "ghost": 0.5,
+      "steel": 0.5,
+      "fire": 0.5,
+      "grass": 2,
+      "psychic": 2,
+      "dark": 2
+    },
+    "dragon": {
+      "steel": 0.5,
+      "dragon": 2
+    },
+    "poison": {
+      "steel": 0,
+      "poison": 0.5,
+      "ground": 0.5,
+      "rock": 0.5,
+      "ghost": 0.5,
+      "grass": 2
+    },
+    "flying": {
+      "rock": 0.5,
+      "steel": 0.5,
+      "electric": 0.5,
+      "fighting": 2,
+      "bug": 2,
+      "grass": 2
+    }
+  },
+  "areaLandEncounters": {
+    "route-101": {
+      "wurmple": [
+        2,
+        3
+      ],
+      "poochyena": [
+        2,
+        3
+      ],
+      "zigzagoon": [
+        2,
+        3
+      ]
+    },
+    "petalburg-woods": {
+      "poochyena": [
+        5,
+        6
+      ],
+      "wurmple": [
+        5,
+        6
+      ],
+      "shroomish": [
+        5,
+        6
+      ],
+      "silcoon": [
+        5
+      ],
+      "cascoon": [
+        5
+      ],
+      "taillow": [
+        5,
+        6
+      ],
+      "slakoth": [
+        5,
+        6
+      ]
+    }
+  },
+  "evolutions": {
+    "132": {
+      "species": "mudkip",
+      "next": [
+        {
+          "methods": [
+            {
+              "trigger": "level-up",
+              "minLevel": 16,
+              "item": null,
+              "heldItem": null
+            }
+          ],
+          "node": {
+            "species": "marshtomp",
+            "next": [
+              {
+                "methods": [
+                  {
+                    "trigger": "level-up",
+                    "minLevel": 36,
+                    "item": null,
+                    "heldItem": null
+                  }
+                ],
+                "node": {
+                  "species": "swampert",
+                  "next": []
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "133": {
+      "species": "poochyena",
+      "next": [
+        {
+          "methods": [
+            {
+              "trigger": "level-up",
+              "minLevel": 18,
+              "item": null,
+              "heldItem": null
+            }
+          ],
+          "node": {
+            "species": "mightyena",
+            "next": []
+          }
+        }
+      ]
+    },
+    "142": {
+      "species": "shroomish",
+      "next": [
+        {
+          "methods": [
+            {
+              "trigger": "level-up",
+              "minLevel": 23,
+              "item": null,
+              "heldItem": null
+            }
+          ],
+          "node": {
+            "species": "breloom",
+            "next": []
+          }
+        }
+      ]
+    },
+    "147": {
+      "species": "nosepass",
+      "next": []
+    },
+    "31": {
+      "species": "geodude",
+      "next": [
+        {
+          "methods": [
+            {
+              "trigger": "level-up",
+              "minLevel": 25,
+              "item": null,
+              "heldItem": null
+            },
+            {
+              "trigger": "level-up",
+              "minLevel": 25,
+              "item": null,
+              "heldItem": null
+            }
+          ],
+          "node": {
+            "species": "graveler",
+            "next": [
+              {
+                "methods": [
+                  {
+                    "trigger": "trade",
+                    "minLevel": null,
+                    "item": null,
+                    "heldItem": null
+                  },
+                  {
+                    "trigger": "trade",
+                    "minLevel": null,
+                    "item": null,
+                    "heldItem": null
+                  },
+                  {
+                    "trigger": "use-item",
+                    "minLevel": null,
+                    "item": "linking-cord",
+                    "heldItem": null
+                  }
+                ],
+                "node": {
+                  "species": "golem",
+                  "next": []
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "trainers": {
+    "roxanne": {
+      "area": "rustboro",
+      "badge": "stone",
+      "party": [
+        {
+          "species": "geodude",
+          "item": "none",
+          "moves": [
+            "tackle",
+            "defense-curl",
+            "rock-throw",
+            "rock-tomb"
+          ],
+          "ivPreset": 100,
+          "level": 12
+        },
+        {
+          "species": "geodude",
+          "item": "none",
+          "moves": [
+            "tackle",
+            "defense-curl",
+            "rock-throw",
+            "rock-tomb"
+          ],
+          "ivPreset": 100,
+          "level": 12
+        },
+        {
+          "species": "nosepass",
+          "item": "oran-berry",
+          "moves": [
+            "block",
+            "harden",
+            "tackle",
+            "rock-tomb"
+          ],
+          "ivPreset": 200,
+          "level": 15
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/trainer_parties.h"
+    }
+  },
+  "facts": {
+    "physicalSpecialRule": "Gen III damaging category follows type.",
+    "sturdy": "In Emerald, prevents one-hit KO moves. It is not a full-HP survival rule.",
+    "starterChoices": [
+      "treecko",
+      "torchic",
+      "mudkip"
+    ],
+    "levelCaps": {
+      "roxanne": 15
+    }
+  },
+  "sources": {
+    "encounters": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/wild_encounters.json",
+    "calculator": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/pokemon.c",
+    "battleCommands": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/battle_script_commands.c",
+    "typeChart": "https://pokeapi.co/api/v2/type/",
+    "version": "https://pokeapi.co/api/v2/version/emerald/"
+  },
+  "downloads": [
+    {
+      "url": "https://pokeapi.co/api/v2/version/emerald/",
+      "file": "api/version--emerald.json",
+      "sha256": "2fca3388a29354d4d8417e7600eeb887237322d96b3f0cb4a7ad9184c87e59ab"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/version-group/emerald/",
+      "file": "api/version-group--emerald.json",
+      "sha256": "dc44c87a3980e7e6f2823370b40a7f5305d55e9e34616d5ddafe3c9353d41e47"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/generation/generation-iii/",
+      "file": "api/generation--generation-iii.json",
+      "sha256": "cfa350769f187803ae6aeb214585db5cf0675e4d20ad22e6c790ccf2a5a649f8"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/mudkip/",
+      "file": "api/pokemon--mudkip.json",
+      "sha256": "887d1ab9c310204668d15053bde9a06ab8ac4ace5a81bb81aacc58564cce62cf"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/marshtomp/",
+      "file": "api/pokemon--marshtomp.json",
+      "sha256": "58f83b796739619a5445e691f591741370d8b6f0f845b04f7e0a2d630d6ee8c9"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/swampert/",
+      "file": "api/pokemon--swampert.json",
+      "sha256": "4e3c142dcf98af8dbe249b5c87a5aaf090600b802dc17627769c22646bb2d9b4"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/poochyena/",
+      "file": "api/pokemon--poochyena.json",
+      "sha256": "099018ea7813da1577c87661a977d0527b9ae4abce33f60f2f7c2c29c06d97fd"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/mightyena/",
+      "file": "api/pokemon--mightyena.json",
+      "sha256": "b603fa3f44617f4ca0636501ba0a2c112a606123e8ae76641d7d903711b58f48"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/shroomish/",
+      "file": "api/pokemon--shroomish.json",
+      "sha256": "cbf85fb5417b486ac2eb5dc6d8c8ad6e4021b312c36a283bd772fa39c80ff4dc"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/breloom/",
+      "file": "api/pokemon--breloom.json",
+      "sha256": "bc7ef612067d8db362f13103dd6b9fd2d77ed15772f7679b0db1a1b02664b9ef"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/geodude/",
+      "file": "api/pokemon--geodude.json",
+      "sha256": "0dd41aacb49429bec5f97b8448ddfa286c7dcc365b1489b7141c495acb2144f4"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/graveler/",
+      "file": "api/pokemon--graveler.json",
+      "sha256": "6aa129da8b70ac1cc8dc24fd8b320f580fab5aadb601a6bd12d9e892fc8277c4"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/golem/",
+      "file": "api/pokemon--golem.json",
+      "sha256": "4807707351675f65702ab3e4561eb3bbf996706fb8f361cedb5cb26cdf8aa760"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/nosepass/",
+      "file": "api/pokemon--nosepass.json",
+      "sha256": "f75ae62bdc32fd2597661bd2c692995eebee49306be48fd1abf7cc7f46546862"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/mudkip/",
+      "file": "api/pokemon-species--mudkip.json",
+      "sha256": "6627f6c24486945545c88f3b52ffff2fcfdd3ec163080e7e20ffcdeacf192ea1"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/marshtomp/",
+      "file": "api/pokemon-species--marshtomp.json",
+      "sha256": "c2c7996c4fdfb0c5503ff70d27b3661348fbcaacea424b114698fd29797ec763"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/swampert/",
+      "file": "api/pokemon-species--swampert.json",
+      "sha256": "fae0e177d874f45f8e4ce7b4932e7e919364c9d8ed2eeedd854ced21d617a750"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/poochyena/",
+      "file": "api/pokemon-species--poochyena.json",
+      "sha256": "ac32c127bd73ddd981ab9f1d5d010fef9a9e821223642aeb470b8143f663b341"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/mightyena/",
+      "file": "api/pokemon-species--mightyena.json",
+      "sha256": "a123c331a725d20b4e35e5f4db687b993d5d565266204c5208016711d9506296"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/shroomish/",
+      "file": "api/pokemon-species--shroomish.json",
+      "sha256": "81b066302f4f7a651081b1e95df111ea2e56373a88a8967a7d8f44281978a77c"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/breloom/",
+      "file": "api/pokemon-species--breloom.json",
+      "sha256": "de7d6568faa126b349e18df6c3f11a4611b22e306bf21228519cc3c63f1d37e4"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/geodude/",
+      "file": "api/pokemon-species--geodude.json",
+      "sha256": "4bb821be23032d9b0f2a81def219003800e8e80c1611f2cf41aa83976eb1ebe7"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/graveler/",
+      "file": "api/pokemon-species--graveler.json",
+      "sha256": "ac84af786995adda0f57f4288abea3dd78dffce9be445b9daf272ada50ba6da7"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/golem/",
+      "file": "api/pokemon-species--golem.json",
+      "sha256": "139bd56fd8b9553f83eebd9d784da2cd38ed8fa62a20c1f84919503e5b010cfd"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/nosepass/",
+      "file": "api/pokemon-species--nosepass.json",
+      "sha256": "edf2556c015b59ae23dc20ee15d6d3654ec4b935ac33f5dd8573e046ac237234"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/water-gun/",
+      "file": "api/move--water-gun.json",
+      "sha256": "4b503dfaff00895be7c457983fac9ab9e70a719f3cce158a58d1e97e0b76f3b2"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/rock-tomb/",
+      "file": "api/move--rock-tomb.json",
+      "sha256": "91ae6e5400d4a8117c11d4618a71415598d69b1645091373d9f2a835b9632400"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/absorb/",
+      "file": "api/move--absorb.json",
+      "sha256": "7fe3fb26dcace022574c891d6d462243963658701b9bc9b4e010ced0bfb73156"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/tackle/",
+      "file": "api/move--tackle.json",
+      "sha256": "c1285989e5b58c3a0684a2b8d3f23bfbc943cefe2af85d9344333251c8e6f9a7"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/growl/",
+      "file": "api/move--growl.json",
+      "sha256": "38db6935f749723c1ffcbe49e592c27cc675f01e7889ef35ec33cea3d67774d6"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/harden/",
+      "file": "api/move--harden.json",
+      "sha256": "4833723b1d426d6e7b54da974ca3116e38a2eadc21a328a218e7b09ee7c9a4dd"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/block/",
+      "file": "api/move--block.json",
+      "sha256": "71cb59887977d25f13dceab181395acbcff7f2b596ef41d6c0450989edc1c1f0"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/rock-throw/",
+      "file": "api/move--rock-throw.json",
+      "sha256": "f74484cb4050f4321ee1181e16ad6e66afd95176d03518e4ed83dfd147f6ccff"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/defense-curl/",
+      "file": "api/move--defense-curl.json",
+      "sha256": "c25afdec63c6fe3272d7952beef1c29ca738af241b5e54078fae60854a90c02d"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/leech-seed/",
+      "file": "api/move--leech-seed.json",
+      "sha256": "1078e3eb7daf66b0e0e8d7a36a4eba70d910dfbc95599b132dbc2b22bfcbf8c1"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/stun-spore/",
+      "file": "api/move--stun-spore.json",
+      "sha256": "6800b3699203114c7c6fc01f2ced109852d783fac2acf5107f35932becc0fdb7"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/mud-slap/",
+      "file": "api/move--mud-slap.json",
+      "sha256": "c829c97534e7643cf75eb07b4959119ddb54e3bfc65d96b8c8d7806235a1f945"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/move/bide/",
+      "file": "api/move--bide.json",
+      "sha256": "25901a58e2fdc6401d1989b77d6a311b77bc8cfd375796a9927b71516d072ea8"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/water/",
+      "file": "api/type--water.json",
+      "sha256": "c51260b197ece0d686245e9795029633afefb2d979d0cc729b3e72d17bed5cbf"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/rock/",
+      "file": "api/type--rock.json",
+      "sha256": "a88129e747b6796e1ed344d638929a33552664ec5130105696bae3545857ee45"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/ground/",
+      "file": "api/type--ground.json",
+      "sha256": "4d562f5c1c84df3835244d047c707c613bf05a2b493dc59aa6977e8de505e43d"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/grass/",
+      "file": "api/type--grass.json",
+      "sha256": "3f4bd0b5d71d91eac12b1e4d720a9071affe199bce012caf6d8b969f6fc5819d"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/dark/",
+      "file": "api/type--dark.json",
+      "sha256": "ccab6b07b306d8039850babd7cfda31259c8637e59cc0d398d6f97bf8307b42b"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/normal/",
+      "file": "api/type--normal.json",
+      "sha256": "3501a4b14e508016f4f8531f24d88ffc25cc0342ca1e0e6a7aaac6e0c2308e4c"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/electric/",
+      "file": "api/type--electric.json",
+      "sha256": "b98e082f78b2bb82eb7e3b7619780aac5ce6048762bc42a05a750225537c6a4c"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/fighting/",
+      "file": "api/type--fighting.json",
+      "sha256": "5ed4f391ecf6c00c80f36a42bbbed116fe7909c6dc81748db7b7ac1d6a79d074"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/ghost/",
+      "file": "api/type--ghost.json",
+      "sha256": "1f7a235e33095fcf987bb671b5690c7db93cba1e4a692538cb59e33109f9c037"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/steel/",
+      "file": "api/type--steel.json",
+      "sha256": "5c55eb326a59f3c9a2a2a2261fdb5d10487ffa79456381d5c11fc5fa17a10a9a"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/fire/",
+      "file": "api/type--fire.json",
+      "sha256": "63b3fc73604c24b3bff98ac18f702efd5a94ed25b691bbe820dfcafef7b8d641"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/psychic/",
+      "file": "api/type--psychic.json",
+      "sha256": "a3e4f913f1df00a03f0fa81048cc76e16f7dd4abae8f4cd6a8321c08575efeda"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/ice/",
+      "file": "api/type--ice.json",
+      "sha256": "da05f1b193e01cc73cf240584f623726a6064a294b36771466a54b1084d106d8"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/bug/",
+      "file": "api/type--bug.json",
+      "sha256": "9a5fd9f2ebc364156e08c045abc801a99a3eddf1399a5a0cf66874cbe6b79e29"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/dragon/",
+      "file": "api/type--dragon.json",
+      "sha256": "4967d840ed82485e7825aa0ab78b28a3b8f610d702367b234256e818e95f5a9f"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/poison/",
+      "file": "api/type--poison.json",
+      "sha256": "57fdafefa5c0d3121bae42f7f2d25ecaad7f60e0e876170010981fb536982218"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/type/flying/",
+      "file": "api/type--flying.json",
+      "sha256": "c597e2ba876746617613218563b7b421cc28c754914e90de2fd0b88a537a5549"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/location-area/hoenn-route-101-area/",
+      "file": "api/location-area--hoenn-route-101-area.json",
+      "sha256": "bb62f3f293c76dd57fd2255d0dcebaace5eca3fb303f7710e36064a74cfb9d51"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/location-area/petalburg-woods-area/",
+      "file": "api/location-area--petalburg-woods-area.json",
+      "sha256": "0ffb4432ea222cb0b995d31f729042d61611a67ca76123d4f35529fa11b424ab"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/trainer_parties.h",
+      "file": "evidence/trainer_parties.h",
+      "sha256": "cedc9bd12f4a004a888e45bd62cef5d965c6ce382fea60f55aa6f05f091cb932"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/species_info.h",
+      "file": "evidence/species_info.h",
+      "sha256": "1aac881bb02361339dc4dd33c7a5804a7127c0367426b77b982ee213a713e0af"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/battle_moves.h",
+      "file": "evidence/battle_moves.h",
+      "sha256": "8b3d4d143b807807af97ce7288e0cc0ccdd55b6b64ac45824e35a549836b3a0c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/pokemon/level_up_learnsets.h",
+      "file": "evidence/level_up_learnsets.h",
+      "sha256": "a7569a51e3bb0ca4f094830c76c6db45a692c7ed64db21e59bc76a90237599e0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/data/wild_encounters.json",
+      "file": "evidence/wild_encounters.json",
+      "sha256": "b53bc396f37ef900b585241911acff9c416571ef083fa8b724f4a0563a06769a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/battle_main.c",
+      "file": "evidence/battle_main.c",
+      "sha256": "ee79b86ff0f681ab783b363135fd84d050e7123bea2a77c5530f2c7ddc8b8408"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/battle_util.c",
+      "file": "evidence/battle_util.c",
+      "sha256": "01d08fc555c3d224e8e734edf089e9f09dd3dafcb5481393f94dcb9c708ed3ce"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/pokemon.c",
+      "file": "evidence/pokemon.c",
+      "sha256": "3607b9aca9c3c02b3d0bbe0117fe00ac8a4f4baeca2161fdf19c56156f3434dd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pret/pokeemerald/master/src/battle_script_commands.c",
+      "file": "evidence/battle_script_commands.c",
+      "sha256": "e0847cd2aa83ee5e18134c32baad348b7c763095cf59efa33da67c4a4e90120c"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/evolution-chain/132/",
+      "file": "api/evolution-chain--132.json",
+      "sha256": "2501bf431f0f01986c59ab459177de8327aaec79db3fd0bf0eec7969ef07a991"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/evolution-chain/133/",
+      "file": "api/evolution-chain--133.json",
+      "sha256": "b9b63f9d6d2cf4fcc5a16f3e408a1c91e63f8c15dc0293c03949990ee5f0443d"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/evolution-chain/142/",
+      "file": "api/evolution-chain--142.json",
+      "sha256": "00b8cb81d8b195c367e0e6543c11bd02fd321f6e7726e266959c143221865bc4"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/evolution-chain/31/",
+      "file": "api/evolution-chain--31.json",
+      "sha256": "880687e078047c61c05d75b042d9276cdbbdcb0746a1b640fd2bf18ce12dba10"
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/evolution-chain/147/",
+      "file": "api/evolution-chain--147.json",
+      "sha256": "e10f6918b9dd0c77f354159cc12b884d58eea39c321bcaef0530ee2186b51e8a"
+    }
+  ]
+}

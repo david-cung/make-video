@@ -1,0 +1,111 @@
+# final | The last pull
+field | Button | final-bell | urgent | The tide was climbing the steps. The last light needed three more marks. And the only member of my team who could pull that hard was a nine-pound bell with exactly five points of stamina left.
+log | Button | final-bell | calm | The move cost five. I checked the number, closed the window, opened it again, and learned that closing a window does not make arithmetic more supportive.
+portrait | Mara | - | quiet | If I sent Button, the light would come on. Button would never take another turn. If I held him back, the run ended here and the harbor stayed dark.
+memory | Button | first-pull | warm | Back at the slipway, this little guy tried to follow me into a cupboard because he thought it was a boat. So yes, I sat there staring at the button for an embarrassingly long time.
+chapter | Mara | - | bright | This is the story of my first one-life relay. I thought I was setting out to be good at a game. Mostly, I had to learn when to stop asking one friend to do everything.
+
+# harbor | The slipway
+board | Mara | - | calm | I made a little turn-based challenge called Lowtide Relay. The whole job is to move a storm lamp across a chain of tidal islands before the outer channel closes.
+map | Mara | - | bright | A tow move drags the lamp. A brace move holds what the tide wants to steal. A light move carries a signal over an obstacle. Every move spends stamina, and each stop gives you a different problem.
+field | Mara | - | calm | Across the harbor there was a little cluster of houses where the channel turned. On an ordinary night the fishing boats could see the gap. In a storm the tower light was the gap. That was the whole reason for taking the lamp out of its cradle.
+portrait | Mara | - | comic | I put a practice lever next to the hard mode lever. The practice lever came with a big friendly sign that said do it again. I pulled the other one immediately. This would be less embarrassing if I had not designed both levers.
+portrait | Mara | - | comic | I added three rules because apparently the sea was not providing enough supervision. Take the first volunteer. A companion at zero stamina retires for good. And everybody gets a name, even if that is a terrible idea for my feelings.
+board | Mara | - | calm | A last move still counts when it uses the last point. That seemed like a small bookkeeping rule. It was going to become the only sentence in the rulebook I could remember.
+field | Button | join-button | bright | At the slipway, the person handing out equipment asked me to choose a signal bell. One of the bells stood up, took three little steps toward my boot, and waited there. Great. My equipment had opinions.
+portrait | Button | join-button | comic | I called him Button because he was round and the first thing I saw him do was push a button that opened the wrong door. We both watched a mop fall out. It felt like a reasonable introduction.
+memory | Button | join-button | comic | The cupboard door swung out. The mop went down. Button stared at the mop, the mop stared back in the only way a mop can, and I got the very clear impression that he was waiting for it to join our party too.
+log | Button | first-pull | bright | On the first trial, the lamp was jammed in a wooden cradle. Button could tow for three. The cradle needed three. I gave him the go-ahead and he moved the entire thing on his first pull.
+field | Button | first-pull | warm | Then he walked straight into the cradle himself. I put that part in the log as a handling issue because I was in charge of the log and I had immediately become protective.
+map | Button | first-pull | calm | We left with one stop cleared and eight stamina on Button. I told myself I would always stop and read the whole move before trying it. That is the sort of promise you make while nothing is trying to fall off a dock.
+
+# wind | A bill in the wind
+field | Invoice | join-invoice | bright | The next stop was a row of little porches facing into the wind. Every gate was open except the one we needed. A sheet of folded copper paper peeled itself off a clothesline and landed on the lamp.
+portrait | Invoice | join-invoice | comic | The keeper said it was a porch kite. I said, does it come with instructions? She handed me a bill for the clothesline. So I named the kite Invoice. You should know who is charging you.
+board | Invoice | join-invoice | calm | Invoice was the opposite of Button. She was good at sending a light through a gap and terrible at holding a line in place. In a strong enough wind her body looked like somebody had thrown a triangle with an urgent appointment.
+field | Invoice | catch-wind | urgent | The exit swung open for a second between gusts. I kept watching the gate. Invoice kept looking up at the flags. The flags went flat a moment before the gate opened. That was our window.
+field | Invoice | catch-wind | calm | I nearly went on the first gust. Then a row of shirts on the line stood straight out and the gate slammed shut without warning. Invoice dipped under the last shirt and came up behind the post. I followed the kite this time.
+log | Invoice | catch-wind | bright | Four light, plus one for aiming through the gap. Exactly five. It cost two stamina. The first time I used a companion for the thing it was built to do, the whole stop felt comically easy.
+portrait | Mara | - | comic | This had an unfortunate effect on my personality. I began to act as if I was in a documentary about a gifted pilot, instead of a person who had recently been outsmarted by a clothesline.
+group | Button,Invoice | catch-wind | warm | Button took the front of the sled. Invoice held the loose corner of the map in her beak. For about thirty seconds, we looked like an efficient little team. I should have put a clock on that.
+
+# mud | The number I missed
+field | Clack | join-clack | bright | The next shore looked dry in the middle and shiny on the edges. Our first volunteer was a squat mud mill with two huge paddle feet. Every time he took a step he made the sound of a drawer closing.
+portrait | Clack | join-clack | comic | Clack was an easy name. He tested every new surface by stomping once and waiting for it to answer. I had met this creature ten seconds ago and was already prepared to hire him as a building inspector.
+board | Clack | join-clack | calm | The sled needed eleven points of tow to get off the shelf. Clack gave four per move. I did the part of the calculation that told me how many moves I needed. Three. I liked that answer.
+portrait | Mara | - | comic | There was a little diagram of the bank with a dark line that moved inland. I understood that it meant the tide was coming in. Somehow my brain filed that information under scenery, alongside the decorative reeds and the very nice beige sand.
+log | Clack | mud-one | bright | First pull. Four points of progress, three stamina spent. The runner popped out of the first rut, and Clack set both feet down so hard I could see the ripples.
+log | Clack | mud-two | calm | Second pull. Eight points of progress, four stamina left. At this point I had a spare companion with a tow rating of three. I had also developed a profound attachment to the repeat button.
+portrait | Mara | mud-two | comic | One of these things was going to be useful. The other was just right there under my thumb.
+field | Clack | mud-three | urgent | The tide hit the last ridge while Clack was under load. The cost went up to four. His meter reached zero just after the runner came free. The game wrote cleared and retired on the same screen.
+log | Clack | mud-three | quiet | That was when I saw Button's tow rating again. I could have switched to him for the final three marks. There had been a safe move. I had looked at a shortcut and accidentally turned it into an order.
+board | Button | mud-two | quiet | I went back through the record. There it was. Clack had already pulled eight. Button's three would have reached eleven by itself. I wish I could say I missed something complicated. I missed the person standing beside the rope.
+memory | Clack | mud-three | quiet | Clack stayed on the bank. He stomped twice on the dry planks as we left. That was the whole goodbye. There was no extra menu where I could persuade the game that he had been very brave.
+portrait | Mara | - | warm | My new rule was to read the cost out loud before every risky move. It did not make me clever. It just made it harder to pretend I had never seen a number.
+
+# fog | A very unremarkable hero
+field | Quilt | join-quilt | calm | On the far side of the shelf there was a market selling lamps in the fog. The first volunteer was a little raft of knitted reeds that had folded itself under a stall. The seller had been using it as a seat cushion.
+portrait | Quilt | join-quilt | comic | I called it Quilt. It had four points of brace and no interest in walking any faster than strictly necessary. I tried to make it hurry once. It lay down in a more deliberate shape.
+board | Button | fog-small | calm | The receiver needed seven marks. Button sent two from low down. I could see the lamp, but the receiver was moving sideways on a loose frame, so the light kept missing the glass.
+log | Invoice | fog-bright | bright | Invoice sent another four from the roof of the stall. That got us to six. More light was clearly possible. It would also be another bill for a problem I had not actually identified.
+portrait | Mara | fog-bright | comic | I actually started to plan a taller support. In my head it had three levels, a pulley, and the sort of drawing where the artist leaves out all the bits that would have made the thing fall down. Quilt walked straight past me.
+field | Quilt | fog-anchor | bright | Quilt slid under the left foot of the receiver and simply stayed there. The frame stopped wobbling. We had an entirely different game after that. The light knew where to land.
+log | Quilt | fog-anchor | warm | Four brace points, for a cost of one. It pushed us over the requirement. Our least dramatic companion had just done the most useful thing anybody had done all day.
+group | Button,Invoice,Quilt | fog-anchor | comic | Button gave a very enthusiastic ring. Invoice shook three old price tags out of her paper folds. Quilt accepted all of this by becoming a rectangle and taking a nap.
+map | Quilt | fog-anchor | calm | I wrote a small note in the margin beside the next crossing. Look at what the problem is moving, not just how hard you can hit it. The ferry was about to make that note look a little bit smart.
+
+# ferry | The sideways crossing
+field | Quilt | ferry-first | urgent | The rope ferry was a floating deck, two rails, and a warning sign with half its letters gone. I could see the far line. I could also see what the water was doing to anybody who grabbed it too early.
+board | Button | ferry-first | calm | My first thought was to put Button on the line. With a rating of three, he would need another move after the opening pull. Quilt could give four at a time and had the stamina for two.
+portrait | Mara | - | comic | I made a tiny checklist with the words read the cost written on top. Then I read the cost. It was a devastating blow to my earlier theory that confidence was a plan.
+log | Quilt | ferry-first | bright | First wake. Four marks for two stamina. Quilt held the far rope when the front of the deck lifted. Button rolled about a foot along the deck, performed a very respectable correction, and pretended that was his assignment.
+field | Quilt | ferry-first | calm | Between the two waves the deck went very still. I could hear one knot scraping against the rail. We were halfway across, which is a wonderful place to notice how little of a ferry there is between you and the water.
+field | Quilt | ferry-second | urgent | The second wake came from the side. Quilt had to let one corner of the deck move and pin the other. In the field panel it was just one block shifting. On the water it was the difference between facing the dock and facing a new life.
+log | Quilt | ferry-second | warm | That move cost three and gave the last four marks. Quilt was down to three, which meant it could still make a useful move, but I was going to be careful about when.
+group | Button,Invoice,Quilt | ferry-second | calm | Nobody joined us at the ferry. I could only work with the names I already had. The little list of stamina values had started to look less like spare parts and more like a set of favors I was going to have to repay.
+
+# salt | The world's smallest kiln
+field | Kettle | join-kettle | bright | The salt stairs ran up through the back of a row of houses. The air was so wet that the lamp lens kept turning white. Our first volunteer was a squat little kiln on legs, trailing a scarf of warm steam.
+portrait | Kettle | join-kettle | comic | I named him Kettle. He made one sound when he wanted attention and exactly the same sound when he finished heating something. There were a few misunderstandings. I thanked an empty bucket twice.
+board | Kettle | salt-kiln | calm | The receiver was ten marks away in the log. The first slot had a roof, so its light moves got one extra mark. Kettle's light was four. We got five for the cost of three.
+field | Kettle | salt-kiln | calm | The first warm patch made a clear little window in the fog on the glass. Kettle put one foot on a loose tile and it squeaked. He moved a foot over. The second tile squeaked too. He looked at the entire staircase with suspicion.
+log | Invoice | salt-kite | urgent | Invoice could route another four around the corner, but she had just three stamina left. I said the cost out loud. Two. That would leave one. I sent her because it would also leave us a dry path home.
+field | Button | salt-haul | bright | Button pulled the sled up the last stretch. He spent two and gave us three. We needed only one more, but a little extra lift was a lot better than asking Invoice to spend the last point she had.
+memory | Clack | mud-three | quiet | I thought about Clack as Button took the rope. The moves on this staircase were not especially difficult. The part that mattered was seeing who had another move left after we walked away from it.
+group | Button,Kettle,Invoice | salt-haul | comic | At the top, Invoice folded herself flat and refused to budge. I said she was resting for tactical reasons. She opened one corner of her body to look at me. That is how you get audited by a piece of paper.
+
+# mirror | A shortcut that works
+field | Prism | join-prism | bright | The mirror flats were a shallow bowl of clear water. You could see the sky underneath your feet. Our first volunteer was a mirror pod with a ceramic rim, three little legs, and an immense opinion of its own angle.
+portrait | Prism | join-prism | comic | I leaned around it to find the trail marker. It turned to face me at exactly the same speed. For a second I thought I had discovered a puzzle. No. It was just making eye contact.
+board | Prism | mirror-aim | calm | We needed seven marks to reach the ramp. Prism had four points of light and could aim at the receiver from a dry marker. The bright path shown on the board was mostly a reflection.
+field | Prism | mirror-aim | bright | I held a rag over the water to test the route. One of the two bright lines vanished. The other landed on a dry stone. Prism tapped that stone with one of its feet and turned to look at me again. Yes, fine. I saw it.
+log | Prism | mirror-aim | bright | Prism sent four. I watched where the signal landed instead of where the water was brightest. Kettle had enough light to try the same trick, but there was no dry pad ahead to stand on.
+field | Button | mirror-trace | urgent | Button could give three by towing a guide rope the rest of the way. He was on five. The cost was two. I read it out loud, which was beginning to feel less like a rule and more like checking on him.
+log | Button | mirror-trace | warm | He did the pull and finished on three. We walked out of the reflection and found the real stone ramp directly underneath the line. Prism was right about the angle. I promised I would only admit that once.
+portrait | Mara | - | calm | The top of the ramp gave me my first look at every crossing at once. You could just make out the dock where the ferry line ended, the dirty smear of the mud shelf, and a flag still doing its best to escape from the porches.
+map | Mara | camp | calm | Across the next channel there was a low shelter with a dry table. The rules said we could restore two stamina to everybody who was still on the team, up to their original limit.
+group | Button,Invoice,Quilt,Kettle,Prism | camp | warm | Invoice went from one to three. Button went from three to five. The most valuable thing on that table was a place to set something down. Nobody needed to make a move for a little while.
+
+# final | The outer light
+group | Button,Invoice,Quilt,Kettle,Prism | camp | warm | Before we left, I put the roster down flat so all of us could see it. Quilt put a corner on it so it would stay. Invoice folded her name inward and then unfolded it again. I let them take their time.
+field | Button | camp | quiet | You could see the outer tower from the shelter, even with the light out. I thought we had plenty of reserve because five names were still bright. Then I turned the card over and looked at what the last shutter asked for.
+board | Mara | final-brace | calm | The tower wanted nineteen marks. The upper receiver had to be braced, the beam had to reach it, and a shutter had to be towed across a track. A brace or a light move could not touch the shutter.
+field | Quilt | final-brace | urgent | On the exposed side of the tower the receiver hung from a crooked bracket. Every time a wave hit, the gap between the bracket and the wall opened a little farther. Quilt's corner disappeared into that gap and the shaking stopped.
+log | Quilt | final-brace | bright | Quilt went first. Four marks for two stamina. It took a place under the receiver, waited for it to stop shaking, and then waited some more. There is a startling amount of courage in a character whose best move is staying.
+field | Invoice | final-kite | urgent | Invoice took the next turn. Four more for two. Up on the roof she was just a little slash of copper against the rain. It was the last mark she could safely make. I remembered the bill and laughed once, by accident.
+log | Kettle | final-kiln | urgent | Kettle dried a path across the lens. Four marks for three stamina. The little cloud coming off his back was almost the same shape as his head. For once, I could not mistake the sound he made for a kettle finishing.
+field | Prism | final-mirror | urgent | Prism aimed the next reflection past the spray. Four more for three. We had sixteen of nineteen. The whole top of the tower was lit from inside, and absolutely none of that light could get out through the closed shutter.
+map | Mara | - | quiet | Behind us there were seven crossings that had all worked, more or less. Ahead was one pane of glass. From the tower I could see the outline of the boats at the harbor mouth. They were still waiting for a way in.
+board | Button | final-bell | quiet | I went down the list. Quilt and Prism could tow for one. Invoice and Kettle could tow for two. Clack could have done it for four, but he was off the board. Button had exactly three tow and exactly enough stamina to spend on it.
+portrait | Mara | - | quiet | I spent a long time looking for a move I had somehow missed. There was a difference between missing a safe move and being out of safe moves. It took the whole relay for me to notice that difference.
+memory | Button | first-pull | warm | I thought about Button pushing the cupboard button. How he followed the tow line with his head down. How he always rang as soon as he could see the person waiting at the other end of it.
+field | Button | final-bell | quiet | Button stood next to the shutter while I checked the numbers again. There was no warning pointing me toward a better move. The little bell just put one foot over the rail, waited for the water to fall, and put his other foot down.
+field | Button | final-bell | urgent | This time, I read the full cost before I pressed anything. Three marks of work for five stamina. Then I sent him. He put his feet on the rail and hauled until the shutter reached the stop.
+log | Button | final-bell | quiet | Nineteen marks. The beacon came on. Button's counter dropped to zero when the rope fell slack. The game kept both facts on screen because neither one made the other less true.
+group | Invoice,Quilt,Kettle,Prism | final-bell | warm | For a moment we stayed by the railing and watched the beam move over the islands. There was no final score big enough to fill the screen. I was glad. I wanted to see where the light went.
+field | Button | final-bell | warm | We left his bell on the tower rail, where a wave could ring it. The beam swept back across the map. There was something very rude about the sky finally getting clear right after it was all over.
+group | Invoice,Quilt,Kettle,Prism | final-bell | warm | Four companions came back down the ramp with me and the sled. Invoice kept the receipt. Quilt took the exact middle of the deck. Kettle steamed. Prism turned once so it could see the island behind us.
+portrait | Mara | - | quiet | I went in thinking a one-life challenge would teach me how to win without losing anybody. I came out thinking about the difference between a piece of a plan and somebody who had been carrying it.
+memory | Clack,Button | final-bell | warm | So the last page of the log has two names at the bottom. Clack, who got us off the shelf, and Button, who opened the light. It mattered that one move was a mistake and the other was a choice.
+map | Mara | final-bell | warm | Somewhere beyond the mud shelf the beam came back across the water. I could see the little place where it touched the harbor. The whole trip, I thought I was trying to get to that tower. Really, I was trying to send something home.
+credits | Button,Invoice,Clack,Quilt,Kettle,Prism | - | comic | I checked the receipt much later. Invoice had added a charge for keeping it dry. I paid it. I am older now, and I know when the team has earned its money.

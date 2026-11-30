@@ -1,0 +1,1017 @@
+{
+  "episode": "episode-001",
+  "title": "KHU PHỐ BẤT ỔN – TẬP 1: CHUYỆN Ở TIỆM TẠP HÓA, ĐỖ XE & TỔ DÂN PHỐ",
+  "source": "script.md",
+  "sourceSha256": "58c480091f40f542f5ede1068d67f686916ffb983b8072bd38cb2748eec00b2c",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "durationInFrames": 10080,
+  "durationSeconds": 420,
+  "language": "vi",
+  "cast": {
+    "Tèo": {
+      "id": "teo",
+      "preset": "Adam",
+      "rate": 1.06
+    },
+    "Bà Tư": {
+      "id": "ba-tu",
+      "preset": "Mỹ Duyên",
+      "rate": 1.03
+    },
+    "Anh Ba": {
+      "id": "anh-ba",
+      "preset": "Đức Trí",
+      "rate": 1.04
+    },
+    "Chú Tổ Trưởng": {
+      "id": "to-truong",
+      "preset": "Thái Sơn",
+      "rate": 1.02
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "number": 1,
+      "start": 0,
+      "end": 25,
+      "title": "Ra khỏi nhà giữa trưa nắng",
+      "scriptSfx": "Tiếng ve kêu râm ran, tiếng bước chân lạch bạch trên đường nhựa.",
+      "visualPrompt": "2D Vietnamese cartoon animation style, funny anthropomorphic tabby cat character walking down a sunny narrow urban alley at noon, bright harsh sunlight, heat shimmer effect, cheerful expression waving hand toward a small neighborhood grocery store, bold outlines, expressive flat colors, smooth 2D character motion, no text.",
+      "dialogue": [
+        {
+          "id": "s01-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Trưa nay nắng muốn bốc khói luôn trời! Phải làm một chai nước lạnh mới chịu nổi. Chào bà Tư! Trời ơi nay bà mặc cái áo đồ nhìn trẻ ra chục tuổi luôn á!",
+          "spoken": "Trưa nay nắng muốn bốc khói luôn trời! Phải làm một chai nước lạnh mới chịu nổi. Chào bà Tư! Trời ơi nay bà mặc cái áo đồ nhìn trẻ ra chục tuổi luôn á!",
+          "phrases": [
+            "Trưa nay nắng muốn bốc khói luôn trời!",
+            "Phải làm một chai nước lạnh mới chịu nổi.",
+            "Chào bà Tư! Trời ơi nay bà mặc cái áo đồ nhìn trẻ ra chục tuổi luôn á!"
+          ],
+          "sourceLine": "- Tèo: Trưa nay nắng muốn bốc khói luôn trời! Phải làm một chai nước lạnh mới chịu nổi. Chào bà Tư! Trời ơi nay bà mặc cái áo đồ nhìn trẻ ra chục tuổi luôn á!",
+          "direction": null,
+          "delivery": "bright",
+          "rate": 1.11
+        }
+      ],
+      "set": "alley",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "ba-tu"
+      ],
+      "shots": [
+        "s01-shot-1",
+        "s01-shot-2",
+        "s01-shot-3",
+        "s01-shot-4",
+        "s01-shot-5"
+      ]
+    },
+    {
+      "id": "s02",
+      "number": 2,
+      "start": 25,
+      "end": 50,
+      "title": "Gọi nước \"không độ nhưng phải lạnh\"",
+      "scriptSfx": "Tiếng mở cửa tủ lạnh kính, tiếng lạch cạch chai nhựa.",
+      "visualPrompt": "2D cartoon animation, an elderly bulldog shopkeeper smiling behind a cluttered neighborhood grocery counter, opening a glass drink fridge, while a calm deadpan tabby cat leans over asking for a drink with exaggerated hand gestures, comedic facial expressions, vibrant 2D Vietnamese indie animation aesthetic, smooth camera pan.",
+      "dialogue": [
+        {
+          "id": "s02-l01",
+          "role": "Bà Tư",
+          "actors": [
+            "ba-tu"
+          ],
+          "authored": "Cái thằng khéo nịnh! Nay mua gì đây con?",
+          "spoken": "Cái thằng khéo nịnh! Nay mua gì đây con?",
+          "phrases": [
+            "Cái thằng khéo nịnh! Nay mua gì đây con?"
+          ],
+          "sourceLine": "- Bà Tư: Cái thằng khéo nịnh! Nay mua gì đây con?",
+          "direction": null,
+          "delivery": "warm",
+          "rate": 1.03
+        },
+        {
+          "id": "s02-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Bán cho con một chai trà xanh không độ... nhưng mà phải có độ lạnh nha bà. Chai nào lạnh nhất tủ bà lấy cho con, chứ lạnh vừa vừa con uống không vô.",
+          "spoken": "Bán cho con một chai trà xanh không độ... nhưng mà phải có độ lạnh nha bà. Chai nào lạnh nhất tủ bà lấy cho con, chứ lạnh vừa vừa con uống không vô.",
+          "phrases": [
+            "Bán cho con một chai trà xanh không độ... nhưng mà phải có độ lạnh nha bà.",
+            "Chai nào lạnh nhất tủ bà lấy cho con, chứ lạnh vừa vừa con uống không vô."
+          ],
+          "sourceLine": "- Tèo: Bán cho con một chai trà xanh không độ... nhưng mà phải có độ lạnh nha bà. Chai nào lạnh nhất tủ bà lấy cho con, chứ lạnh vừa vừa con uống không vô.",
+          "direction": null,
+          "delivery": "dry",
+          "rate": 1.06
+        }
+      ],
+      "set": "shop",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "ba-tu"
+      ],
+      "shots": [
+        "s02-shot-1",
+        "s02-shot-2",
+        "s02-shot-3",
+        "s02-shot-4",
+        "s02-shot-5"
+      ]
+    },
+    {
+      "id": "s03",
+      "number": 3,
+      "start": 50,
+      "end": 75,
+      "title": "Bắt bẻ chai nước thiếu đầy",
+      "scriptSfx": "Tiếng boing hài hước, tiếng gõ nhẹ vào chai nhựa.",
+      "visualPrompt": "2D comedy animation, a deadpan tabby cat holding up a cold green tea bottle and squinting closely at the top gap with a suspicious expression, tapping the bottle, while the bulldog shopkeeper freezes with a shocked sweat drop on her forehead, expressive 2D cartoon style, clean lineart, comedic timing.",
+      "dialogue": [
+        {
+          "id": "s03-l01",
+          "role": "Bà Tư",
+          "actors": [
+            "ba-tu"
+          ],
+          "authored": "Đây, lạnh buốt tay luôn, 10 ngàn con!",
+          "spoken": "Đây, lạnh buốt tay luôn, 10 ngàn con!",
+          "phrases": [
+            "Đây, lạnh buốt tay luôn, 10 ngàn con!"
+          ],
+          "sourceLine": "- Bà Tư: Đây, lạnh buốt tay luôn, 10 ngàn con!",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.03
+        },
+        {
+          "id": "s03-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Ủa bà ơi... sao chai này nước nó không đầy tới nắp vậy bà? Thiếu mất khúc này rồi nè! Bà có uống bớt miếng nào chưa đó?",
+          "spoken": "Ủa bà ơi... sao chai này nước nó không đầy tới nắp vậy bà? Thiếu mất khúc này rồi nè! Bà có uống bớt miếng nào chưa đó?",
+          "phrases": [
+            "Ủa bà ơi... sao chai này nước nó không đầy tới nắp vậy bà?",
+            "Thiếu mất khúc này rồi nè!",
+            "Bà có uống bớt miếng nào chưa đó?"
+          ],
+          "sourceLine": "- Tèo: Ủa bà ơi... sao chai này nước nó không đầy tới nắp vậy bà? Thiếu mất khúc này rồi nè! Bà có uống bớt miếng nào chưa đó?",
+          "direction": null,
+          "delivery": "suspicious",
+          "rate": 0.99
+        }
+      ],
+      "set": "shop",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "ba-tu"
+      ],
+      "shots": [
+        "s03-shot-1",
+        "s03-shot-2",
+        "s03-shot-3",
+        "s03-shot-4",
+        "s03-shot-5"
+      ]
+    },
+    {
+      "id": "s04",
+      "number": 4,
+      "start": 75,
+      "end": 100,
+      "title": "Đòi lau khô vì sợ \"phong thấp\"",
+      "scriptSfx": "Tiếng bà Tư thở dài ngao ngán, tiếng khăn lau sột soạt.",
+      "visualPrompt": "2D cartoon animation, an annoyed bulldog shopkeeper aggressively wiping condensation off a plastic drink bottle with a cloth towel, angry eyebrows, while the tabby cat stands calmly with a serious face rubbing its paw, small neighborhood shop background with shelves of snacks, funny 2D animation.",
+      "dialogue": [
+        {
+          "id": "s04-l01",
+          "role": "Bà Tư",
+          "actors": [
+            "ba-tu"
+          ],
+          "authored": "Cái chai người ta đóng nguyên đai nguyên kiện, tao uống làm gì!",
+          "spoken": "Cái chai người ta đóng nguyên đai nguyên kiện, tao uống làm gì!",
+          "phrases": [
+            "Cái chai người ta đóng nguyên đai nguyên kiện, tao uống làm gì!"
+          ],
+          "sourceLine": "- Bà Tư: Cái chai người ta đóng nguyên đai nguyên kiện, tao uống làm gì!",
+          "direction": null,
+          "delivery": "annoyed",
+          "rate": 1.09
+        },
+        {
+          "id": "s04-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Dạ con hỏi kỹ vậy thôi, thời buổi này phải cẩn thận. À mà bà ơi, cái chai này nó hơi ướt bên ngoài, bà lau khô giùm con chứ cầm lạnh tay con lắm, con bị phong thấp.",
+          "spoken": "Dạ con hỏi kỹ vậy thôi, thời buổi này phải cẩn thận. À mà bà ơi, cái chai này nó hơi ướt bên ngoài, bà lau khô giùm con chứ cầm lạnh tay con lắm, con bị phong thấp.",
+          "phrases": [
+            "Dạ con hỏi kỹ vậy thôi, thời buổi này phải cẩn thận.",
+            "À mà bà ơi, cái chai này nó hơi ướt bên ngoài, bà lau khô giùm con chứ cầm lạnh tay con lắm, con bị phong thấp."
+          ],
+          "sourceLine": "- Tèo: Dạ con hỏi kỹ vậy thôi, thời buổi này phải cẩn thận. À mà bà ơi, cái chai này nó hơi ướt bên ngoài, bà lau khô giùm con chứ cầm lạnh tay con lắm, con bị phong thấp.",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.06
+        }
+      ],
+      "set": "shop",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "ba-tu"
+      ],
+      "shots": [
+        "s04-shot-1",
+        "s04-shot-2",
+        "s04-shot-3",
+        "s04-shot-4",
+        "s04-shot-5"
+      ]
+    },
+    {
+      "id": "s05",
+      "number": 5,
+      "start": 100,
+      "end": 120,
+      "title": "Đưa tờ 500k và đòi tiền mới",
+      "scriptSfx": "Tiếng rút tiền xột xoạt, tiếng ting châm chọc.",
+      "visualPrompt": "2D comedy animation, a deadpan tabby cat handing over a crisp banknote with a smug polite smile, pointing at the cash register, while the bulldog shopkeeper looks exhausted and exasperated with dark circles under her eyes, expressive 2D cartoon style, humorous visual gag.",
+      "dialogue": [
+        {
+          "id": "s05-l01",
+          "role": "Bà Tư",
+          "actors": [
+            "ba-tu"
+          ],
+          "authored": "Nè! Khô rang rồi đó! Đưa tiền lẹ đi cho tui còn nghỉ trưa!",
+          "spoken": "Nè! Khô rang rồi đó! Đưa tiền lẹ đi cho tui còn nghỉ trưa!",
+          "phrases": [
+            "Nè! Khô rang rồi đó!",
+            "Đưa tiền lẹ đi cho tui còn nghỉ trưa!"
+          ],
+          "sourceLine": "- Bà Tư: Nè! Khô rang rồi đó! Đưa tiền lẹ đi cho tui còn nghỉ trưa!",
+          "direction": null,
+          "delivery": "annoyed",
+          "rate": 1.08
+        },
+        {
+          "id": "s05-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Dạ đây bà, thối con 490 ngàn. Mà bà lựa tờ mới mới giùm con nha, tiền cũ con dị ứng bụi.",
+          "spoken": "Dạ đây bà, thối con 490 ngàn. Mà bà lựa tờ mới mới giùm con nha, tiền cũ con dị ứng bụi.",
+          "phrases": [
+            "Dạ đây bà, thối con 490 ngàn.",
+            "Mà bà lựa tờ mới mới giùm con nha, tiền cũ con dị ứng bụi."
+          ],
+          "sourceLine": "- Tèo: Dạ đây bà, thối con 490 ngàn. Mà bà lựa tờ mới mới giùm con nha, tiền cũ con dị ứng bụi.",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.06
+        }
+      ],
+      "set": "shop",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "ba-tu"
+      ],
+      "shots": [
+        "s05-shot-1",
+        "s05-shot-2",
+        "s05-shot-3",
+        "s05-shot-4",
+        "s05-shot-5"
+      ]
+    },
+    {
+      "id": "s06",
+      "number": 6,
+      "start": 120,
+      "end": 140,
+      "title": "Chốt hạ tiệm tạp hóa",
+      "scriptSfx": "Hiệu ứng lửa bùng sau lưng bà Tư, tiếng Tèo chạy biến.",
+      "visualPrompt": "2D cartoon animation, an angry bulldog shopkeeper with cartoon fire flames erupting behind her head slamming the counter, while the tabby cat backs away calmly talking back and running off down the alley, dynamic comedic motion, bold 2D cartoon art style.",
+      "dialogue": [
+        {
+          "id": "s06-l01",
+          "role": "Bà Tư",
+          "actors": [
+            "ba-tu"
+          ],
+          "authored": "Biến! Không bán nữa! Đi chỗ khác mà mua!",
+          "spoken": "Biến! Không bán nữa! Đi chỗ khác mà mua!",
+          "phrases": [
+            "Biến! Không bán nữa! Đi chỗ khác mà mua!"
+          ],
+          "sourceLine": "- Bà Tư: Biến! Không bán nữa! Đi chỗ khác mà mua!",
+          "direction": null,
+          "delivery": "angry",
+          "rate": 1.14
+        },
+        {
+          "id": "s06-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Ủa gì kỳ vậy?! Bà đang phân biệt đối xử với khách hàng có gu thẩm mỹ cao hả? Con sẽ đánh giá tiệm bà 1 sao trên bản đồ!",
+          "spoken": "Ủa gì kỳ vậy?! Bà đang phân biệt đối xử với khách hàng có gu thẩm mỹ cao hả? Con sẽ đánh giá tiệm bà 1 sao trên bản đồ!",
+          "phrases": [
+            "Ủa gì kỳ vậy?! Bà đang phân biệt đối xử với khách hàng có gu thẩm mỹ cao hả?",
+            "Con sẽ đánh giá tiệm bà 1 sao trên bản đồ!"
+          ],
+          "sourceLine": "- Tèo: Ủa gì kỳ vậy?! Bà đang phân biệt đối xử với khách hàng có gu thẩm mỹ cao hả? Con sẽ đánh giá tiệm bà 1 sao trên bản đồ!",
+          "direction": null,
+          "delivery": "indignant",
+          "rate": 1.1
+        }
+      ],
+      "set": "shop",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "ba-tu"
+      ],
+      "shots": [
+        "s06-shot-1",
+        "s06-shot-2",
+        "s06-shot-3",
+        "s06-shot-4",
+        "s06-shot-5"
+      ]
+    },
+    {
+      "id": "s07",
+      "number": 7,
+      "start": 140,
+      "end": 165,
+      "title": "Về nhà thấy xe chắn cửa",
+      "scriptSfx": "Tiếng thở dài hà, tiếng còi xe máy văng vẳng.",
+      "visualPrompt": "2D cartoon animation, a tabby cat arriving in front of a small Vietnamese house entrance blocked by a large parked scooter, putting hands on hips with a tired annoyed expression, narrow concrete street, daytime lighting, expressive 2D cartoon style.",
+      "dialogue": [
+        {
+          "id": "s07-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Mua nước không được đã bực rồi, về tới nhà còn gặp cảnh này nữa. Ngày nào cũng đậu y như đường của nhà ảnh vậy trời!",
+          "spoken": "Mua nước không được đã bực rồi, về tới nhà còn gặp cảnh này nữa. Ngày nào cũng đậu y như đường của nhà ảnh vậy trời!",
+          "phrases": [
+            "Mua nước không được đã bực rồi, về tới nhà còn gặp cảnh này nữa.",
+            "Ngày nào cũng đậu y như đường của nhà ảnh vậy trời!"
+          ],
+          "sourceLine": "- Tèo: Mua nước không được đã bực rồi, về tới nhà còn gặp cảnh này nữa. Ngày nào cũng đậu y như đường của nhà ảnh vậy trời!",
+          "direction": null,
+          "delivery": "annoyed",
+          "rate": 1.06
+        }
+      ],
+      "set": "street",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "anh-ba"
+      ],
+      "shots": [
+        "s07-shot-1",
+        "s07-shot-2",
+        "s07-shot-3",
+        "s07-shot-4",
+        "s07-shot-5"
+      ]
+    },
+    {
+      "id": "s08",
+      "number": 8,
+      "start": 165,
+      "end": 190,
+      "title": "Lý lẽ \"tối lửa tắt đèn có nhau\"",
+      "scriptSfx": "Tiếng anh Ba húp cà phê sùm sụp đầy tự tin.",
+      "visualPrompt": "2D comedy animation, a muscular cartoon dog neighbor in a tank top holding a glass of iced coffee, leaning casually against a doorway with a smug philosophical grin, while a tabby cat stands nearby listening with a blank stare, humorous 2D animation style.",
+      "dialogue": [
+        {
+          "id": "s08-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Anh Ba ơi! Chiếc xe của anh đậu chắn hết lối đi nhà em rồi, anh dắt xích qua giùm em cái!",
+          "spoken": "Anh Ba ơi! Chiếc xe của anh đậu chắn hết lối đi nhà em rồi, anh dắt xích qua giùm em cái!",
+          "phrases": [
+            "Anh Ba ơi! Chiếc xe của anh đậu chắn hết lối đi nhà em rồi, anh dắt xích qua giùm em cái!"
+          ],
+          "sourceLine": "- Tèo: Anh Ba ơi! Chiếc xe của anh đậu chắn hết lối đi nhà em rồi, anh dắt xích qua giùm em cái!",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.06
+        },
+        {
+          "id": "s08-l02",
+          "role": "Anh Ba",
+          "actors": [
+            "anh-ba"
+          ],
+          "authored": "À, anh đậu tạm xíu thôi mà chú em. Hàng xóm tối lửa tắt đèn có nhau, chú lách qua tí là được chứ gì mà căng thẳng.",
+          "spoken": "À, anh đậu tạm xíu thôi mà chú em. Hàng xóm tối lửa tắt đèn có nhau, chú lách qua tí là được chứ gì mà căng thẳng.",
+          "phrases": [
+            "À, anh đậu tạm xíu thôi mà chú em.",
+            "Hàng xóm tối lửa tắt đèn có nhau, chú lách qua tí là được chứ gì mà căng thẳng."
+          ],
+          "sourceLine": "- Anh Ba: À, anh đậu tạm xíu thôi mà chú em. Hàng xóm tối lửa tắt đèn có nhau, chú lách qua tí là được chứ gì mà căng thẳng.",
+          "direction": null,
+          "delivery": "smug",
+          "rate": 0.99
+        }
+      ],
+      "set": "street",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "anh-ba"
+      ],
+      "shots": [
+        "s08-shot-1",
+        "s08-shot-2",
+        "s08-shot-3",
+        "s08-shot-4",
+        "s08-shot-5"
+      ]
+    },
+    {
+      "id": "s09",
+      "number": 9,
+      "start": 190,
+      "end": 215,
+      "title": "Tèo \"giác ngộ\" và phản đòn",
+      "scriptSfx": "Tiếng nhạc ting ting như vừa ngộ ra chân lý.",
+      "visualPrompt": "2D cartoon animation, a tabby cat nodding slowly with a sudden overly polite innocent smile, sparkling eyes as if enlightened, then turning around toward its house door, while the muscular dog neighbor nods approvingly, 2D comedy animation, clean character design.",
+      "dialogue": [
+        {
+          "id": "s09-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "À... ra là hàng xóm phải san sẻ không gian sống cho nhau. Em hiểu rồi, cảm ơn anh Ba đã khai sáng cho em nha!",
+          "spoken": "À... ra là hàng xóm phải san sẻ không gian sống cho nhau. Em hiểu rồi, cảm ơn anh Ba đã khai sáng cho em nha!",
+          "phrases": [
+            "À... ra là hàng xóm phải san sẻ không gian sống cho nhau.",
+            "Em hiểu rồi, cảm ơn anh Ba đã khai sáng cho em nha!"
+          ],
+          "sourceLine": "- Tèo: À... ra là hàng xóm phải san sẻ không gian sống cho nhau. Em hiểu rồi, cảm ơn anh Ba đã khai sáng cho em nha!",
+          "direction": null,
+          "delivery": "realization",
+          "rate": 1.01
+        },
+        {
+          "id": "s09-l02",
+          "role": "Anh Ba",
+          "actors": [
+            "anh-ba"
+          ],
+          "authored": "Ừ, biết điều vậy là tốt!",
+          "spoken": "Ừ, biết điều vậy là tốt!",
+          "phrases": [
+            "Ừ, biết điều vậy là tốt!"
+          ],
+          "sourceLine": "- Anh Ba: Ừ, biết điều vậy là tốt!",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.04
+        }
+      ],
+      "set": "street",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "anh-ba"
+      ],
+      "shots": [
+        "s09-shot-1",
+        "s09-shot-2",
+        "s09-shot-3",
+        "s09-shot-4",
+        "s09-shot-5"
+      ]
+    },
+    {
+      "id": "s10",
+      "number": 10,
+      "start": 215,
+      "end": 240,
+      "title": "Bày bàn ghế và đắp mặt nạ giữa lối đi",
+      "scriptSfx": "Tiếng kéo bàn ghế két két, tiếng đắp dưa leo bẹp.",
+      "visualPrompt": "2D comedy animation, a deadpan tabby cat dragging a small table and folding chair right in front of a parked scooter in a narrow alley, lying back in a lounge chair with cucumber slices over its eyes, absurd comedic humor, 2D cartoon style.",
+      "dialogue": [
+        {
+          "id": "s10-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "(Lẩm bẩm) Đã dạy người ta triết lý thì phải cho người ta trải nghiệm thực tế mới thấm.",
+          "spoken": "Đã dạy người ta triết lý thì phải cho người ta trải nghiệm thực tế mới thấm.",
+          "phrases": [
+            "Đã dạy người ta triết lý thì phải cho người ta trải nghiệm thực tế mới thấm."
+          ],
+          "sourceLine": "- Tèo: (Lẩm bẩm) Đã dạy người ta triết lý thì phải cho người ta trải nghiệm thực tế mới thấm.",
+          "direction": "Lẩm bẩm",
+          "delivery": "muttered",
+          "rate": 1.02
+        }
+      ],
+      "set": "street",
+      "light": "noon",
+      "cast": [
+        "teo"
+      ],
+      "shots": [
+        "s10-shot-1",
+        "s10-shot-2",
+        "s10-shot-3",
+        "s10-shot-4",
+        "s10-shot-5",
+        "s10-shot-6"
+      ]
+    },
+    {
+      "id": "s11",
+      "number": 11,
+      "start": 240,
+      "end": 260,
+      "title": "Anh Ba bốc hỏa khi không dắt xe ra được",
+      "scriptSfx": "Tiếng gào thét, gân xanh nổi đầy trán anh Ba.",
+      "visualPrompt": "2D cartoon animation, an enraged cartoon dog neighbor shouting with bulging veins on its forehead, clutching its head in frustration, while a calm tabby cat relaxes with cucumber slices on its eyes holding a drink, exaggerated comedic reaction, 2D animation.",
+      "dialogue": [
+        {
+          "id": "s11-l01",
+          "role": "Anh Ba",
+          "actors": [
+            "anh-ba"
+          ],
+          "authored": "Ê Tèo! Cái gì đây?! Mày đem đồ ra giữa đường nằm sao anh dắt xe ra?!",
+          "spoken": "Ê Tèo! Cái gì đây?! Mày đem đồ ra giữa đường nằm sao anh dắt xe ra?!",
+          "phrases": [
+            "Ê Tèo! Cái gì đây?!",
+            "Mày đem đồ ra giữa đường nằm sao anh dắt xe ra?!"
+          ],
+          "sourceLine": "- Anh Ba: Ê Tèo! Cái gì đây?! Mày đem đồ ra giữa đường nằm sao anh dắt xe ra?!",
+          "direction": null,
+          "delivery": "angry",
+          "rate": 1.16
+        },
+        {
+          "id": "s11-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Em nằm tạm xíu thôi mà anh Ba. Hàng xóm tối lửa tắt đèn có nhau, anh vác xe qua đầu em tí là được chứ gì mà căng thẳng!",
+          "spoken": "Em nằm tạm xíu thôi mà anh Ba. Hàng xóm tối lửa tắt đèn có nhau, anh vác xe qua đầu em tí là được chứ gì mà căng thẳng!",
+          "phrases": [
+            "Em nằm tạm xíu thôi mà anh Ba.",
+            "Hàng xóm tối lửa tắt đèn có nhau, anh vác xe qua đầu em tí là được chứ gì mà căng thẳng!"
+          ],
+          "sourceLine": "- Tèo: Em nằm tạm xíu thôi mà anh Ba. Hàng xóm tối lửa tắt đèn có nhau, anh vác xe qua đầu em tí là được chứ gì mà căng thẳng!",
+          "direction": null,
+          "delivery": "dry",
+          "rate": 1.01
+        }
+      ],
+      "set": "street",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "anh-ba"
+      ],
+      "shots": [
+        "s11-shot-1",
+        "s11-shot-2",
+        "s11-shot-3",
+        "s11-shot-4",
+        "s11-shot-5"
+      ]
+    },
+    {
+      "id": "s12",
+      "number": 12,
+      "start": 260,
+      "end": 280,
+      "title": "Đeo tai nghe bật nhạc làm ngơ",
+      "scriptSfx": "Nhạc dance/remix bật max volume át hết tiếng la hét.",
+      "visualPrompt": "2D comedy animation, a tabby cat putting on big headphones and bobbing its head happily to loud music while ignoring a furious dog neighbor yelling in the background, soundwave lines around the headphones, funny 2D cartoon style.",
+      "dialogue": [
+        {
+          "id": "s12-l01",
+          "role": "Anh Ba",
+          "actors": [
+            "anh-ba"
+          ],
+          "authored": "Thằng này bữa nay mày chán sống rồi phải không Tèo?!",
+          "spoken": "Thằng này bữa nay mày chán sống rồi phải không Tèo?!",
+          "phrases": [
+            "Thằng này bữa nay mày chán sống rồi phải không Tèo?!"
+          ],
+          "sourceLine": "- Anh Ba: Thằng này bữa nay mày chán sống rồi phải không Tèo?!",
+          "direction": null,
+          "delivery": "angry",
+          "rate": 1.09
+        },
+        {
+          "id": "s12-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "(Nhạc xập xình vang lên) Dạ em không nghe rõ, anh nói lớn lên chút nữa đi!",
+          "spoken": "Dạ em không nghe rõ, anh nói lớn lên chút nữa đi!",
+          "phrases": [
+            "Dạ em không nghe rõ, anh nói lớn lên chút nữa đi!"
+          ],
+          "sourceLine": "- Tèo: (Nhạc xập xình vang lên) Dạ em không nghe rõ, anh nói lớn lên chút nữa đi!",
+          "direction": "Nhạc xập xình vang lên",
+          "delivery": "smug",
+          "rate": 1.03
+        }
+      ],
+      "set": "street",
+      "light": "noon",
+      "cast": [
+        "teo",
+        "anh-ba"
+      ],
+      "shots": [
+        "s12-shot-1",
+        "s12-shot-2",
+        "s12-shot-3",
+        "s12-shot-4",
+        "s12-shot-5"
+      ]
+    },
+    {
+      "id": "s13",
+      "number": 13,
+      "start": 280,
+      "end": 305,
+      "title": "Chiều tối bị triệu tập ra đầu hẻm",
+      "scriptSfx": "Tiếng còi tuýt tuýt, tiếng loa cầm tay rè rè.",
+      "visualPrompt": "2D cartoon animation, an elderly cartoon badger neighborhood leader in a collared shirt holding a megaphone and notebook in a narrow street at dusk, warm streetlights turning on, while a tabby cat watches with crossed arms and a curious smirk, 2D comedy animation.",
+      "dialogue": [
+        {
+          "id": "s13-l01",
+          "role": "Chú Tổ Trưởng",
+          "actors": [
+            "to-truong"
+          ],
+          "authored": "Alo alo! Bà con chú ý! Hôm nay tổ ta họp đột xuất vì tình trạng mất trật tự khu phố!",
+          "spoken": "Alo alo! Bà con chú ý! Hôm nay tổ ta họp đột xuất vì tình trạng mất trật tự khu phố!",
+          "phrases": [
+            "Alo alo! Bà con chú ý!",
+            "Hôm nay tổ ta họp đột xuất vì tình trạng mất trật tự khu phố!"
+          ],
+          "sourceLine": "- Chú Tổ Trưởng: Alo alo! Bà con chú ý! Hôm nay tổ ta họp đột xuất vì tình trạng mất trật tự khu phố!",
+          "direction": null,
+          "delivery": "announcement",
+          "rate": 1.07
+        },
+        {
+          "id": "s13-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Chiều rồi mà cũng không yên nữa. Coi bộ hôm nay có kịch hay để xem đây.",
+          "spoken": "Chiều rồi mà cũng không yên nữa. Coi bộ hôm nay có kịch hay để xem đây.",
+          "phrases": [
+            "Chiều rồi mà cũng không yên nữa.",
+            "Coi bộ hôm nay có kịch hay để xem đây."
+          ],
+          "sourceLine": "- Tèo: Chiều rồi mà cũng không yên nữa. Coi bộ hôm nay có kịch hay để xem đây.",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.06
+        }
+      ],
+      "set": "meeting",
+      "light": "dusk",
+      "cast": [
+        "teo",
+        "ba-tu",
+        "anh-ba",
+        "to-truong"
+      ],
+      "shots": [
+        "s13-shot-1",
+        "s13-shot-2",
+        "s13-shot-3",
+        "s13-shot-4",
+        "s13-shot-5"
+      ]
+    },
+    {
+      "id": "s14",
+      "number": 14,
+      "start": 305,
+      "end": 330,
+      "title": "Khiếu nại chồng chéo giữa các hàng xóm",
+      "scriptSfx": "Tiếng cãi qua cãi lại rôm rả.",
+      "visualPrompt": "2D comedy animation, a crowded comedic scene in a neighborhood alley at dusk: an angry bulldog shopkeeper pointing accusingly, a muscular dog neighbor complaining with arms raised, and a calm tabby cat standing in the middle looking completely unbothered, expressive 2D cartoon style.",
+      "dialogue": [
+        {
+          "id": "s14-l01",
+          "role": "Bà Tư",
+          "actors": [
+            "ba-tu"
+          ],
+          "authored": "Chú tổ trưởng ơi, cái thằng Tèo trưa nay vô tiệm tui bắt bẻ đủ điều rồi còn đòi đánh giá 1 sao!",
+          "spoken": "Chú tổ trưởng ơi, cái thằng Tèo trưa nay vô tiệm tui bắt bẻ đủ điều rồi còn đòi đánh giá 1 sao!",
+          "phrases": [
+            "Chú tổ trưởng ơi, cái thằng Tèo trưa nay vô tiệm tui bắt bẻ đủ điều rồi còn đòi đánh giá 1 sao!"
+          ],
+          "sourceLine": "- Bà Tư: Chú tổ trưởng ơi, cái thằng Tèo trưa nay vô tiệm tui bắt bẻ đủ điều rồi còn đòi đánh giá 1 sao!",
+          "direction": null,
+          "delivery": "indignant",
+          "rate": 1.12
+        },
+        {
+          "id": "s14-l02",
+          "role": "Anh Ba",
+          "actors": [
+            "anh-ba"
+          ],
+          "authored": "Chú ơi, nó còn bày bàn nằm chặn xe tui giữa lối đi chung nữa!",
+          "spoken": "Chú ơi, nó còn bày bàn nằm chặn xe tui giữa lối đi chung nữa!",
+          "phrases": [
+            "Chú ơi, nó còn bày bàn nằm chặn xe tui giữa lối đi chung nữa!"
+          ],
+          "sourceLine": "- Anh Ba: Chú ơi, nó còn bày bàn nằm chặn xe tui giữa lối đi chung nữa!",
+          "direction": null,
+          "delivery": "indignant",
+          "rate": 1.1
+        }
+      ],
+      "set": "meeting",
+      "light": "dusk",
+      "cast": [
+        "teo",
+        "ba-tu",
+        "anh-ba",
+        "to-truong"
+      ],
+      "shots": [
+        "s14-shot-1",
+        "s14-shot-2",
+        "s14-shot-3",
+        "s14-shot-4",
+        "s14-shot-5"
+      ]
+    },
+    {
+      "id": "s15",
+      "number": 15,
+      "start": 330,
+      "end": 355,
+      "title": "Tèo phản biện \"bảo vệ quyền lợi cư dân\"",
+      "scriptSfx": "Tiếng vù vù lú lẫn của chú tổ trưởng.",
+      "visualPrompt": "2D cartoon animation, a deadpan tabby cat delivering a serious mock-formal speech with dramatic hand gestures, while the elderly badger leader has a confused spinning question-mark expression, comedic 2D cartoon style, clean lineart.",
+      "dialogue": [
+        {
+          "id": "s15-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Dạ thưa chú tổ trưởng, con làm vậy là vì quyền lợi chung! Con kiểm tra chất lượng hàng hóa để bảo vệ sức khỏe bà con, còn nằm giữa đường là để nhắc nhở ý thức giao thông nội khu!",
+          "spoken": "Dạ thưa chú tổ trưởng, con làm vậy là vì quyền lợi chung! Con kiểm tra chất lượng hàng hóa để bảo vệ sức khỏe bà con, còn nằm giữa đường là để nhắc nhở ý thức giao thông nội khu!",
+          "phrases": [
+            "Dạ thưa chú tổ trưởng, con làm vậy là vì quyền lợi chung!",
+            "Con kiểm tra chất lượng hàng hóa để bảo vệ sức khỏe bà con, còn nằm giữa đường là để nhắc nhở ý thức giao thông nội khu!"
+          ],
+          "sourceLine": "- Tèo: Dạ thưa chú tổ trưởng, con làm vậy là vì quyền lợi chung! Con kiểm tra chất lượng hàng hóa để bảo vệ sức khỏe bà con, còn nằm giữa đường là để nhắc nhở ý thức giao thông nội khu!",
+          "direction": null,
+          "delivery": "mock-formal",
+          "rate": 1.13
+        },
+        {
+          "id": "s15-l02",
+          "role": "Chú Tổ Trưởng",
+          "actors": [
+            "to-truong"
+          ],
+          "authored": "Nghe... nghe cũng có lý... ủa mà khoan, sao nghe nó sai sai?!",
+          "spoken": "Nghe... nghe cũng có lý... ủa mà khoan, sao nghe nó sai sai?!",
+          "phrases": [
+            "Nghe... nghe cũng có lý...",
+            "ủa mà khoan, sao nghe nó sai sai?!"
+          ],
+          "sourceLine": "- Chú Tổ Trưởng: Nghe... nghe cũng có lý... ủa mà khoan, sao nghe nó sai sai?!",
+          "direction": null,
+          "delivery": "confused",
+          "rate": 1.01
+        }
+      ],
+      "set": "meeting",
+      "light": "dusk",
+      "cast": [
+        "teo",
+        "ba-tu",
+        "anh-ba",
+        "to-truong"
+      ],
+      "shots": [
+        "s15-shot-1",
+        "s15-shot-2",
+        "s15-shot-3",
+        "s15-shot-4",
+        "s15-shot-5",
+        "s15-shot-6"
+      ]
+    },
+    {
+      "id": "s16",
+      "number": 16,
+      "start": 355,
+      "end": 380,
+      "title": "Đề xuất \"nội quy mới\" ngược đời",
+      "scriptSfx": "Tiếng ồ lên phản đối đồng thanh.",
+      "visualPrompt": "2D comedy animation, a tabby cat holding up a finger presenting ridiculous rules while the bulldog shopkeeper and muscular dog neighbor gasp in shock and protest simultaneously, exaggerated 2D cartoon facial expressions, humorous pacing.",
+      "dialogue": [
+        {
+          "id": "s16-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Theo con, khu phố mình nên ra quy định: ai bán hàng không tươi cười bị phạt 1 chai nước, ai đỗ xe lấn lối phải làm tài xế miễn phí cho cả xóm!",
+          "spoken": "Theo con, khu phố mình nên ra quy định: ai bán hàng không tươi cười bị phạt 1 chai nước, ai đỗ xe lấn lối phải làm tài xế miễn phí cho cả xóm!",
+          "phrases": [
+            "Theo con, khu phố mình nên ra quy định: ai bán hàng không tươi cười bị phạt 1 chai nước, ai đỗ xe lấn lối phải làm tài xế miễn phí cho cả xóm!"
+          ],
+          "sourceLine": "- Tèo: Theo con, khu phố mình nên ra quy định: ai bán hàng không tươi cười bị phạt 1 chai nước, ai đỗ xe lấn lối phải làm tài xế miễn phí cho cả xóm!",
+          "direction": null,
+          "delivery": "conversational",
+          "rate": 1.06
+        },
+        {
+          "id": "s16-l02",
+          "role": "Bà Tư & Anh Ba",
+          "actors": [
+            "ba-tu",
+            "anh-ba"
+          ],
+          "authored": "Cái gì?! Vô lý hết sức!",
+          "spoken": "Cái gì?! Vô lý hết sức!",
+          "phrases": [
+            "Cái gì?! Vô lý hết sức!"
+          ],
+          "sourceLine": "- Bà Tư & Anh Ba: Cái gì?! Vô lý hết sức!",
+          "direction": null,
+          "delivery": "surprised",
+          "rate": 1.14
+        }
+      ],
+      "set": "meeting",
+      "light": "dusk",
+      "cast": [
+        "teo",
+        "ba-tu",
+        "anh-ba",
+        "to-truong"
+      ],
+      "shots": [
+        "s16-shot-1",
+        "s16-shot-2",
+        "s16-shot-3",
+        "s16-shot-4",
+        "s16-shot-5",
+        "s16-shot-6"
+      ]
+    },
+    {
+      "id": "s17",
+      "number": 17,
+      "start": 380,
+      "end": 405,
+      "title": "Cú xoay chuyển bất ngờ của chú tổ trưởng",
+      "scriptSfx": "Tiếng đóng sổ cộp, tiếng bước chân tản ra.",
+      "visualPrompt": "2D comedy animation, an exhausted elderly badger leader snapping a notebook shut and waving everyone away at dusk, while a persistent tabby cat follows holding a pen ready to dictate more rules, funny 2D cartoon style, warm evening tones.",
+      "dialogue": [
+        {
+          "id": "s17-l01",
+          "role": "Chú Tổ Trưởng",
+          "actors": [
+            "to-truong"
+          ],
+          "authored": "Khoan đã... ý kiến này cũng đáng để... à mà thôi, giải tán! Ai về nhà nấy đi cho tôi nhờ!",
+          "spoken": "Khoan đã... ý kiến này cũng đáng để... à mà thôi, giải tán! Ai về nhà nấy đi cho tôi nhờ!",
+          "phrases": [
+            "Khoan đã... ý kiến này cũng đáng để...",
+            "à mà thôi, giải tán!",
+            "Ai về nhà nấy đi cho tôi nhờ!"
+          ],
+          "sourceLine": "- Chú Tổ Trưởng: Khoan đã... ý kiến này cũng đáng để... à mà thôi, giải tán! Ai về nhà nấy đi cho tôi nhờ!",
+          "direction": null,
+          "delivery": "exasperated",
+          "rate": 1.08
+        },
+        {
+          "id": "s17-l02",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Ủa chú chưa ghi biên bản mà chú? Để con đọc tiếp điều khoản thứ ba cho chú ghi!",
+          "spoken": "Ủa chú chưa ghi biên bản mà chú? Để con đọc tiếp điều khoản thứ ba cho chú ghi!",
+          "phrases": [
+            "Ủa chú chưa ghi biên bản mà chú?",
+            "Để con đọc tiếp điều khoản thứ ba cho chú ghi!"
+          ],
+          "sourceLine": "- Tèo: Ủa chú chưa ghi biên bản mà chú? Để con đọc tiếp điều khoản thứ ba cho chú ghi!",
+          "direction": null,
+          "delivery": "bright",
+          "rate": 1.12
+        }
+      ],
+      "set": "meeting",
+      "light": "dusk",
+      "cast": [
+        "teo",
+        "ba-tu",
+        "anh-ba",
+        "to-truong"
+      ],
+      "shots": [
+        "s17-shot-1",
+        "s17-shot-2",
+        "s17-shot-3",
+        "s17-shot-4",
+        "s17-shot-5",
+        "s17-shot-6"
+      ]
+    },
+    {
+      "id": "s18",
+      "number": 18,
+      "start": 405,
+      "end": 420,
+      "title": "Kết mở \"bất ổn\" của khu phố",
+      "scriptSfx": "Tiếng chó sủa, tiếng còi xe, tiếng nhạc dạo cuối tập tèn ten.",
+      "visualPrompt": "2D cartoon animation, a funny outro shot of a narrow Vietnamese neighborhood street at night under warm lights, a deadpan tabby cat waving cheerfully toward the viewer while chaotic silhouettes of neighbors argue in the background, bold 2D cartoon style, comedic ending frame.",
+      "dialogue": [
+        {
+          "id": "s18-l01",
+          "role": "Tèo",
+          "actors": [
+            "teo"
+          ],
+          "authored": "Khu phố này đúng là ngày nào cũng vui như trẩy hội. Hẹn mọi người ở tập sau nha, đừng ai nghỉ chơi với con!",
+          "spoken": "Khu phố này đúng là ngày nào cũng vui như trẩy hội. Hẹn mọi người ở tập sau nha, đừng ai nghỉ chơi với con!",
+          "phrases": [
+            "Khu phố này đúng là ngày nào cũng vui như trẩy hội.",
+            "Hẹn mọi người ở tập sau nha, đừng ai nghỉ chơi với con!"
+          ],
+          "sourceLine": "- Tèo: Khu phố này đúng là ngày nào cũng vui như trẩy hội. Hẹn mọi người ở tập sau nha, đừng ai nghỉ chơi với con!",
+          "direction": null,
+          "delivery": "warm",
+          "rate": 1.07
+        }
+      ],
+      "set": "meeting",
+      "light": "night",
+      "cast": [
+        "teo",
+        "ba-tu",
+        "anh-ba",
+        "to-truong"
+      ],
+      "shots": [
+        "s18-shot-1",
+        "s18-shot-2",
+        "s18-shot-3",
+        "s18-shot-4"
+      ]
+    }
+  ]
+}

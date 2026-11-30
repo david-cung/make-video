@@ -1,0 +1,67 @@
+{
+  "id": "emerald-quality-demo",
+  "title": "Clip and the Run Button",
+  "game": "emerald",
+  "generation": 3,
+  "region": "hoenn",
+  "fictional": true,
+  "language": "en",
+  "narrator": {
+    "id": "mica",
+    "name": "Mica",
+    "voice": "af_heart",
+    "locale": "en-us",
+    "version": 1
+  },
+  "beats": [
+    {
+      "id": "meet-clip",
+      "act": 1,
+      "emotion": "pride",
+      "deliveryRate": 1.03,
+      "alternateTake": true,
+      "tailFrames": 11,
+      "narration": "I picked Mudkip because I wanted a partner who could read the room. He bit my clipboard. I called him Clip. He kept the clipboard.",
+      "pronunciations": {
+        "Mudkip": "Mud Kip"
+      },
+      "evidence": [
+        "starter"
+      ],
+      "leadFrames": 32
+    },
+    {
+      "id": "wrong-button",
+      "act": 2,
+      "emotion": "embarrassment",
+      "deliveryRate": 1.0,
+      "alternateTake": true,
+      "tailFrames": 15,
+      "narration": "On Route one oh one, a Poochyena stepped out of the grass. I reached for a Poké Ball. My thumb selected Run. Apparently, I was the encounter.",
+      "pronunciations": {
+        "Poochyena": "Pooch ee en uh",
+        "Poké Ball": "Poh kay ball"
+      },
+      "evidence": [
+        "route101",
+        "route101-run"
+      ]
+    },
+    {
+      "id": "rock-tomb",
+      "act": 3,
+      "emotion": "fear",
+      "deliveryRate": 1.0,
+      "alternateTake": true,
+      "tailFrames": 19,
+      "narration": "Then Nosepass dropped a rock on Clip. He stayed up, just. I had a turn to show off or get him out. I finally looked up.",
+      "pronunciations": {
+        "Nosepass": "Nose Pass"
+      },
+      "evidence": [
+        "nosepass-rock-two",
+        "switch-receipt"
+      ]
+    }
+  ]
+}

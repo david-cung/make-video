@@ -1,0 +1,33 @@
+{
+  "takes": {
+    "s02-l02-p01-teo": {"through":"không độ...", "pauseMs":260, "rates":[1.14,1.04], "latestEnd":10.96, "intent":"Gọi tên món nhanh, ngập một nhịp rồi nói rõ chữ lạnh."},
+    "s05-l02-p02-teo": {"through":"nha,", "pauseMs":270, "rates":[1.15,1.02], "latestEnd":13.65, "intent":"Mở lời lễ phép, tiết lộ lý do dị ứng bụi bằng giọng tỉnh."},
+    "s06-l01-p01-ba-tu": {"through":"nữa!", "pauseMs":145, "rates":[1.19,1.10], "latestEnd":4.90, "intent":"Nén lời quát đầu và đẩy câu đuổi khách tới trước."},
+    "s09-l01-p02-teo": {"through":"rồi,", "pauseMs":190, "rates":[1.10,1.04], "latestEnd":10.8, "intent":"Đồng ý nhanh rồi cảm ơn quá lịch sự một cách có chủ đích."},
+    "s11-l02-p02-teo": {"through":"có nhau,", "pauseMs":255, "rates":[1.11,1.16], "latestEnd":15.92, "intent":"Nhắc y nguyên lý lẽ của Anh Ba rồi mới bật đề nghị vác xe."},
+    "s12-l02-p01-teo": {"through":"rõ,", "pauseMs":210, "rates":[1.08,1.06], "latestEnd":12.35, "intent":"Giả vờ lễ phép và buông câu nói lớn lên qua tiếng nhạc."},
+    "s15-l01-p02-teo": {"through":"bà con,", "pauseMs":180, "rates":[1.14,1.17], "latestEnd":11.99, "intent":"Đọc lời biện hộ trơn tru như học thuộc, tách rõ hai lý do."},
+    "s15-l02-p02-to-truong": {"through":"khoan,", "pauseMs":165, "rates":[1.17,1.04], "latestEnd":19.4, "intent":"Khựng lại giữa lúc đồng ý, rồi ngờ ngợ ở chữ sai sai."},
+    "s17-l01-p02-to-truong": {"pauseMs":0, "rates":[1.22], "latestEnd":5.54, "intent":"Bẻ câu nhanh sau phần cân nhắc rồi chốt dứt ở giải tán."}
+  },
+  "starts": {
+    "s09-l02-p01-anh-ba": 11.15,
+    "s15-l02-p01-to-truong": 12.75,
+    "s15-l02-p02-to-truong": 14.65,
+    "s16-l02-p01-ba-tu": 11.6,
+    "s16-l02-p01-anh-ba": 11.64
+  },
+  "shots": {
+    "s09": {"s09-shot-4": 11.08},
+    "s16": {"s16-shot-4": 9.6, "s16-shot-5": 11.6}
+  },
+  "scoreHolds": {
+    "s02": [9.15, 11.05],
+    "s05": [10.4, 13.2],
+    "s06": [0.0, 4.0],
+    "s09": [7.0, 11.2],
+    "s11": [11.0, 15.6],
+    "s15": [12.3, 18.5],
+    "s17": [3.35, 5.55]
+  }
+}

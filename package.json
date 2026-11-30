@@ -8,7 +8,9 @@
     "typecheck": "tsc --noEmit",
     "create": "node scripts/create-video.mjs",
     "animation:create": "node animation-studio/scripts/studio.mjs",
-    "animation:studio": "remotion studio animation-studio/src/index.tsx"
+    "animation:studio": "remotion studio animation-studio/src/index.tsx",
+    "animated-storytelling": "node animation-studio/storytelling/studio.mjs",
+    "pokemon-storytelling": "node animation-studio/pokemon/studio.mjs"
   },
   "engines": {
     "node": ">=20"

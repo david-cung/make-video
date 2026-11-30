@@ -1,0 +1,791 @@
+{
+  "episode": "episode-001",
+  "title": "KHU PHỐ BẤT ỔN – TẬP 1: CHUYỆN Ở TIỆM TẠP HÓA, ĐỖ XE & TỔ DÂN PHỐ",
+  "source": "script.md",
+  "sourceSha256": "58c480091f40f542f5ede1068d67f686916ffb983b8072bd38cb2748eec00b2c",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "durationInFrames": 10080,
+  "durationSeconds": 420,
+  "frameUnits": "scene-relative",
+  "scenes": [
+    {
+      "id": "s01",
+      "startFrame": 0,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s01-shot-1",
+          "camera": "wide",
+          "action": "walk",
+          "start": 0,
+          "end": 106
+        },
+        {
+          "id": "s01-shot-2",
+          "camera": "teo",
+          "action": "heat",
+          "start": 106,
+          "end": 223
+        },
+        {
+          "id": "s01-shot-3",
+          "camera": "wide",
+          "action": "arrive",
+          "start": 223,
+          "end": 322
+        },
+        {
+          "id": "s01-shot-4",
+          "camera": "teo",
+          "action": "wave",
+          "start": 322,
+          "end": 463
+        },
+        {
+          "id": "s01-shot-5",
+          "camera": "ba-tu",
+          "action": "smile",
+          "start": 463,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "startFrame": 600,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s02-shot-1",
+          "camera": "wide",
+          "action": "counter",
+          "start": 0,
+          "end": 53
+        },
+        {
+          "id": "s02-shot-2",
+          "camera": "ba-tu",
+          "action": "smile",
+          "start": 53,
+          "end": 168
+        },
+        {
+          "id": "s02-shot-3",
+          "camera": "teo",
+          "action": "order",
+          "start": 168,
+          "end": 312
+        },
+        {
+          "id": "s02-shot-4",
+          "camera": "two",
+          "action": "order",
+          "start": 312,
+          "end": 451
+        },
+        {
+          "id": "s02-shot-5",
+          "camera": "fridge",
+          "action": "fridge",
+          "start": 451,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "startFrame": 1200,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s03-shot-1",
+          "camera": "two",
+          "action": "offer",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "id": "s03-shot-2",
+          "camera": "bottle",
+          "action": "inspect",
+          "start": 142,
+          "end": 233
+        },
+        {
+          "id": "s03-shot-3",
+          "camera": "teo",
+          "action": "inspect",
+          "start": 233,
+          "end": 341
+        },
+        {
+          "id": "s03-shot-4",
+          "camera": "bottle",
+          "action": "tap",
+          "start": 341,
+          "end": 468
+        },
+        {
+          "id": "s03-shot-5",
+          "camera": "ba-tu",
+          "action": "shock",
+          "start": 468,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "startFrame": 1800,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s04-shot-1",
+          "camera": "ba-tu",
+          "action": "deny",
+          "start": 0,
+          "end": 166
+        },
+        {
+          "id": "s04-shot-2",
+          "camera": "two",
+          "action": "explain",
+          "start": 166,
+          "end": 310
+        },
+        {
+          "id": "s04-shot-3",
+          "camera": "teo",
+          "action": "cold",
+          "start": 310,
+          "end": 439
+        },
+        {
+          "id": "s04-shot-4",
+          "camera": "bottle",
+          "action": "wipe",
+          "start": 439,
+          "end": 530
+        },
+        {
+          "id": "s04-shot-5",
+          "camera": "ba-tu",
+          "action": "wipe",
+          "start": 530,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "startFrame": 2400,
+      "frames": 480,
+      "shots": [
+        {
+          "id": "s05-shot-1",
+          "camera": "ba-tu",
+          "action": "impatient",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "id": "s05-shot-2",
+          "camera": "cash",
+          "action": "pay",
+          "start": 142,
+          "end": 223
+        },
+        {
+          "id": "s05-shot-3",
+          "camera": "teo",
+          "action": "pay",
+          "start": 223,
+          "end": 331
+        },
+        {
+          "id": "s05-shot-4",
+          "camera": "ba-tu",
+          "action": "stare",
+          "start": 331,
+          "end": 422
+        },
+        {
+          "id": "s05-shot-5",
+          "camera": "two",
+          "action": "stare",
+          "start": 422,
+          "end": 480
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "startFrame": 2880,
+      "frames": 480,
+      "shots": [
+        {
+          "id": "s06-shot-1",
+          "camera": "ba-tu",
+          "action": "slam",
+          "start": 0,
+          "end": 118
+        },
+        {
+          "id": "s06-shot-2",
+          "camera": "two",
+          "action": "threat",
+          "start": 118,
+          "end": 221
+        },
+        {
+          "id": "s06-shot-3",
+          "camera": "teo",
+          "action": "threat",
+          "start": 221,
+          "end": 322
+        },
+        {
+          "id": "s06-shot-4",
+          "camera": "ba-tu",
+          "action": "rage",
+          "start": 322,
+          "end": 386
+        },
+        {
+          "id": "s06-shot-5",
+          "camera": "wide",
+          "action": "run",
+          "start": 386,
+          "end": 480
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "startFrame": 3360,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s07-shot-1",
+          "camera": "wide",
+          "action": "walk",
+          "start": 0,
+          "end": 91
+        },
+        {
+          "id": "s07-shot-2",
+          "camera": "scooter",
+          "action": "block",
+          "start": 91,
+          "end": 202
+        },
+        {
+          "id": "s07-shot-3",
+          "camera": "teo",
+          "action": "annoyed",
+          "start": 202,
+          "end": 374
+        },
+        {
+          "id": "s07-shot-4",
+          "camera": "wide",
+          "action": "test-gap",
+          "start": 374,
+          "end": 480
+        },
+        {
+          "id": "s07-shot-5",
+          "camera": "anh-ba",
+          "action": "coffee",
+          "start": 480,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "startFrame": 3960,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s08-shot-1",
+          "camera": "wide",
+          "action": "block",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "id": "s08-shot-2",
+          "camera": "teo",
+          "action": "point-bike",
+          "start": 48,
+          "end": 230
+        },
+        {
+          "id": "s08-shot-3",
+          "camera": "anh-ba",
+          "action": "coffee",
+          "start": 230,
+          "end": 365
+        },
+        {
+          "id": "s08-shot-4",
+          "camera": "two",
+          "action": "smug",
+          "start": 365,
+          "end": 485
+        },
+        {
+          "id": "s08-shot-5",
+          "camera": "teo",
+          "action": "stare",
+          "start": 485,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "startFrame": 4560,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s09-shot-1",
+          "camera": "teo",
+          "action": "realize",
+          "start": 0,
+          "end": 115
+        },
+        {
+          "id": "s09-shot-2",
+          "camera": "two",
+          "action": "nod",
+          "start": 115,
+          "end": 259
+        },
+        {
+          "id": "s09-shot-3",
+          "camera": "teo",
+          "action": "realize",
+          "start": 259,
+          "end": 312
+        },
+        {
+          "id": "s09-shot-4",
+          "camera": "anh-ba",
+          "action": "smug",
+          "start": 312,
+          "end": 408
+        },
+        {
+          "id": "s09-shot-5",
+          "camera": "wide",
+          "action": "exit",
+          "start": 408,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "startFrame": 5160,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s10-shot-1",
+          "camera": "wide",
+          "action": "drag",
+          "start": 0,
+          "end": 108
+        },
+        {
+          "id": "s10-shot-2",
+          "camera": "chair",
+          "action": "drag",
+          "start": 108,
+          "end": 211
+        },
+        {
+          "id": "s10-shot-3",
+          "camera": "chair",
+          "action": "open-chair",
+          "start": 211,
+          "end": 305
+        },
+        {
+          "id": "s10-shot-4",
+          "camera": "wide",
+          "action": "sit",
+          "start": 305,
+          "end": 408
+        },
+        {
+          "id": "s10-shot-5",
+          "camera": "teo",
+          "action": "cucumber",
+          "start": 408,
+          "end": 504
+        },
+        {
+          "id": "s10-shot-6",
+          "camera": "wide",
+          "action": "relax",
+          "start": 504,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "startFrame": 5760,
+      "frames": 480,
+      "shots": [
+        {
+          "id": "s11-shot-1",
+          "camera": "scooter",
+          "action": "pull-bike",
+          "start": 0,
+          "end": 67
+        },
+        {
+          "id": "s11-shot-2",
+          "camera": "anh-ba",
+          "action": "rage",
+          "start": 67,
+          "end": 163
+        },
+        {
+          "id": "s11-shot-3",
+          "camera": "teo",
+          "action": "relax",
+          "start": 163,
+          "end": 264
+        },
+        {
+          "id": "s11-shot-4",
+          "camera": "two",
+          "action": "deadpan",
+          "start": 264,
+          "end": 384
+        },
+        {
+          "id": "s11-shot-5",
+          "camera": "anh-ba",
+          "action": "shock",
+          "start": 384,
+          "end": 480
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "startFrame": 6240,
+      "frames": 480,
+      "shots": [
+        {
+          "id": "s12-shot-1",
+          "camera": "anh-ba",
+          "action": "rage",
+          "start": 0,
+          "end": 125
+        },
+        {
+          "id": "s12-shot-2",
+          "camera": "teo",
+          "action": "headphones",
+          "start": 125,
+          "end": 196
+        },
+        {
+          "id": "s12-shot-3",
+          "camera": "teo",
+          "action": "bob",
+          "start": 196,
+          "end": 298
+        },
+        {
+          "id": "s12-shot-4",
+          "camera": "two",
+          "action": "bob",
+          "start": 298,
+          "end": 384
+        },
+        {
+          "id": "s12-shot-5",
+          "camera": "anh-ba",
+          "action": "exasperated",
+          "start": 384,
+          "end": 480
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "startFrame": 6720,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s13-shot-1",
+          "camera": "wide",
+          "action": "gather",
+          "start": 0,
+          "end": 77
+        },
+        {
+          "id": "s13-shot-2",
+          "camera": "to-truong",
+          "action": "announce",
+          "start": 77,
+          "end": 259
+        },
+        {
+          "id": "s13-shot-3",
+          "camera": "teo",
+          "action": "smile",
+          "start": 259,
+          "end": 418
+        },
+        {
+          "id": "s13-shot-4",
+          "camera": "group",
+          "action": "gather",
+          "start": 418,
+          "end": 523
+        },
+        {
+          "id": "s13-shot-5",
+          "camera": "to-truong",
+          "action": "gather",
+          "start": 523,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "startFrame": 7320,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s14-shot-1",
+          "camera": "wide",
+          "action": "gather",
+          "start": 0,
+          "end": 53
+        },
+        {
+          "id": "s14-shot-2",
+          "camera": "ba-tu",
+          "action": "accuse",
+          "start": 53,
+          "end": 202
+        },
+        {
+          "id": "s14-shot-3",
+          "camera": "teo",
+          "action": "stare",
+          "start": 202,
+          "end": 247
+        },
+        {
+          "id": "s14-shot-4",
+          "camera": "anh-ba",
+          "action": "accuse",
+          "start": 247,
+          "end": 406
+        },
+        {
+          "id": "s14-shot-5",
+          "camera": "group",
+          "action": "argue",
+          "start": 406,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "startFrame": 7920,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s15-shot-1",
+          "camera": "group",
+          "action": "gather",
+          "start": 0,
+          "end": 34
+        },
+        {
+          "id": "s15-shot-2",
+          "camera": "teo",
+          "action": "speech",
+          "start": 34,
+          "end": 170
+        },
+        {
+          "id": "s15-shot-3",
+          "camera": "two",
+          "action": "speech",
+          "start": 170,
+          "end": 290
+        },
+        {
+          "id": "s15-shot-4",
+          "camera": "to-truong",
+          "action": "nod",
+          "start": 290,
+          "end": 360
+        },
+        {
+          "id": "s15-shot-5",
+          "camera": "to-truong",
+          "action": "confused",
+          "start": 360,
+          "end": 504
+        },
+        {
+          "id": "s15-shot-6",
+          "camera": "group",
+          "action": "stare",
+          "start": 504,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "startFrame": 8520,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s16-shot-1",
+          "camera": "group",
+          "action": "gather",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "id": "s16-shot-2",
+          "camera": "teo",
+          "action": "rules",
+          "start": 48,
+          "end": 190
+        },
+        {
+          "id": "s16-shot-3",
+          "camera": "ba-tu",
+          "action": "shock",
+          "start": 190,
+          "end": 274
+        },
+        {
+          "id": "s16-shot-4",
+          "camera": "teo",
+          "action": "rules",
+          "start": 274,
+          "end": 372
+        },
+        {
+          "id": "s16-shot-5",
+          "camera": "group",
+          "action": "protest",
+          "start": 372,
+          "end": 480
+        },
+        {
+          "id": "s16-shot-6",
+          "camera": "to-truong",
+          "action": "exasperated",
+          "start": 480,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "startFrame": 9120,
+      "frames": 600,
+      "shots": [
+        {
+          "id": "s17-shot-1",
+          "camera": "to-truong",
+          "action": "think",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "id": "s17-shot-2",
+          "camera": "group",
+          "action": "dismiss",
+          "start": 122,
+          "end": 233
+        },
+        {
+          "id": "s17-shot-3",
+          "camera": "notebook",
+          "action": "close-book",
+          "start": 233,
+          "end": 288
+        },
+        {
+          "id": "s17-shot-4",
+          "camera": "teo",
+          "action": "pen",
+          "start": 288,
+          "end": 427
+        },
+        {
+          "id": "s17-shot-5",
+          "camera": "wide",
+          "action": "disperse",
+          "start": 427,
+          "end": 528
+        },
+        {
+          "id": "s17-shot-6",
+          "camera": "teo",
+          "action": "shrug",
+          "start": 528,
+          "end": 600
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "startFrame": 9720,
+      "frames": 360,
+      "shots": [
+        {
+          "id": "s18-shot-1",
+          "camera": "wide",
+          "action": "night",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "id": "s18-shot-2",
+          "camera": "teo",
+          "action": "wave",
+          "start": 48,
+          "end": 206
+        },
+        {
+          "id": "s18-shot-3",
+          "camera": "group",
+          "action": "argue",
+          "start": 206,
+          "end": 275
+        },
+        {
+          "id": "s18-shot-4",
+          "camera": "wide",
+          "action": "wave",
+          "start": 275,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

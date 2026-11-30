@@ -1,0 +1,1926 @@
+{
+  "episode": "episode-001",
+  "title": "KHU PHỐ BẤT ỔN – TẬP 1: CHUYỆN Ở TIỆM TẠP HÓA, ĐỖ XE & TỔ DÂN PHỐ",
+  "source": "script.md",
+  "sourceSha256": "58c480091f40f542f5ede1068d67f686916ffb983b8072bd38cb2748eec00b2c",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "durationInFrames": 10080,
+  "durationSeconds": 420,
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/355e702e44394e45d5861e369d984f4878c491a014c85837af16a3135800e6cb.wav",
+          "sceneId": "s01",
+          "frame": 17,
+          "start": 0.7083333333333334,
+          "duration": 1.783896,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/57c2fd5db5c66ea0aab2d40d43957ee6e3d8d8ba73f1da27e92127d1b12570ef.wav",
+          "sceneId": "s01",
+          "frame": 64,
+          "start": 2.6666666666666665,
+          "duration": 1.997521,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/0c3d7b276f01c972b39717b8d39e0ad38b38d7d5045a79e912efccaaea9cda08.wav",
+          "sceneId": "s01",
+          "frame": 150,
+          "start": 6.25,
+          "duration": 3.657396,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s01",
+          "frame": 0,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-light.wav",
+          "sceneId": "s01",
+          "frame": 0,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s01",
+          "frame": 10,
+          "start": 0.4166666666666667,
+          "duration": 3,
+          "gainDb": -12,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/door.wav",
+          "sceneId": "s01",
+          "frame": 233,
+          "start": 9.708333333333334,
+          "duration": 0.9,
+          "gainDb": -14,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s01",
+          "frame": 504,
+          "start": 21,
+          "duration": 3,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng ve kêu râm ran, tiếng bước chân lạch bạch trên đường nhựa.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s02",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/2d89e2ef47976631b53b640f5aea704916f7b178279663e1691394a3bc3a5bee.wav",
+          "sceneId": "s02",
+          "frame": 624,
+          "start": 1,
+          "duration": 3.163958,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/65c6a9505f424304e604de0c19d65032224a06ae677216ff8f9bc43ea42dbeb3.wav",
+          "sceneId": "s02",
+          "frame": 770,
+          "start": 7.083333333333333,
+          "duration": 3.753396,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/1ae693d4172d366da61983dab69fbf12c0f7521b091df3b790f672519635a141.wav",
+          "sceneId": "s02",
+          "frame": 865,
+          "start": 11.041666666666666,
+          "duration": 3.6785,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/shop.wav",
+          "sceneId": "s02",
+          "frame": 600,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-light.wav",
+          "sceneId": "s02",
+          "frame": 600,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/fridge.wav",
+          "sceneId": "s02",
+          "frame": 1054,
+          "start": 18.916666666666668,
+          "duration": 1,
+          "gainDb": -15,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/bottle.wav",
+          "sceneId": "s02",
+          "frame": 1092,
+          "start": 20.5,
+          "duration": 0.43,
+          "gainDb": -16,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng mở cửa tủ lạnh kính, tiếng lạch cạch chai nhựa.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/00b72c79d4e3556f9cfe58360086ad402f6ce41e7d148d860f21cfb83c4ba1f9.wav",
+          "sceneId": "s03",
+          "frame": 1219,
+          "start": 0.7916666666666666,
+          "duration": 3.033937,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/02e13a2b0afecf17aec77e8a2338d961a8d3337d39fe0ca7fb14c37d5359a756.wav",
+          "sceneId": "s03",
+          "frame": 1358,
+          "start": 6.583333333333333,
+          "duration": 3.577729,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/1635df9543f1ba33c831eb28d0b25638aa9e7e5c4896d228ab1f3b1fe84f84ae.wav",
+          "sceneId": "s03",
+          "frame": 1448,
+          "start": 10.333333333333334,
+          "duration": 1.484396,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/489fa5e262da3c1f631af80a7350fff3cb0202946b8c6382086fdbbd728eb0b6.wav",
+          "sceneId": "s03",
+          "frame": 1488,
+          "start": 12,
+          "duration": 1.998521,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/shop.wav",
+          "sceneId": "s03",
+          "frame": 1200,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s03",
+          "frame": 1200,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/bottle.wav",
+          "sceneId": "s03",
+          "frame": 1213,
+          "start": 0.5416666666666666,
+          "duration": 0.43,
+          "gainDb": -14,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/boing.wav",
+          "sceneId": "s03",
+          "frame": 1345,
+          "start": 6.041666666666667,
+          "duration": 0.8,
+          "gainDb": -21,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/tap.wav",
+          "sceneId": "s03",
+          "frame": 1548,
+          "start": 14.5,
+          "duration": 0.22,
+          "gainDb": -8,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/tap.wav",
+          "sceneId": "s03",
+          "frame": 1563,
+          "start": 15.125,
+          "duration": 0.22,
+          "gainDb": -13,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng boing hài hước, tiếng gõ nhẹ vào chai nhựa.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/b9e2fe33a05649f0e8ef0059709e1054d5d884b4dd158fda3103ef8bd3fb5210.wav",
+          "sceneId": "s04",
+          "frame": 1819,
+          "start": 0.7916666666666666,
+          "duration": 3.756896,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/3131e64a854b225fd4b7b5ed3da2fe2ebad6ffc019b4ef6432845c29b6fb4006.wav",
+          "sceneId": "s04",
+          "frame": 1970,
+          "start": 7.083333333333333,
+          "duration": 2.848417,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/cf244417ca70916827cbddc6f02cc8366eb22c02890122f9b6e4149c834c1955.wav",
+          "sceneId": "s04",
+          "frame": 2043,
+          "start": 10.125,
+          "duration": 5.716896,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/shop.wav",
+          "sceneId": "s04",
+          "frame": 1800,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s04",
+          "frame": 1800,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/sigh.wav",
+          "sceneId": "s04",
+          "frame": 2228,
+          "start": 17.833333333333332,
+          "duration": 0.96,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/cloth.wav",
+          "sceneId": "s04",
+          "frame": 2249,
+          "start": 18.708333333333332,
+          "duration": 0.43,
+          "gainDb": -10,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/cloth.wav",
+          "sceneId": "s04",
+          "frame": 2268,
+          "start": 19.5,
+          "duration": 0.43,
+          "gainDb": -13,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/cloth.wav",
+          "sceneId": "s04",
+          "frame": 2297,
+          "start": 20.708333333333332,
+          "duration": 0.43,
+          "gainDb": -15,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng bà Tư thở dài ngao ngán, tiếng khăn lau sột soạt.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 20,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/83a61b4de70e6b6688cb0617fd161d20782e4fbe3c4b1fb30efab3af64335372.wav",
+          "sceneId": "s05",
+          "frame": 2417,
+          "start": 0.7083333333333334,
+          "duration": 2.066146,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/45f39bb513b68cf50add44fdc89c73ed9c30182d1ce7ab8a1b0df42e7ac07dd0.wav",
+          "sceneId": "s05",
+          "frame": 2471,
+          "start": 2.9583333333333335,
+          "duration": 2.623958,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/cf9da66431f7347ed19a0ae237c21a6f0110de179c59c7da2b3d4576cd6eee12.wav",
+          "sceneId": "s05",
+          "frame": 2549,
+          "start": 6.208333333333333,
+          "duration": 2.320417,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/a7f90c80dfcb2b20911f29c9fd0d33a3d0d430d22eb4936b5280091f2951081f.wav",
+          "sceneId": "s05",
+          "frame": 2609,
+          "start": 8.708333333333334,
+          "duration": 3.548958,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/shop.wav",
+          "sceneId": "s05",
+          "frame": 2400,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s05",
+          "frame": 2400,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/paper.wav",
+          "sceneId": "s05",
+          "frame": 2544,
+          "start": 6,
+          "duration": 0.76,
+          "gainDb": -11,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/ting.wav",
+          "sceneId": "s05",
+          "frame": 2683,
+          "start": 11.791666666666666,
+          "duration": 1.4,
+          "gainDb": -20,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng rút tiền xột xoạt, tiếng ting châm chọc.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 20,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/ab0f3a877f94304b65997f5fd0a5c683aa829aade2b887a63b4b70a1b2046790.wav",
+          "sceneId": "s06",
+          "frame": 2902,
+          "start": 0.9166666666666666,
+          "duration": 2.963875,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/28b8fbb40716427feaecc01dc5c0a34f36f0772eefc16924bf32536a00e34ccc.wav",
+          "sceneId": "s06",
+          "frame": 3002,
+          "start": 5.083333333333333,
+          "duration": 3.908271,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/5c981987953ae6521f1b47e201b789283642d68e8cea3f225eee9e49b276ae98.wav",
+          "sceneId": "s06",
+          "frame": 3100,
+          "start": 9.166666666666666,
+          "duration": 2.526937,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/shop.wav",
+          "sceneId": "s06",
+          "frame": 2880,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-playful.wav",
+          "sceneId": "s06",
+          "frame": 2880,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/slam.wav",
+          "sceneId": "s06",
+          "frame": 2901,
+          "start": 0.875,
+          "duration": 0.73,
+          "gainDb": -9,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/whoosh.wav",
+          "sceneId": "s06",
+          "frame": 2906,
+          "start": 1.0833333333333333,
+          "duration": 0.78,
+          "gainDb": -15,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s06",
+          "frame": 3266,
+          "start": 16.083333333333332,
+          "duration": 3,
+          "gainDb": -10,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/door.wav",
+          "sceneId": "s06",
+          "frame": 3298,
+          "start": 17.416666666666668,
+          "duration": 0.9,
+          "gainDb": -15,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Hiệu ứng lửa bùng sau lưng bà Tư, tiếng Tèo chạy biến.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/beac078e42545c7e63ce45c5e00e8a34859c8a45326dba0a01f54ca7655e96f9.wav",
+          "sceneId": "s07",
+          "frame": 3386,
+          "start": 1.0833333333333333,
+          "duration": 3.527458,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/c90f13cbf2b37a357a660344ae8d929fda1b170aeed8b0545f1b8b1d82777973.wav",
+          "sceneId": "s07",
+          "frame": 3475,
+          "start": 4.791666666666667,
+          "duration": 2.772271,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s07",
+          "frame": 3360,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s07",
+          "frame": 3360,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s07",
+          "frame": 3370,
+          "start": 0.4166666666666667,
+          "duration": 3,
+          "gainDb": -10,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/scooter-horn.wav",
+          "sceneId": "s07",
+          "frame": 3461,
+          "start": 4.208333333333333,
+          "duration": 0.82,
+          "gainDb": -22,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/sigh.wav",
+          "sceneId": "s07",
+          "frame": 3631,
+          "start": 11.291666666666666,
+          "duration": 0.96,
+          "gainDb": -22,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/tap.wav",
+          "sceneId": "s07",
+          "frame": 3790,
+          "start": 17.916666666666668,
+          "duration": 0.22,
+          "gainDb": -20,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng thở dài hà, tiếng còi xe máy văng vẳng.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/78c431c86a3d26b4c107a8cb836a0afed69b6c647228e76e62653cc93968b3c1.wav",
+          "sceneId": "s08",
+          "frame": 3989,
+          "start": 1.2083333333333333,
+          "duration": 4.659625,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/8651e68bdd7b4da187a693b0c8f31608e672bf3f5aa0e6cb622ae006ca0e4704.wav",
+          "sceneId": "s08",
+          "frame": 4200,
+          "start": 10,
+          "duration": 3.453021,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/9c20e01ff9ac54e23371c417913baf575db778d09bfaabdb9d73e91c9313e158.wav",
+          "sceneId": "s08",
+          "frame": 4287,
+          "start": 13.625,
+          "duration": 5.805958,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s08",
+          "frame": 3960,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-light.wav",
+          "sceneId": "s08",
+          "frame": 3960,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": "animation-studio/assets/audio/sip.wav",
+          "sceneId": "s08",
+          "frame": 4181,
+          "start": 9.208333333333334,
+          "duration": 0.56,
+          "gainDb": -12,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/ice.wav",
+          "sceneId": "s08",
+          "frame": 4406,
+          "start": 18.583333333333332,
+          "duration": 0.48,
+          "gainDb": -17,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng anh Ba húp cà phê sùm sụp đầy tự tin.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s09",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/c9ee0c5cbfbac844ee0b62d5e69bb09a983d723126b60f3e6027a6105a6a4455.wav",
+          "sceneId": "s09",
+          "frame": 4610,
+          "start": 2.0833333333333335,
+          "duration": 3.147292,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/fa212017c97f7e5af82e5af135ebc013cf406fcbccab79e953ad77809bf33bef.wav",
+          "sceneId": "s09",
+          "frame": 4690,
+          "start": 5.416666666666667,
+          "duration": 2.8305,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/7dcc2e13692eba0f59db462b9277fe13b96f8bf3e338c80e1cbf866c7f9fff5b.wav",
+          "sceneId": "s09",
+          "frame": 4872,
+          "start": 13,
+          "duration": 1.999312,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s09",
+          "frame": 4560,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s09",
+          "frame": 4560,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/ting.wav",
+          "sceneId": "s09",
+          "frame": 4608,
+          "start": 2,
+          "duration": 1.4,
+          "gainDb": -15,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/ting.wav",
+          "sceneId": "s09",
+          "frame": 4826,
+          "start": 11.083333333333334,
+          "duration": 1.4,
+          "gainDb": -24,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s09",
+          "frame": 4980,
+          "start": 17.5,
+          "duration": 3,
+          "gainDb": -13,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/door.wav",
+          "sceneId": "s09",
+          "frame": 5018,
+          "start": 19.083333333333332,
+          "duration": 0.9,
+          "gainDb": -20,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng nhạc ting ting như vừa ngộ ra chân lý.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s10",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/254554d4b58171ec6ab0112391b54016b404937429a6eee3194d190a3df67850.wav",
+          "sceneId": "s10",
+          "frame": 5232,
+          "start": 3,
+          "duration": 3.586979,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s10",
+          "frame": 5160,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-playful.wav",
+          "sceneId": "s10",
+          "frame": 5160,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/chair-scrape.wav",
+          "sceneId": "s10",
+          "frame": 5174,
+          "start": 0.5833333333333334,
+          "duration": 1.24,
+          "gainDb": -12,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/chair-scrape.wav",
+          "sceneId": "s10",
+          "frame": 5285,
+          "start": 5.208333333333333,
+          "duration": 1.24,
+          "gainDb": -15,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/chair-click.wav",
+          "sceneId": "s10",
+          "frame": 5389,
+          "start": 9.541666666666666,
+          "duration": 0.39,
+          "gainDb": -9,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/cloth.wav",
+          "sceneId": "s10",
+          "frame": 5480,
+          "start": 13.333333333333334,
+          "duration": 0.43,
+          "gainDb": -13,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/plop.wav",
+          "sceneId": "s10",
+          "frame": 5588,
+          "start": 17.833333333333332,
+          "duration": 0.38,
+          "gainDb": -10,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/plop.wav",
+          "sceneId": "s10",
+          "frame": 5603,
+          "start": 18.458333333333332,
+          "duration": 0.38,
+          "gainDb": -13,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng kéo bàn ghế két két, tiếng đắp dưa leo bẹp.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s11",
+      "duration": 20,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/5758c77867e95553f67791c482d64ed3b0870be4b66d42018f40b2abb20ec474.wav",
+          "sceneId": "s11",
+          "frame": 5786,
+          "start": 1.0833333333333333,
+          "duration": 1.511604,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/56d2dbeba764e38c80ed8aa3ec9fbf4d28e2349c06471b4e2c2add9722115059.wav",
+          "sceneId": "s11",
+          "frame": 5829,
+          "start": 2.875,
+          "duration": 3.559458,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/188e17b53a2d968aeef30e9d194edcf6c02d3e0ea31bab15e278c1dd1fc6e5eb.wav",
+          "sceneId": "s11",
+          "frame": 5928,
+          "start": 7,
+          "duration": 2.038396,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/77597fe64cc35b8b035579a5c2d584ad708116748a55e51c82e8e6c9caeb7adb.wav",
+          "sceneId": "s11",
+          "frame": 5981,
+          "start": 9.208333333333334,
+          "duration": 5.206604,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s11",
+          "frame": 5760,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s11",
+          "frame": 5760,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/scooter-rattle.wav",
+          "sceneId": "s11",
+          "frame": 5776,
+          "start": 0.6666666666666666,
+          "duration": 3,
+          "gainDb": -12,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/scooter-rattle.wav",
+          "sceneId": "s11",
+          "frame": 5818,
+          "start": 2.4166666666666665,
+          "duration": 3,
+          "gainDb": -16,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/boing.wav",
+          "sceneId": "s11",
+          "frame": 6151,
+          "start": 16.291666666666668,
+          "duration": 0.8,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng gào thét, gân xanh nổi đầy trán anh Ba.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s12",
+      "duration": 20,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/a6c641df7f54f71acbdb643b7fc353bfd343345d9a10be15f56f1cb45fc59870.wav",
+          "sceneId": "s12",
+          "frame": 6257,
+          "start": 0.7083333333333334,
+          "duration": 3.650333,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/9e1a1ab257be9d693837b0d0c821da7a162378fbabf20ee5a6fb5a813807eee8.wav",
+          "sceneId": "s12",
+          "frame": 6439,
+          "start": 8.291666666666666,
+          "duration": 2.698042,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/noon.wav",
+          "sceneId": "s12",
+          "frame": 6240,
+          "start": 0,
+          "duration": 20,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": ".cache/episode-001/foley/headphones.wav",
+          "sceneId": "s12",
+          "frame": 6386,
+          "start": 6.08,
+          "duration": 13.92,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.2,
+          "fadeOut": 0.45,
+          "lowpassHz": 1800
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/chair-click.wav",
+          "sceneId": "s12",
+          "frame": 6385,
+          "start": 6.041666666666667,
+          "duration": 0.39,
+          "gainDb": -14,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": "animation-studio/assets/audio/cloth.wav",
+          "sceneId": "s12",
+          "frame": 6547,
+          "start": 12.791666666666666,
+          "duration": 0.43,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Nhạc dance/remix bật max volume át hết tiếng la hét.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s13",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/9546fd86da47d96016d2399701c7366eaf434016b4c61b51b920dc78cc8da7a9.wav",
+          "sceneId": "s13",
+          "frame": 6754,
+          "start": 1.4166666666666667,
+          "duration": 2.092833,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/2c15942bf8d610aa444337c64cb948fd7a8fdff7e6fccbafb59019d0f98e0b34.wav",
+          "sceneId": "s13",
+          "frame": 6809,
+          "start": 3.7083333333333335,
+          "duration": 3.598583,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/c41a6e21a425a92a678a43e2a7dd2e463f5920dd1c10ffb00ab223e0b03c764c.wav",
+          "sceneId": "s13",
+          "frame": 6991,
+          "start": 11.291666666666666,
+          "duration": 1.724208,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/756a7de57b45acc21af26ebab1b5a8d7d1b22fb08191e59764f84581dcc38098.wav",
+          "sceneId": "s13",
+          "frame": 7037,
+          "start": 13.208333333333334,
+          "duration": 2.244271,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/night.wav",
+          "sceneId": "s13",
+          "frame": 6720,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-light.wav",
+          "sceneId": "s13",
+          "frame": 6720,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/whistle.wav",
+          "sceneId": "s13",
+          "frame": 6740,
+          "start": 0.8333333333333334,
+          "duration": 0.75,
+          "gainDb": -13,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/speaker-click.wav",
+          "sceneId": "s13",
+          "frame": 6751,
+          "start": 1.2916666666666667,
+          "duration": 0.28,
+          "gainDb": -17,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/speaker-click.wav",
+          "sceneId": "s13",
+          "frame": 6929,
+          "start": 8.708333333333334,
+          "duration": 0.28,
+          "gainDb": -20,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s13",
+          "frame": 7154,
+          "start": 18.083333333333332,
+          "duration": 3,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng còi tuýt tuýt, tiếng loa cầm tay rè rè.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s14",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/82c152afecb6d899bf542cddeb6cea8831e5d8cbb70b7e8f49a6f2fe5bcf5112.wav",
+          "sceneId": "s14",
+          "frame": 7349,
+          "start": 1.2083333333333333,
+          "duration": 6.436979,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/7df6b2b4840601ac94d99de7be32de8aff193d5e84847eed6280cb25a5ddf5c1.wav",
+          "sceneId": "s14",
+          "frame": 7570,
+          "start": 10.416666666666666,
+          "duration": 4.565333,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/night.wav",
+          "sceneId": "s14",
+          "frame": 7320,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s14",
+          "frame": 7320,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/crowd.wav",
+          "sceneId": "s14",
+          "frame": 7735,
+          "start": 17.291666666666668,
+          "duration": 3.2,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/paper.wav",
+          "sceneId": "s14",
+          "frame": 7805,
+          "start": 20.208333333333332,
+          "duration": 0.76,
+          "gainDb": -21,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng cãi qua cãi lại rôm rả.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s15",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/c7887eb383c14f0a401140253c144f72cb83d984810bf7583d16ef4883626aa8.wav",
+          "sceneId": "s15",
+          "frame": 7946,
+          "start": 1.0833333333333333,
+          "duration": 2.672,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/bd69dd340a4e394decb1db2669d3759f25667dde464fa5b5e7f9483aa750e602.wav",
+          "sceneId": "s15",
+          "frame": 8015,
+          "start": 3.9583333333333335,
+          "duration": 5.574813,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/1ca41851a343516daad5b4bd2a180de7b1ad6bb3874b1159e829d17f60288279.wav",
+          "sceneId": "s15",
+          "frame": 8280,
+          "start": 15,
+          "duration": 1.661687,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/217f495c42d5a4e78825c5339eb6a9c8392a3b70d9883ac912522363269c43b9.wav",
+          "sceneId": "s15",
+          "frame": 8324,
+          "start": 16.833333333333332,
+          "duration": 2.291458,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/night.wav",
+          "sceneId": "s15",
+          "frame": 7920,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s15",
+          "frame": 7920,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/boing.wav",
+          "sceneId": "s15",
+          "frame": 8374,
+          "start": 18.916666666666668,
+          "duration": 0.8,
+          "gainDb": -20,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng vù vù lú lẫn của chú tổ trưởng.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s16",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/cc99acd27d3837ce2ff8a279b57a17cd5eb07a238bb0137c171b35ab11e179f4.wav",
+          "sceneId": "s16",
+          "frame": 8546,
+          "start": 1.0833333333333333,
+          "duration": 7.074979,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/ebf076902c5f7fdf8e724a57b84b06253c7e3f29a7037d3866749521cd142fb9.wav",
+          "sceneId": "s16",
+          "frame": 8899,
+          "start": 15.791666666666666,
+          "duration": 1.827521,
+          "gainDb": -4,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/96d87bbfcd54cb28e969c07637f0a137c31bea6f3a66dd31d134a8050a23d3d9.wav",
+          "sceneId": "s16",
+          "frame": 8900,
+          "start": 15.833333333333334,
+          "duration": 1.763729,
+          "gainDb": -4,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/night.wav",
+          "sceneId": "s16",
+          "frame": 8520,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-playful.wav",
+          "sceneId": "s16",
+          "frame": 8520,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/ting.wav",
+          "sceneId": "s16",
+          "frame": 8716,
+          "start": 8.166666666666666,
+          "duration": 1.4,
+          "gainDb": -22,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/crowd.wav",
+          "sceneId": "s16",
+          "frame": 8894,
+          "start": 15.583333333333334,
+          "duration": 3.2,
+          "gainDb": -18,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng ồ lên phản đối đồng thanh.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s17",
+      "duration": 25,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/190bf44e38defa30d9d96b7c3e92fe098ecd908ae2ad48ffb6927954e4821d11.wav",
+          "sceneId": "s17",
+          "frame": 9151,
+          "start": 1.2916666666666667,
+          "duration": 2.384646,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/e4386627decb6af432d2c4f3ee94b8bff76bba7b357c9c3a9e4fda4a892f5e3c.wav",
+          "sceneId": "s17",
+          "frame": 9213,
+          "start": 3.875,
+          "duration": 1.559125,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/3c7b992d7dbc2383b29f22db68e2a6389bf2d2f412a60d5aa75823ea17630d68.wav",
+          "sceneId": "s17",
+          "frame": 9255,
+          "start": 5.625,
+          "duration": 2.227958,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/5ed9c8d7321d88e1304bc092004d5de542b1dfba3fc27b05d144bd71f080bb0e.wav",
+          "sceneId": "s17",
+          "frame": 9408,
+          "start": 12,
+          "duration": 1.90525,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/16a853cd85c330ce975576340de555df22ab1947a7a19244feb4365ee85f3909.wav",
+          "sceneId": "s17",
+          "frame": 9458,
+          "start": 14.083333333333334,
+          "duration": 2.195,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/night.wav",
+          "sceneId": "s17",
+          "frame": 9120,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-awkward.wav",
+          "sceneId": "s17",
+          "frame": 9120,
+          "start": 0,
+          "duration": 25,
+          "gainDb": -19,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/book.wav",
+          "sceneId": "s17",
+          "frame": 9358,
+          "start": 9.916666666666666,
+          "duration": 0.38,
+          "gainDb": -8,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s17",
+          "frame": 9526,
+          "start": 16.916666666666668,
+          "duration": 3,
+          "gainDb": -16,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/steps.wav",
+          "sceneId": "s17",
+          "frame": 9581,
+          "start": 19.208333333333332,
+          "duration": 3,
+          "gainDb": -20,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng đóng sổ cộp, tiếng bước chân tản ra.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    },
+    {
+      "id": "s18",
+      "duration": 15,
+      "narration": [
+        {
+          "path": ".cache/voice/takes/f07bea54bd191bfdef42bdf3db205e55997e2c3f40bc4dcc645a7b1039e20131.wav",
+          "sceneId": "s18",
+          "frame": 9756,
+          "start": 1.5,
+          "duration": 2.522458,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/voice/takes/9208a6ed57ef85b7259c30c810714cf8289e2b9ae0c4314063f2c23e29caecd5.wav",
+          "sceneId": "s18",
+          "frame": 9821,
+          "start": 4.208333333333333,
+          "duration": 2.821542,
+          "gainDb": 0,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "ambience": [
+        {
+          "path": ".cache/episode-001/foley/night.wav",
+          "sceneId": "s18",
+          "frame": 9720,
+          "start": 0,
+          "duration": 15,
+          "gainDb": -12,
+          "loop": true,
+          "fadeIn": 0.22,
+          "fadeOut": 0.28
+        }
+      ],
+      "music": [
+        {
+          "path": "animation-studio/assets/audio/score-playful.wav",
+          "sceneId": "s18",
+          "frame": 9720,
+          "start": 0,
+          "duration": 15,
+          "gainDb": -13,
+          "loop": true,
+          "fadeIn": 0.48,
+          "fadeOut": 0.75
+        }
+      ],
+      "effects": [
+        {
+          "path": ".cache/episode-001/foley/dog.wav",
+          "sceneId": "s18",
+          "frame": 9932,
+          "start": 8.833333333333334,
+          "duration": 0.91,
+          "gainDb": -18,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/scooter-horn.wav",
+          "sceneId": "s18",
+          "frame": 9973,
+          "start": 10.541666666666666,
+          "duration": 0.82,
+          "gainDb": -19,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        },
+        {
+          "path": ".cache/episode-001/foley/ting.wav",
+          "sceneId": "s18",
+          "frame": 10018,
+          "start": 12.416666666666666,
+          "duration": 1.4,
+          "gainDb": -17,
+          "loop": false,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ],
+      "sourceDirection": "Tiếng chó sủa, tiếng còi xe, tiếng nhạc dạo cuối tập tèn ten.",
+      "ducking": {
+        "musicDb": -9,
+        "effectsDb": -4
+      }
+    }
+  ]
+}

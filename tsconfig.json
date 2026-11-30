@@ -11,5 +11,5 @@
     "noEmit": true,
     "types": ["react", "react-dom"]
   },
-  "include": ["src", "animation-studio/src"]
+  "include": ["src", "animation-studio/src", "animation-studio/episode-001", "animation-studio/creative-v2"]
 }

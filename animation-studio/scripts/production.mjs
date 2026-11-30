@@ -1,6 +1,7 @@
 import Ajv from "ajv";
-import {existsSync,mkdirSync,readFileSync,readdirSync,renameSync,rmSync,statSync} from "node:fs";
-import {join,relative,resolve} from "node:path";
+import {createHash} from "node:crypto";
+import {existsSync,mkdirSync,readFileSync,readdirSync,realpathSync,renameSync,rmSync,statSync} from "node:fs";
+import {isAbsolute,join,relative,resolve,sep} from "node:path";
 import {atomicWrite,audioDuration,capture,command,ffmpeg,hash,probe,publicDir,readJson,root,writeJson} from "../../scripts/project.mjs";
 import {buildDocumentaryMix,measureLoudness} from "../../scripts/documentary-audio.mjs";
 import {characters,episodeSchema,fps,props} from "../src/contracts.mjs";
@@ -128,10 +129,37 @@ export function alignLine(line,language,work){
   return {rawPath,cues:readJson(rawPath).mouthCues,duration:audioDuration(line.path),version};
 }
 
-export async function compile(episode,work){
+function finalizedVoices(episode,plan){
+  if(plan.version!==1||plan.episodeId!==episode.id||!plan.lines||typeof plan.lines!=="object")
+    throw new Error("The voice manifest must describe this episode.");
+  const base=realpathSync(join(publicDir,"animation-runs"));
+  const lines=new Map();
+  for(const scene of episode.scenes)for(const beat of scene.beats){
+    if(!beat.dialogue)continue;
+    const line=plan.lines[beat.id];
+    if(!line||line.speaker!==beat.dialogue.speaker||line.text!==beat.dialogue.text||
+       typeof line.file!=="string"||isAbsolute(line.file)||!/^[a-f0-9]{64}$/.test(line.sha256))
+      throw new Error(`Missing or stale finalized voice for ${beat.id}`);
+    if(![line.leadFrames,line.tailFrames].every(n=>Number.isInteger(n)&&n>=0&&n<=60))
+      throw new Error(`Invalid lead/tail frames on ${beat.id}`);
+    const path=realpathSync(resolve(publicDir,line.file));
+    const local=relative(base,path);
+    if(local===".."||local.startsWith(".."+sep)||isAbsolute(local)||!path.endsWith(".wav"))
+      throw new Error(`Finalized voice must be a WAV in public/animation-runs: ${beat.id}`);
+    const key=createHash("sha256").update(readFileSync(path)).digest("hex");
+    if(key!==line.sha256)throw new Error(`The finalized WAV changed on ${beat.id}`);
+    const {speaker,text,leadFrames,tailFrames}=line;
+    lines.set(beat.id,{speaker,text,path,key,leadFrames,tailFrames});
+  }
+  if(lines.size!==Object.keys(plan.lines).length)throw new Error("The voice manifest contains unused lines.");
+  return lines;
+}
+
+export async function compile(episode,work,voicePlan){
   validateEpisode(episode);
   mkdirSync(work,{recursive:true});
-  const source=await prepareVoices(episode,work);
+  mkdirSync(voiceDir,{recursive:true});
+  const source=voicePlan?finalizedVoices(episode,voicePlan):await prepareVoices(episode,work);
   const marked=new Map();
   const rel=p=>relative(publicDir,p).split("\\").join("/");
   for(const [id,line] of source){
@@ -147,11 +175,14 @@ export async function compile(episode,work){
     });
     const active=mouthCues.filter(cue=>cue.value!=="X");
     if(new Set(active.map(cue=>cue.value)).size<2)throw new Error(`The recognizer found too little speech on ${id}`);
-    marked.set(id,{speaker:line.speaker,text:line.text,span,mouthCues,
+    marked.set(id,{speaker:line.speaker,text:line.text,span,mouthCues,lead:line.leadFrames??6,tail:line.tailFrames??8,
       audioFile:rel(line.path),lipSyncFile:rel(aligned.rawPath),backend:aligned.version});
   }
   const beats=episode.scenes.flatMap(scene=>scene.beats);
-  const minima=beats.map(beat=>Math.max(Math.round(beat.seconds*fps),(marked.get(beat.id)?.span??0)+14));
+  const minima=beats.map(beat=>{
+    const speech=marked.get(beat.id);
+    return Math.max(Math.round(beat.seconds*fps),speech?speech.span+speech.lead+speech.tail:14);
+  });
   const target=episode.duration*fps, used=minima.reduce((s,n)=>s+n,0);
   if(used>target)throw new Error(`Measured dialogue and authored holds need ${seconds(used).toFixed(2)}s, beyond ${episode.duration}s. Edit the lines or beat lengths.`);
   const elastic=beats.map(b=>b.deliberateHold?1.8:b.dialogue?1.0:.5);
@@ -169,7 +200,7 @@ export async function compile(episode,work){
       padding=extra;
       const start=frame;
       frame+=length;
-      const data=marked.get(beat.id), offset=start+6;
+      const data=marked.get(beat.id), offset=start+(data?.lead??6);
       const line=data&&{speaker:data.speaker,text:data.text,start:offset,end:offset+data.span,
         audioFile:data.audioFile,lipSyncFile:data.lipSyncFile,
         mouthCues:data.mouthCues.map(cue=>({...cue,start:offset+cue.start,end:offset+cue.end})),

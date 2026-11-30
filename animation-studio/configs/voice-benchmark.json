@@ -1,0 +1,18 @@
+[
+  {"id":"neutral","emotion":"neutral","dialect":"southern","voiceId":"Đức Trí","text":"Bữa nay trời mát, ghé ăn tô mì nghen."},
+  {"id":"fast","emotion":"excited","dialect":"southern","voiceId":"Đức Trí","rate":1.19,"text":"Chạy qua lấy giùm tui hai cái tô, lẹ lên nghen!"},
+  {"id":"angry","emotion":"angry","dialect":"southern","voiceId":"Đức Trí","text":"Trời đất ơi, ai lấy mất tô mì của tui vậy?!"},
+  {"id":"surprise","emotion":"surprised","dialect":"southern","voiceId":"Mỹ Duyên","text":"Ủa? Cái xe đó là xe của chị hả?"},
+  {"id":"confusion","emotion":"confused","dialect":"southern","voiceId":"Đức Trí","text":"Khoan, rốt cuộc ai trả tiền cho ai vậy?"},
+  {"id":"sarcasm","emotion":"sarcastic","dialect":"southern","voiceId":"Mỹ Duyên","text":"Ừ, lẹ dữ ha. Tới nơi là tui ăn xong luôn."},
+  {"id":"hesitation","emotion":"confused","dialect":"southern","voiceId":"Đức Trí","text":"Ờ… tui tính nói cái này… mà thôi."},
+  {"id":"whisper","emotion":"whispering","dialect":"southern","voiceId":"Mỹ Duyên","text":"Nói nhỏ thôi, chị chủ đang đứng sau lưng kìa."},
+  {"id":"laughter","emotion":"happy","dialect":"southern","voiceId":"Mỹ Duyên","cue":"[cười]","text":"Cái này mà cũng tính phí hả trời?"},
+  {"id":"sigh","emotion":"sad","dialect":"southern","voiceId":"Mỹ Duyên","cue":"[thở dài]","text":"Thôi, mai mình tính tiếp nghen."},
+  {"id":"throat","emotion":"neutral","dialect":"southern","voiceId":"Đức Trí","cue":"[hắng giọng]","text":"Để tui nói lại cho rõ nghen."},
+  {"id":"southern","emotion":"neutral","dialect":"southern","voiceId":"Đức Trí","text":"Bả kêu tui để cái chén ở bển, được hông?"},
+  {"id":"northern","emotion":"neutral","dialect":"northern","voiceId":"Trúc Ly","text":"U bảo con để cái bát ở ngoài sân nhé."},
+  {"id":"central","emotion":"neutral","dialect":"central","voiceId":"Quang Sơn","text":"Răng mi để cái nón ở mô rồi rứa?"},
+  {"id":"currency","emotion":"confused","dialect":"southern","voiceId":"Đức Trí","text":"Ngày 4/5/2026, tui trả 12.500đ cho hai tô mì."},
+  {"id":"loanword","emotion":"neutral","dialect":"southern","voiceId":"Mỹ Duyên","text":"Quét mã QR rồi mở YouTube bằng Wi-Fi nghen."}
+]

@@ -1,0 +1,58 @@
+{
+  "id": "vietnamese-dialogue", "title": "Mì giao tận miệng", "topic": "Khách gọi món bằng app dù đang ngồi ngay trước mặt chủ quán.",
+  "language": "vi", "duration": 52,
+  "scenes": [
+    {
+      "id": "dat-mon", "set": "food-stall", "time": "day", "cast": ["milo", "jun"], "transition": "cut", "music": "light",
+      "visibleProps": ["door", "table", "chair", "bowl", "cup", "sign", "phone", "receipt"],
+      "beats": [
+        {"id": "waiting", "seconds": 4.1, "purpose": "Khách nhìn điện thoại, tưởng mì còn xa", "shot": "establishing",
+          "dialogue": {"speaker": "milo", "text": "Chị ơi, tô mì của tui đi tới đâu rồi?"},
+          "poses": {"milo": {"clip": "point", "expression": "annoyed", "eyeTarget": "jun"}, "jun": {"clip": "blink", "eyeTarget": "milo"}}},
+        {"id": "counter", "seconds": 3.1, "purpose": "Chủ quán chỉ chỗ đặt tô", "shot": "over-the-shoulder", "target": "jun",
+          "dialogue": {"speaker": "jun", "text": "Tới ngay trước mặt em rồi đó."},
+          "poses": {"jun": {"clip": "point", "expression": "deadpan", "eyeTarget": "bowl"}, "milo": {"clip": "blink", "eyeTarget": "jun"}}},
+        {"id": "app", "seconds": 4.15, "purpose": "Khách tin thông báo hơn mắt mình", "shot": "shot-reverse-shot", "target": "milo",
+          "dialogue": {"speaker": "milo", "text": "Ủa? App còn báo đang kiếm tài xế mà!"},
+          "effects": [{"at": 0.02, "name": "notify", "gain": -16}],
+          "poses": {"milo": {"clip": "surprise", "expression": "shocked", "eyeTarget": "phone"}, "jun": {"clip": "blink", "eyeTarget": "milo"}}},
+        {"id": "driver", "seconds": 3.75, "purpose": "Chủ quán khơi ra sự vô lý", "shot": "shot-reverse-shot", "target": "jun",
+          "dialogue": {"speaker": "jun", "text": "Em ngồi đây. Em tính cho tài xế chạy vòng cái bàn hả?"},
+          "poses": {"jun": {"clip": "shrug", "expression": "smug", "eyeTarget": "milo"}, "milo": {"clip": "blink", "expression": "confused", "eyeTarget": "jun"}}},
+        {"id": "cut-off", "seconds": 2.25, "purpose": "Khách bị cắt lời giữa lúc viện cớ", "shot": "medium", "target": "milo",
+          "dialogue": {"speaker": "milo", "text": "Tại tui bấm giao tận…"},
+          "poses": {"milo": {"clip": "talk", "expression": "confused", "eyeTarget": "jun"}, "jun": {"clip": "blink", "eyeTarget": "milo"}}},
+        {"id": "interrupt", "seconds": 2.9, "purpose": "Chủ quán chen vào hoàn tất câu", "shot": "shot-reverse-shot", "target": "jun",
+          "dialogue": {"speaker": "jun", "text": "Tận bàn. Rồi, giao xong."},
+          "effects": [{"at": 0.5, "name": "place", "gain": -14}],
+          "poses": {"jun": {"clip": "nod", "expression": "deadpan", "eyeTarget": "milo"}, "milo": {"clip": "blink", "expression": "shocked", "eyeTarget": "bowl"}}}
+      ]
+    },
+    {
+      "id": "phi-giao", "set": "food-stall", "time": "day", "cast": ["milo", "jun"], "transition": "cut", "music": "playful",
+      "visibleProps": ["door", "table", "chair", "bowl", "cup", "sign", "phone", "receipt"],
+      "beats": [
+        {"id": "fee", "seconds": 4.35, "purpose": "Khách nổi nóng khi thấy tiền giao", "shot": "close-up", "target": "milo",
+          "dialogue": {"speaker": "milo", "text": "Vậy sao tui còn tốn 12.000đ tiền giao?!"},
+          "poses": {"milo": {"clip": "anger", "expression": "angry", "eyeTarget": "jun"}, "jun": {"clip": "blink", "eyeTarget": "milo"}}},
+        {"id": "receipt", "seconds": 3.8, "purpose": "Chủ quán giới thiệu phí vô lý", "shot": "medium", "target": "jun",
+          "dialogue": {"speaker": "jun", "text": "Tiền giao miễn phí. Đó là phí chờ tài xế tưởng tượng."},
+          "poses": {"jun": {"clip": "point", "expression": "deadpan", "eyeTarget": "receipt"}, "milo": {"clip": "blink", "expression": "confused", "eyeTarget": "jun"}}},
+        {"id": "blink", "seconds": 2, "purpose": "Để lời giải thích ngấm trước khi khách đáp", "shot": "reaction", "target": "milo", "mood": "silence", "deliberateHold": true,
+          "poses": {"milo": {"clip": "blink", "expression": "shocked", "eyeTarget": "jun"}, "jun": {"clip": "breathing", "expression": "neutral", "eyeTarget": "milo"}}},
+        {"id": "refund", "seconds": 3.5, "purpose": "Khách nghĩ ra cách xin hoàn tiền", "shot": "close-up", "target": "milo",
+          "dialogue": {"speaker": "milo", "text": "Vậy giờ… tui xin hoàn tiền được hông?"},
+          "poses": {"milo": {"clip": "shrug", "expression": "embarrassed", "eyeTarget": "jun"}, "jun": {"clip": "blink", "eyeTarget": "milo"}}},
+        {"id": "punchline", "seconds": 6.05, "purpose": "Chủ quán giữ mặt tỉnh rồi chốt ở chữ cuối", "shot": "close-up", "target": "jun", "mood": "silence",
+          "dialogue": {"speaker": "jun", "text": "Được chớ. Chị hoàn cho em đúng một tài xế… tưởng tượng."},
+          "poses": {"jun": {"clip": "shrug", "expression": "smug", "eyeTarget": "milo"}, "milo": {"clip": "blink", "expression": "confused", "eyeTarget": "jun"}}},
+        {"id": "eats", "seconds": 3.8, "purpose": "Khách đành bỏ điện thoại để ăn", "shot": "wide", "target": "milo",
+          "dialogue": {"speaker": "milo", "text": "Thôi, cho tui xin đôi đũa thiệt."},
+          "poses": {"milo": {"clip": "embarrassment", "expression": "embarrassed", "eyeTarget": "bowl"}, "jun": {"clip": "blink", "expression": "happy", "eyeTarget": "milo"}}},
+        {"id": "tag", "seconds": 2.25, "purpose": "Chủ quán gợi lại cú đùa bằng thái độ tỉnh bơ", "shot": "medium", "target": "jun",
+          "dialogue": {"speaker": "jun", "text": "Để chị kiếm tài xế."},
+          "poses": {"jun": {"clip": "nod", "expression": "deadpan", "eyeTarget": "milo"}, "milo": {"clip": "surprise", "expression": "shocked", "eyeTarget": "jun"}}}
+      ]
+    }
+  ]
+}

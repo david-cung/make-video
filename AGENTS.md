@@ -32,3 +32,18 @@ Use the project skills in `.agents/skills/` in story, visual direction, motion, 
 ## Character animation
 
 The studio has its own Remotion entrypoint and episode schema under `animation-studio/`. Use `animation-showrunner` and `comedy-screenwriter` for episode planning. Use the design, rig, expression, voice, lip sync and environment skills to stage the episode, then use `comedy-timing-editor`, `foley-sound-designer` and `animation-quality-critic` on decoded previews. Pass the three technical gates before rendering the bundled pilot. Keep the documentary entrypoint and original archive assets intact.
+
+## Vietnamese animation voices
+
+1. Use `character-voice-manager` to cast from `animation-studio/configs/voice-registry.json`. Use `vietnamese-dialogue-director` to write in character and stage the reaction and payoff.
+2. Use `expressive-voice-acting` to generate and compare takes. Run `vietnamese-pronunciation-critic` on spoken text and blind clips. Record human listening separately from measured results.
+3. Pass finalized takes to the animation renderer with `--voice-plan`. Generate Rhubarb cues from those exact WAVs and verify the decoded picture and mix.
+4. Use `voice-dataset-engineer` and `tts-finetuning-engineer` for explicitly authorized datasets. Keep recording sessions separated, verify rights for every clip and pretrained checkpoint, and test a held-out split. The local commands and formats are documented in `docs/voice-training-guide.md`.
+
+## Animated storytelling
+
+Use the isolated `npm run animated-storytelling` entrypoint and `docs/storytelling-studio.md`. The storytelling skill set consolidates writing and showrunning, narrator performance and audio, character art and staging, source-footage editing, and creative quality review. Use these workflows in that order. Validate a source-led authored project before narration. Bind the storyboard and subtitles to selected WAVs. Inspect the four actual benchmarks, animatic, and production preview before exporting an approved final. Identify fictional material on screen, preserve source rights and existing successful outputs, and record subjective listening decisions separately from technical metrics.
+
+## Pokémon storytelling
+
+Use the separate `npm run pokemon-storytelling` workflow and `docs/pokemon-storytelling.md`. Start with `pokemon-knowledge-engine` and `pokemon-gameplay-analyzer`, then use `pokemon-story-writer`, `pokemon-visual-storytelling`, `pokemon-battle-animation` and `pokemon-audio-director`. Keep Emerald's version group fixed for every asserted mechanic. Retain source rights, aliases for event IDs, and unchanged challenge rules until a documented change occurs. The bundled episode is an explicitly fictional visual reenactment. Inspect all five benchmarks and the current animatic. Record distinct human voice and creative approvals before the final export.

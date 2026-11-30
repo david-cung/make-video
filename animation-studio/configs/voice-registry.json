@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "characterId": "milo", "language": "vi", "voiceId": "Đức Trí", "provider": "vieneu",
+      "dialect": "southern", "personality": "Khách nóng ruột nhưng dễ quê",
+      "speakingStyle": "Câu ngắn, lên giọng khi ngạc nhiên, tự ngắt khi bối rối",
+      "rate": 1.04, "pronunciation": {"app": "áp"}, "referenceAudio": null, "loraCheckpoint": null,
+      "emotionReferences": {"neutral": null, "happy": null, "angry": null, "confused": null,
+        "sarcastic": null, "surprised": null, "sad": null, "whispering": null, "excited": null}
+    },
+    {
+      "characterId": "jun", "language": "vi", "voiceId": "Mỹ Duyên", "provider": "vieneu",
+      "dialect": "southern", "personality": "Chủ quán điềm tĩnh và hay chọc",
+      "speakingStyle": "Giữ nhịp chậm, ngắt trước ý chốt",
+      "rate": 0.98, "pronunciation": {"app": "áp"}, "referenceAudio": null, "loraCheckpoint": null,
+      "emotionReferences": {"neutral": null, "happy": null, "angry": null, "confused": null,
+        "sarcastic": null, "surprised": null, "sad": null, "whispering": null, "excited": null}
+    },
+    {
+      "characterId": "milo", "language": "en", "voiceId": "bm_george", "provider": "kokoro",
+      "dialect": "en-gb", "personality": "Impatient customer", "speakingStyle": "Restless",
+      "rate": 1.04, "pronunciation": {}, "referenceAudio": null, "loraCheckpoint": null,
+      "emotionReferences": {}
+    },
+    {
+      "characterId": "jun", "language": "en", "voiceId": "af_bella", "provider": "kokoro",
+      "dialect": "en-us", "personality": "Dry-witted shop owner", "speakingStyle": "Measured",
+      "rate": 0.98, "pronunciation": {}, "referenceAudio": null, "loraCheckpoint": null,
+      "emotionReferences": {}
+    }
+  ]
+}

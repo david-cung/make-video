@@ -1,0 +1,19 @@
+{
+  "title": "Châm cho đầy",
+  "logline": "Tèo muốn thêm một ngụm miễn phí. Cậu đồng ý cho Bà Tư khui chai thứ hai và phải tự trả tiền cho cái mẹo của mình.",
+  "beats": [
+    {"id":"gap","actor":"teo","text":"Bà Tư, chai này hụt một ngụm nè.","action":"inspect","intention":"Đòi phần thêm","emotion":"ngờ vực nhẹ","subtext":"Thử coi bà có châm miễn phí","emphasis":"hụt một ngụm","pace":1.02,"pauseMs":0,"transition":"săm soi sang thăm dò","response":0.28},
+    {"id":"normal","actor":"ba-tu","text":"Chai nào cũng vậy con.","action":"listen","intention":"Bán cho xong","emotion":"bình thản","subtext":"Chuyện này có gì lạ","emphasis":"vậy con","pace":0.96,"pauseMs":0,"transition":"bình thản, không nhúc nhích","response":0.34},
+    {"id":"air","actor":"teo","text":"Con mua nước. Khúc hơi đó bà để lại đi.","action":"point","intention":"Thử bắt bẻ bằng chữ","emotion":"tỉnh rụi","subtext":"Muốn thêm mà không nói xin","emphasis":"khúc hơi","pace":1.06,"pauseAfter":"Con mua nước.","pauseMs":195,"transition":"giải thích sang ra giá","response":0.60,"takes":3},
+    {"id":"offer","actor":"ba-tu","text":"Chai kia bà khui luôn nghen?","action":"second","intention":"Lấy đồng ý trước khi mở","emotion":"điềm nhiên","subtext":"Con tự nói đồng ý nghe","emphasis":"chai kia","pace":0.95,"pauseMs":0,"transition":"ngừng tay chờ chịu","response":0.23},
+    {"id":"yes","actor":"teo","text":"Dạ, đầy tới nắp nghen bà.","action":"nod","intention":"Chốt cho đầy","emotion":"đắc ý","subtext":"Mình vừa lời một ngụm","emphasis":"tới nắp","pace":1.10,"pauseMs":0,"transition":"cười rồi theo dõi mực nước","response":0.24},
+    {"id":"pour","action":"pour","seconds":4.6,"intention":"Cho khán giả nhìn hai chai thành hàng đã mở","reaction":"Tèo ghé mắt, Bà Tư châm và đặt cả hai chai xuống"},
+    {"id":"bill","actor":"ba-tu","text":"Hai chục.","action":"bill","intention":"Tính hai món đã khui","emotion":"thản nhiên","subtext":"Tính như mọi bữa","emphasis":"hai","pace":0.91,"pauseMs":0,"transition":"giữ nguyên mặt sau con số","response":0.65,"takes":3},
+    {"id":"one","actor":"teo","text":"Ủa? Con mua có một chai!","action":"double-take","intention":"Gỡ tiền chai thứ hai","emotion":"sững rồi cãi","subtext":"Tự nhiên mắc gấp đôi","emphasis":"một chai","pace":1.12,"pauseMs":0,"transition":"mắt chuyển từ tiền sang chai","response":0.28,"takes":3},
+    {"id":"two","actor":"ba-tu","text":"Chai đầy của con. Chai hụt cũng của con.","action":"two","intention":"Đẩy hai chai qua cho khách","emotion":"tỉnh","subtext":"Chai đó do con biểu mở","emphasis":"cũng","pace":0.96,"pauseAfter":"Chai đầy của con.","pauseMs":200,"transition":"rõ từng vế, chỉ từng chai","response":0.54,"takes":3},
+    {"id":"discount","actor":"teo","text":"Chai này hụt, bà tính rẻ…","action":"discount","intention":"Gỡ lại bằng mẹo đầu","emotion":"rụt rè","subtext":"Thử thêm lần chót","emphasis":"tính rẻ","pace":0.97,"pauseMs":0,"transition":"bỏ dở khi thấy tay bà","response":0.12},
+    {"id":"again","actor":"ba-tu","text":"Để bà châm.","action":"third","intention":"Lặp đúng quy trình vừa rồi","emotion":"tự nhiên","subtext":"Còn muốn chơi nữa hông","emphasis":"châm","pace":1.06,"pauseMs":0,"transition":"tay đặt lên nắp chai thứ ba","response":0.14},
+    {"id":"stop","actor":"teo","text":"Thôi! Để nó hụt dùm con!","action":"stop","intention":"Chặn Bà Tư trước khi mất thêm tiền","emotion":"hốt hoảng rồi xin","subtext":"Thà chịu hụt còn hơn","emphasis":"hụt","pace":1.14,"pauseMs":0,"transition":"tay đi trước tiếng, sau đó ôm hai chai","response":0.28,"takes":3},
+    {"id":"exit","action":"exit","seconds":3.2,"intention":"Callback bằng hình","reaction":"Tèo ôm hai chai, rút tiền để xuống, canh nắp chai thứ ba rồi lùi ra"}
+  ]
+}
