@@ -13,19 +13,35 @@ import {
   killTree,
   spawnCommand,
   stripAnsi,
+  supportsImages,
   validateModel,
 } from "./agents.mjs";
+import { createUploadStore, describeAttachments, visionImages } from "./uploads.mjs";
 
 const ROOT = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 const OUTPUT_DIR = path.join(ROOT, "output");
 const JOBS_DIR = path.join(ROOT, ".cache", "ui-jobs");
+const UPLOADS_DIR = path.join(ROOT, ".cache", "ui-uploads");
 const PUBLIC_DIR = path.join(ROOT, "ui", "public");
 const HOST = "127.0.0.1";
 const cliPort = process.argv.indexOf("--port");
 const PORT = Number(cliPort >= 0 ? process.argv[cliPort + 1] : process.env.CINEMA_UI_PORT || 4318);
 const MAX_LINES = 5000;
+const MAX_ATTACHMENTS = 10;
 const VIDEO_EXT = /\.(mp4|mov|webm)$/i;
-const VIDEO_TYPES = { ".mp4": "video/mp4", ".mov": "video/quicktime", ".webm": "video/webm" };
+const MEDIA_TYPES = {
+  ".mp4": "video/mp4",
+  ".m4v": "video/mp4",
+  ".mov": "video/quicktime",
+  ".webm": "video/webm",
+  ".mkv": "video/x-matroska",
+  ".avi": "video/x-msvideo",
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
+  ".gif": "image/gif",
+};
 const STATIC_FILES = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/index.html": ["index.html", "text/html; charset=utf-8"],
@@ -36,6 +52,7 @@ const STATIC_FILES = {
 const jobs = new Map();
 let activeJob = null;
 let agentsPromise = null;
+const uploads = createUploadStore({ root: ROOT, dir: UPLOADS_DIR });
 
 function getAgents(refresh = false) {
   if (!agentsPromise || refresh) agentsPromise = detectAgents();
@@ -74,7 +91,7 @@ async function scanVideos() {
   return videos.sort((a, b) => b.mtimeMs - a.mtimeMs);
 }
 
-function buildRequestFile({ prompt, autoApprove }) {
+function buildRequestFile({ prompt, autoApprove, attachments, attachedToPrompt }) {
   const review = autoApprove
     ? "- The user pre-approved the preview gate for this run. Inspect the preview yourself, fix any problems you find, then render and verify the final MP4."
     : "- Render only a short preview MP4 that covers the opener and a typical shot, then stop. Do not render the full film; report the preview as FINAL_VIDEO.";
@@ -83,6 +100,7 @@ function buildRequestFile({ prompt, autoApprove }) {
     "",
     prompt,
     "",
+    ...describeAttachments(attachments, { attachedToPrompt }),
     "## Execution requirements",
     "",
     "- You are running non-interactively from the local Cinema UI. Nobody can answer questions, so make reasonable decisions and keep going until the video exists.",
@@ -90,7 +108,7 @@ function buildRequestFile({ prompt, autoApprove }) {
     "- Write the video under output/ with a new descriptive file name, such as output/<topic-slug>.mp4. Do not overwrite an existing video unless the request asks for it. Do not publish or upload anything.",
     review,
     "- When the video is rendered and verified, print a final line exactly in this form: FINAL_VIDEO: output/<file>.mp4",
-    "- If the video cannot be produced, print FINAL_VIDEO: none and explain what blocked it.",
+    "- If the video cannot be produced, or the request only asks for analysis or another result that is not a video, print FINAL_VIDEO: none and explain the result.",
     "",
   ].join("\n");
 }
@@ -110,6 +128,7 @@ function summary(job) {
     endedAt: job.endedAt,
     videos: job.videos,
     finalVideo: job.finalVideo,
+    attachments: job.attachments ?? [],
     error: job.error,
   };
 }
@@ -224,16 +243,26 @@ async function startJob(body) {
   }
   const fullAccess = body.fullAccess !== false;
   const autoApprove = body.autoApprove !== false;
+  const attachmentIds = Array.isArray(body.attachments) ? [...new Set(body.attachments.map(String))] : [];
+  if (attachmentIds.length > MAX_ATTACHMENTS) throw httpError(400, `Tối đa ${MAX_ATTACHMENTS} tệp đính kèm.`);
+  const attachments = [];
+  for (const uploadId of attachmentIds) {
+    const upload = await uploads.get(uploadId);
+    if (!upload) throw httpError(400, "Một tệp đính kèm không còn tồn tại. Hãy tải lại tệp đó.");
+    attachments.push(upload);
+  }
+  const images = visionImages(attachments, ROOT);
+  const attachedToPrompt = images.length > 0 && supportsImages(agent);
 
   const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\..+/, "").replace("T", "-");
   const id = `${stamp}-${crypto.randomBytes(2).toString("hex")}`;
   const dir = path.join(JOBS_DIR, id);
   await fsp.mkdir(dir, { recursive: true });
   const requestFile = path.join(dir, "request.md");
-  await fsp.writeFile(requestFile, buildRequestFile({ prompt, autoApprove }), "utf8");
+  await fsp.writeFile(requestFile, buildRequestFile({ prompt, autoApprove, attachments, attachedToPrompt }), "utf8");
   // The prompt travels in a file so arbitrary text never passes through a shell.
   const instruction = `Read ${toRel(requestFile)} in this repository and carry out the video request it contains, following its execution requirements.`;
-  const args = buildAgentArgs(agent, { instruction, model, fullAccess, root: ROOT });
+  const args = buildAgentArgs(agent, { instruction, model, fullAccess, root: ROOT, images });
 
   const job = {
     id,
@@ -243,6 +272,14 @@ async function startJob(body) {
     model,
     fullAccess,
     autoApprove,
+    attachments: attachments.map(({ id: uploadId, name, kind, path: uploadPath, poster, size }) => ({
+      id: uploadId,
+      name,
+      kind,
+      path: uploadPath,
+      poster,
+      size,
+    })),
     status: "running",
     exitCode: null,
     startedAt: Date.now(),
@@ -365,11 +402,12 @@ async function serveStatic(res, file, type) {
 
 async function serveMedia(req, res, url) {
   const full = resolveInsideRoot(url.searchParams.get("path") ?? "");
-  if (!full || !VIDEO_EXT.test(full)) return sendJson(res, 400, { error: "Đường dẫn video không hợp lệ." });
+  const type = full && MEDIA_TYPES[path.extname(full).toLowerCase()];
+  if (!type) return sendJson(res, 400, { error: "Đường dẫn tệp không hợp lệ." });
   const stat = await fsp.stat(full).catch(() => null);
-  if (!stat?.isFile()) return sendJson(res, 404, { error: "Không tìm thấy video." });
+  if (!stat?.isFile()) return sendJson(res, 404, { error: "Không tìm thấy tệp." });
   const headers = {
-    "Content-Type": VIDEO_TYPES[path.extname(full).toLowerCase()],
+    "Content-Type": type,
     "Accept-Ranges": "bytes",
     "Cache-Control": "no-cache",
     "Last-Modified": stat.mtime.toUTCString(),
@@ -451,6 +489,21 @@ async function handle(req, res) {
     const job = await startJob(await readJson(req));
     return sendJson(res, 201, { job: summary(job) });
   }
+  if (method === "POST" && pathname === "/api/uploads") {
+    return sendJson(res, 201, { upload: await uploads.save(req, url.searchParams.get("name")) });
+  }
+  const uploadMatch = /^\/api\/uploads\/([\w-]+)$/.exec(pathname);
+  if (uploadMatch && method === "GET") {
+    const upload = await uploads.get(uploadMatch[1]);
+    return upload ? sendJson(res, 200, { upload }) : sendJson(res, 404, { error: "Không tìm thấy tệp." });
+  }
+  if (uploadMatch && method === "DELETE") {
+    if (activeJob?.attachments.some((item) => item.id === uploadMatch[1])) {
+      return sendJson(res, 409, { error: "Tệp đang được agent sử dụng." });
+    }
+    const removed = await uploads.remove(uploadMatch[1]);
+    return removed ? sendJson(res, 200, { ok: true }) : sendJson(res, 404, { error: "Không tìm thấy tệp." });
+  }
 
   const match = /^\/api\/jobs\/([\w-]+)(\/events|\/cancel)?$/.exec(pathname);
   const job = match && jobs.get(match[1]);
@@ -477,6 +530,8 @@ const server = http.createServer((req, res) => {
     sendJson(res, error.status ?? 500, { error: error.message });
   });
 });
+// Large video uploads can exceed Node's 5-minute default.
+server.requestTimeout = 30 * 60 * 1000;
 
 server.on("error", (error) => {
   console.error(error.code === "EADDRINUSE" ? `Cổng ${PORT} đang được dùng. Thử --port <số khác>.` : error);
@@ -492,6 +547,7 @@ process.on("SIGINT", shutdown);
 process.on("SIGTERM", shutdown);
 
 await fsp.mkdir(JOBS_DIR, { recursive: true });
+await fsp.mkdir(UPLOADS_DIR, { recursive: true });
 await loadHistory();
 getAgents().then((agents) => {
   for (const agent of agents) {

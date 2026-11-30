@@ -34,6 +34,15 @@
               required
               placeholder="Ví dụ: Làm phim tài liệu tiếng Anh 60 giây giải thích vì sao có thuỷ triều."
             ></textarea>
+            <div id="dropzone" class="dropzone">
+              <input id="file-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo,.mkv,.m4v,.avi" hidden />
+              <p>
+                Kéo thả ảnh hoặc video vào đây, dán ảnh (Ctrl + V) hoặc
+                <button type="button" id="pick-files" class="link inline-link">chọn tệp</button>
+              </p>
+              <p class="muted small">AI sẽ xem ảnh và các khung hình trích từ video để phân tích rồi làm theo prompt. Tối đa 10 tệp.</p>
+            </div>
+            <ul id="attachments" class="attachments" aria-label="Tệp đính kèm"></ul>
             <div id="examples" class="examples" aria-label="Prompt mẫu"></div>
 
             <details class="options">
@@ -97,6 +106,7 @@
             <label class="check inline"><input type="checkbox" id="autoscroll" checked /> Tự cuộn</label>
           </div>
           <p id="job-prompt" class="job-prompt" hidden></p>
+          <ul id="job-attachments" class="attachments compact" aria-label="Tệp đính kèm của lượt chạy" hidden></ul>
           <div id="log" class="log" tabindex="0" aria-label="Nhật ký agent"></div>
         </section>
       </div>

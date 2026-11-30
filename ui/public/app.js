@@ -24,8 +24,19 @@ const els = {
   elapsed: $("#elapsed"),
   autoscroll: $("#autoscroll"),
   jobPrompt: $("#job-prompt"),
+  jobAttachments: $("#job-attachments"),
   log: $("#log"),
+  dropzone: $("#dropzone"),
+  fileInput: $("#file-input"),
+  pickFiles: $("#pick-files"),
+  attachments: $("#attachments"),
 };
+
+const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp", ".gif"];
+const VIDEO_EXT = [".mp4", ".mov", ".webm", ".mkv", ".m4v", ".avi"];
+const MAX_ATTACHMENTS = 10;
+const MAX_IMAGE_BYTES = 50 * 1024 ** 2;
+const MAX_VIDEO_BYTES = 4 * 1024 ** 3;
 
 const EXAMPLES = [
   "Làm phim tài liệu tiếng Anh 60 giây giải thích vì sao có thuỷ triều, giọng bm_george.",
@@ -42,7 +53,7 @@ const STATUS_TEXT = {
 };
 
 const MAX_DOM_LINES = 4000;
-const state = { agents: [], currentJob: null, events: null, timer: null, previewPath: null };
+const state = { agents: [], currentJob: null, events: null, timer: null, previewPath: null, attachments: [] };
 
 async function api(url, options = {}) {
   const response = await fetch(url, {
@@ -66,7 +77,8 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-const formatBytes = (bytes) => (bytes >= 1e9 ? `${(bytes / 1e9).toFixed(2)} GB` : `${(bytes / 1e6).toFixed(1)} MB`);
+const formatBytes = (bytes) =>
+  bytes >= 1e9 ? `${(bytes / 1e9).toFixed(2)} GB` : bytes >= 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1e3))} KB`;
 const formatTime = (ms) => new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short" }).format(ms);
 
 function formatDuration(ms) {
@@ -79,6 +91,217 @@ function formatDuration(ms) {
 function showError(message) {
   els.formError.textContent = message;
   els.formError.hidden = !message;
+}
+
+// Attachments
+const mediaUrl = (relPath) => `/media?path=${encodeURIComponent(relPath)}`;
+const extensionOf = (name) => (/\.[^.]+$/.exec(name.toLowerCase()) ?? [""])[0];
+
+function fileKind(name) {
+  const ext = extensionOf(name);
+  if (IMAGE_EXT.includes(ext)) return "image";
+  if (VIDEO_EXT.includes(ext)) return "video";
+  return null;
+}
+
+function isUploading() {
+  return state.attachments.some((item) => item.status === "uploading");
+}
+
+function persistAttachments() {
+  const ids = state.attachments.filter((item) => item.status === "ready").map((item) => item.upload.id);
+  localStorage.setItem("cinema.attachments", JSON.stringify(ids));
+}
+
+function attachmentThumb(kind, poster) {
+  if (poster) return el("img", { class: "thumb", src: mediaUrl(poster), alt: "", loading: "lazy" });
+  return el("span", { class: "thumb placeholder", "aria-hidden": "true" }, kind === "video" ? "▶" : "▣");
+}
+
+function attachmentMeta(item) {
+  if (item.status === "uploading") {
+    return item.progress >= 1 ? "Đang phân tích…" : `Đang tải lên ${Math.round(item.progress * 100)}%`;
+  }
+  if (item.status === "error") return item.error;
+  const upload = item.upload;
+  const parts = [upload.kind === "image" ? "Ảnh" : "Video", formatBytes(upload.size)];
+  if (upload.width) parts.push(`${upload.width}×${upload.height}`);
+  if (upload.duration) parts.push(formatDuration(upload.duration * 1000));
+  if (upload.kind === "video") parts.push(`${upload.frames.length} khung hình cho AI`);
+  return parts.join(" · ");
+}
+
+function renderAttachments() {
+  els.attachments.replaceChildren(
+    ...state.attachments.map((item) =>
+      el(
+        "li",
+        { class: `attachment ${item.status}` },
+        attachmentThumb(item.kind, item.upload?.poster),
+        el(
+          "div",
+          { class: "attachment-body" },
+          el("span", { class: "attachment-name", title: item.name }, item.name),
+          el("span", { class: "attachment-meta" }, attachmentMeta(item)),
+          item.status === "uploading"
+            ? el("progress", { max: "1", value: String(item.progress), "aria-label": `Tiến độ tải ${item.name}` })
+            : null,
+        ),
+        el(
+          "button",
+          { type: "button", class: "remove", "aria-label": `Bỏ ${item.name}`, onclick: () => removeAttachment(item) },
+          "×",
+        ),
+      ),
+    ),
+  );
+  updateControls();
+}
+
+function uploadFile(item) {
+  const xhr = new XMLHttpRequest();
+  item.xhr = xhr;
+  xhr.open("POST", `/api/uploads?name=${encodeURIComponent(item.name)}`);
+  xhr.setRequestHeader("Content-Type", "application/octet-stream");
+  xhr.upload.addEventListener("progress", (event) => {
+    if (!event.lengthComputable) return;
+    item.progress = event.loaded / event.total;
+    renderAttachments();
+  });
+  xhr.addEventListener("load", () => {
+    let data = {};
+    try {
+      data = JSON.parse(xhr.responseText);
+    } catch {
+      // Non-JSON error bodies fall through to the status message below.
+    }
+    if (xhr.status === 201 && data.upload) {
+      item.status = "ready";
+      item.upload = data.upload;
+      item.kind = data.upload.kind;
+    } else {
+      item.status = "error";
+      item.error = data.error || `Lỗi ${xhr.status}`;
+    }
+    item.xhr = null;
+    persistAttachments();
+    renderAttachments();
+  });
+  xhr.addEventListener("error", () => {
+    item.status = "error";
+    item.error = "Mất kết nối khi tải lên.";
+    item.xhr = null;
+    renderAttachments();
+  });
+  xhr.send(item.file);
+}
+
+function addFiles(fileList) {
+  showError("");
+  const problems = [];
+  for (const file of fileList) {
+    const kind = fileKind(file.name) ?? (file.type.startsWith("image/") && IMAGE_EXT.includes(`.${file.type.split("/")[1]}`) ? "image" : null);
+    if (!kind) {
+      problems.push(`${file.name}: định dạng không hỗ trợ`);
+      continue;
+    }
+    if (file.size > (kind === "image" ? MAX_IMAGE_BYTES : MAX_VIDEO_BYTES)) {
+      problems.push(`${file.name}: quá lớn`);
+      continue;
+    }
+    if (state.attachments.length >= MAX_ATTACHMENTS) {
+      problems.push(`Chỉ đính kèm tối đa ${MAX_ATTACHMENTS} tệp`);
+      break;
+    }
+    // Pasted screenshots have no extension; give them one so the server accepts them.
+    const name = fileKind(file.name) ? file.name : `${file.name || "pasted"}.${file.type.split("/")[1]}`;
+    const item = { key: crypto.randomUUID(), file, name, kind, status: "uploading", progress: 0 };
+    state.attachments.push(item);
+    uploadFile(item);
+  }
+  if (problems.length) showError(problems.join(". "));
+  renderAttachments();
+}
+
+async function removeAttachment(item) {
+  state.attachments = state.attachments.filter((other) => other !== item);
+  item.xhr?.abort();
+  persistAttachments();
+  renderAttachments();
+  if (item.status === "ready") {
+    await api(`/api/uploads/${encodeURIComponent(item.upload.id)}`, { method: "DELETE" }).catch(() => {});
+  }
+}
+
+async function restoreAttachments() {
+  let ids = [];
+  try {
+    ids = JSON.parse(localStorage.getItem("cinema.attachments") ?? "[]");
+  } catch {
+    ids = [];
+  }
+  const restored = await Promise.all(
+    ids.map((id) => api(`/api/uploads/${encodeURIComponent(id)}`).then((data) => data.upload).catch(() => null)),
+  );
+  state.attachments = restored
+    .filter(Boolean)
+    .map((upload) => ({ key: upload.id, name: upload.name, kind: upload.kind, status: "ready", progress: 1, upload }));
+  persistAttachments();
+  renderAttachments();
+}
+
+function setupAttachments() {
+  els.pickFiles.addEventListener("click", () => els.fileInput.click());
+  els.fileInput.addEventListener("change", () => {
+    addFiles([...els.fileInput.files]);
+    els.fileInput.value = "";
+  });
+  let depth = 0;
+  const hasFiles = (event) => [...(event.dataTransfer?.types ?? [])].includes("Files");
+  els.form.addEventListener("dragenter", (event) => {
+    if (!hasFiles(event)) return;
+    depth += 1;
+    els.dropzone.classList.add("dragging");
+  });
+  els.form.addEventListener("dragleave", () => {
+    depth = Math.max(0, depth - 1);
+    if (!depth) els.dropzone.classList.remove("dragging");
+  });
+  els.form.addEventListener("dragover", (event) => {
+    if (hasFiles(event)) event.preventDefault();
+  });
+  els.form.addEventListener("drop", (event) => {
+    if (!hasFiles(event)) return;
+    event.preventDefault();
+    depth = 0;
+    els.dropzone.classList.remove("dragging");
+    addFiles([...event.dataTransfer.files]);
+  });
+  els.prompt.addEventListener("paste", (event) => {
+    const files = [...(event.clipboardData?.files ?? [])];
+    if (!files.length) return;
+    event.preventDefault();
+    addFiles(files);
+  });
+}
+
+function renderJobAttachments(job) {
+  const items = job.attachments ?? [];
+  els.jobAttachments.hidden = !items.length;
+  els.jobAttachments.replaceChildren(
+    ...items.map((item) =>
+      el(
+        "li",
+        { class: "attachment" },
+        el(
+          "a",
+          { href: mediaUrl(item.path), target: "_blank", rel: "noopener", title: item.name },
+          attachmentThumb(item.kind, item.poster),
+        ),
+        el("span", { class: "attachment-name", title: item.name }, item.name),
+      ),
+    ),
+  );
 }
 
 // Agents
@@ -215,7 +438,7 @@ async function loadJobs() {
                 "span",
                 { class: "item-meta" },
                 el("span", { class: `dot ${job.status}` }),
-                `${STATUS_TEXT[job.status] ?? job.status} · ${job.agentLabel} · ${formatTime(job.startedAt)}`,
+                `${STATUS_TEXT[job.status] ?? job.status} · ${job.agentLabel}${job.attachments?.length ? ` · ${job.attachments.length} tệp` : ""} · ${formatTime(job.startedAt)}`,
               ),
             ),
           ),
@@ -231,8 +454,9 @@ function isRunning() {
 
 function updateControls() {
   const running = isRunning();
-  els.run.disabled = running || !selectedAgent();
-  els.run.textContent = running ? "Đang chạy…" : "Chạy";
+  const uploading = isUploading();
+  els.run.disabled = running || uploading || !selectedAgent();
+  els.run.textContent = running ? "Đang chạy…" : uploading ? "Đang tải tệp…" : "Chạy";
   els.cancel.hidden = !running;
 }
 
@@ -249,6 +473,7 @@ function applyJob(job) {
   els.status.className = `badge ${job.status}`;
   els.jobPrompt.textContent = `${job.agentLabel}${job.model ? ` (${job.model})` : ""}: ${job.prompt}`;
   els.jobPrompt.hidden = false;
+  renderJobAttachments(job);
   renderJobVideos(job);
   updateElapsed();
   clearInterval(state.timer);
@@ -328,6 +553,10 @@ async function submit(event) {
     showError("Chưa có agent nào khả dụng.");
     return;
   }
+  if (isUploading()) {
+    showError("Hãy chờ tải tệp xong.");
+    return;
+  }
   els.run.disabled = true;
   try {
     const { job } = await api("/api/jobs", {
@@ -338,8 +567,13 @@ async function submit(event) {
         model: els.model.value.trim(),
         fullAccess: els.fullAccess.checked,
         autoApprove: els.autoApprove.checked,
+        attachments: state.attachments.filter((item) => item.status === "ready").map((item) => item.upload.id),
       }),
     });
+    // The run now owns these uploads; start the next request with an empty tray.
+    state.attachments = [];
+    persistAttachments();
+    renderAttachments();
     state.currentJob = null;
     els.log.replaceChildren();
     applyJob(job);
@@ -394,6 +628,7 @@ function setupForm() {
     ),
   );
   els.form.addEventListener("submit", submit);
+  setupAttachments();
   els.cancel.addEventListener("click", cancel);
   els.refreshAgents.addEventListener("click", () => loadAgents(true));
   els.refreshVideos.addEventListener("click", loadVideos);
@@ -402,6 +637,7 @@ function setupForm() {
 async function init() {
   setupForm();
   loadVideos();
+  restoreAttachments();
   const [, jobsData] = await Promise.all([loadAgents(), loadJobs().catch(() => null)]);
   const resume = jobsData?.activeJobId ?? jobsData?.jobs[0]?.id;
   if (resume) await openJob(resume).catch(() => {});

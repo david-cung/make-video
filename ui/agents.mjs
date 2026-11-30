@@ -127,12 +127,22 @@ export function validateModel(model) {
   return model;
 }
 
-export function buildAgentArgs(agent, { instruction, model, fullAccess, root }) {
+export function supportsImages(agent) {
+  if (agent.id === "codex") return agent.help.includes("--image");
+  if (agent.id === "copilot") return agent.help.includes("--attachment");
+  return false;
+}
+
+export function buildAgentArgs(agent, { instruction, model, fullAccess, root, images = [] }) {
   const supports = (flag) => agent.help.includes(flag);
+  const attach = supportsImages(agent) ? images : [];
   const args = [];
   switch (agent.id) {
     case "codex":
-      args.push("exec", "--skip-git-repo-check", "-C", root);
+      args.push("exec");
+      // --image takes several values, so each one is followed by a flag rather than the prompt.
+      for (const image of attach) args.push("-i", image);
+      args.push("--skip-git-repo-check", "-C", root);
       if (supports("--color")) args.push("--color", "never");
       if (fullAccess) args.push("--dangerously-bypass-approvals-and-sandbox");
       else args.push("-s", "workspace-write");
@@ -141,6 +151,7 @@ export function buildAgentArgs(agent, { instruction, model, fullAccess, root }) 
       break;
     case "copilot":
       args.push("-p", instruction);
+      for (const image of attach) args.push("--attachment", image);
       args.push(fullAccess && supports("--yolo") ? "--yolo" : "--allow-all-tools");
       if (supports("--no-ask-user")) args.push("--no-ask-user");
       if (supports("--no-color")) args.push("--no-color");
