@@ -1,3 +1,5 @@
+import { setupYouTube } from "./youtube.js";
+
 const $ = (selector) => document.querySelector(selector);
 
 const els = {
@@ -19,6 +21,7 @@ const els = {
   playerEmpty: $("#player-empty"),
   previewName: $("#preview-name"),
   download: $("#download"),
+  youtube: $("#youtube-open"),
   jobVideos: $("#job-videos"),
   status: $("#status"),
   elapsed: $("#elapsed"),
@@ -364,6 +367,7 @@ function previewVideo(video, { autoplay = false } = {}) {
   els.previewName.textContent = `${video.path} · ${formatBytes(video.size)}`;
   els.download.href = `/media?${query}&download=1`;
   els.download.hidden = false;
+  els.youtube.hidden = !/\.(mp4|mov|webm)$/i.test(video.path);
   for (const chip of document.querySelectorAll("[data-video-path]")) {
     chip.classList.toggle("active", chip.dataset.videoPath === video.path);
   }
@@ -636,6 +640,7 @@ function setupForm() {
 
 async function init() {
   setupForm();
+  setupYouTube(() => state.previewPath);
   loadVideos();
   restoreAttachments();
   const [, jobsData] = await Promise.all([loadAgents(), loadJobs().catch(() => null)]);

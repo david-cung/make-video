@@ -76,6 +76,15 @@ The narration, shot timing and English SRT are written together in the working d
 - **Tự duyệt preview** lets the agent approve its own preview and render the final film. Turn it off to stop after a short preview MP4.
 - Only one run executes at a time, and **Dừng** stops the agent and its child processes. The server listens on `127.0.0.1` only and rejects requests from other hosts or origins. The full log and run metadata stay in `.cache/ui-jobs/<id>/`.
 
+### Upload an export to YouTube
+
+1. Enable YouTube Data API v3 in your [Google Cloud project](https://console.cloud.google.com/apis/library/youtube.googleapis.com). Set up the OAuth consent screen and create an OAuth client of type **Desktop app**. If the consent screen is in testing, add the Google account used by your channel as a test user. [Google desktop OAuth guide](https://developers.google.com/identity/protocols/oauth2/native-app)
+2. Save the downloaded client JSON to `.cache/youtube/client.json` or start the UI with `YOUTUBE_OAUTH_CLIENT_FILE` set to the file path. OAuth tokens live in memory for the local browser session. Connect again after restarting the server.
+3. In **Thư viện video**, open an export and choose **Đăng lên YouTube**. Connect the destination channel, enter the title and description, and select the visibility and audience. The form defaults to **Riêng tư**. It suggests a matching SRT beside the video and a matching JPEG or PNG beside the video or in its `thumbnails/` folder.
+4. Select **Xem lại trước khi tải lên**, then certify the reviewed upload and select **Duyệt và tải lên**. The upload starts only after that confirmation. YouTube processes the private upload before Cinema Studio attaches a thumbnail. If you approved a different visibility or a schedule, Cinema Studio applies it after the selected attachments succeed. A failed attachment leaves the uploaded video private and provides its Studio link.
+
+Uploading sends the selected export, metadata and optional files to YouTube under the [YouTube Terms of Service](https://www.youtube.com/t/terms) and [Google Privacy Policy](https://policies.google.com/privacy). **Ngắt kết nối** clears the local session. You can revoke access in [Google Account connections](https://myaccount.google.com/connections).
+
 ## Side Street Specials animation studio
 
 The studio has a separate entrypoint under [animation-studio](animation-studio/docs/stack-and-reference.md). It uses reusable SVG actors, frame-based motion, local TTS and Rhubarb dialogue cues. The tabletop release gate measures the hand trajectory before any pilot render. The model-independent authored episode remains the reproducible pilot source.

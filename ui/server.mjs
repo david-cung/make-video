@@ -17,6 +17,7 @@ import {
   validateModel,
 } from "./agents.mjs";
 import { createUploadStore, describeAttachments, visionImages } from "./uploads.mjs";
+import { createYouTubeRoutes } from "./youtube.mjs";
 
 const ROOT = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 const OUTPUT_DIR = path.join(ROOT, "output");
@@ -46,6 +47,7 @@ const STATIC_FILES = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/index.html": ["index.html", "text/html; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
+  "/youtube.js": ["youtube.js", "text/javascript; charset=utf-8"],
   "/styles.css": ["styles.css", "text/css; charset=utf-8"],
 };
 
@@ -53,6 +55,10 @@ const jobs = new Map();
 let activeJob = null;
 let agentsPromise = null;
 const uploads = createUploadStore({ root: ROOT, dir: UPLOADS_DIR });
+const youtube = createYouTubeRoutes({
+  root: ROOT, output: OUTPUT_DIR, readJson, sendJson,
+  clientFile: process.env.YOUTUBE_OAUTH_CLIENT_FILE || path.join(ROOT, ".cache", "youtube", "client.json"),
+});
 
 function getAgents(refresh = false) {
   if (!agentsPromise || refresh) agentsPromise = detectAgents();
@@ -473,6 +479,7 @@ async function handle(req, res) {
     return serveStatic(res, ...STATIC_FILES[pathname]);
   }
   if ((method === "GET" || method === "HEAD") && pathname === "/media") return serveMedia(req, res, url);
+  if (pathname.startsWith("/api/youtube/")) return youtube(req, res, url);
 
   if (method === "GET" && pathname === "/api/agents") {
     const agents = await getAgents(url.searchParams.has("refresh"));

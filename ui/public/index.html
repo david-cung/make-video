@@ -90,6 +90,7 @@
             <h2 id="preview-title">Xem trước</h2>
             <span id="preview-name" class="muted ellipsis"></span>
             <a id="download" class="button small" hidden>Tải xuống</a>
+            <button type="button" id="youtube-open" class="button small" hidden>Đăng lên YouTube</button>
           </div>
           <div class="player">
             <video id="player" controls preload="metadata" playsinline hidden></video>
@@ -111,5 +112,93 @@
         </section>
       </div>
     </main>
+    <dialog id="youtube-dialog" class="youtube-dialog" aria-labelledby="youtube-title">
+      <header class="panel-head">
+        <h2 id="youtube-title">Đăng lên YouTube</h2>
+        <button type="button" id="youtube-close" class="button small">Đóng</button>
+      </header>
+      <p id="youtube-video" class="muted small"></p>
+      <details class="youtube-preview">
+        <summary>Xem lại video đã chọn</summary>
+        <video id="youtube-player" controls preload="none" playsinline></video>
+      </details>
+      <p id="youtube-status" class="small" role="status" aria-live="polite"></p>
+      <p id="youtube-error" class="error" role="alert" hidden></p>
+      <div id="youtube-account" class="youtube-account" hidden>
+        <span id="youtube-channel"></span>
+        <button type="button" id="youtube-disconnect" class="link">Ngắt kết nối</button>
+      </div>
+      <button type="button" id="youtube-connect" class="primary" hidden>Kết nối kênh YouTube</button>
+      <progress id="youtube-progress" max="1" value="0" hidden></progress>
+      <a id="youtube-studio" target="_blank" rel="noopener noreferrer" hidden>Mở trong YouTube Studio</a>
+
+      <form id="youtube-form" hidden>
+        <label for="youtube-name" class="field-label">Tiêu đề</label>
+        <input id="youtube-name" type="text" required maxlength="100" />
+        <label for="youtube-description" class="field-label">Mô tả</label>
+        <textarea id="youtube-description" rows="4" maxlength="5000"></textarea>
+        <div class="youtube-fields">
+          <label class="field-label" for="youtube-privacy">Chế độ hiển thị
+            <select id="youtube-privacy">
+              <option value="private">Riêng tư</option>
+              <option value="unlisted">Không công khai</option>
+              <option value="public">Công khai sau khi tải lên</option>
+              <option value="scheduled">Hẹn giờ công khai</option>
+            </select>
+          </label>
+          <label id="youtube-date-field" class="field-label" for="youtube-date" hidden>Ngày giờ theo máy này
+            <input id="youtube-date" type="datetime-local" />
+          </label>
+          <label class="field-label" for="youtube-kids">Dành cho trẻ em
+            <select id="youtube-kids" required>
+              <option value="">Chọn đối tượng</option>
+              <option value="no">Không</option>
+              <option value="yes">Có</option>
+            </select>
+          </label>
+          <label class="field-label" for="youtube-language">Ngôn ngữ
+            <input id="youtube-language" type="text" list="youtube-languages" required maxlength="35" spellcheck="false" />
+            <datalist id="youtube-languages">
+              <option value="es-ES">Tiếng Tây Ban Nha (Tây Ban Nha)</option>
+              <option value="en">Tiếng Anh</option>
+              <option value="vi">Tiếng Việt</option>
+            </datalist>
+          </label>
+          <label class="field-label" for="youtube-synthetic">Nội dung biến đổi hoặc tổng hợp
+            <select id="youtube-synthetic">
+              <option value="">Để trống</option>
+              <option value="yes">Có</option>
+              <option value="no">Không</option>
+            </select>
+          </label>
+          <label class="field-label" for="youtube-thumb">Thumbnail
+            <select id="youtube-thumb"></select>
+          </label>
+          <label class="field-label" for="youtube-caption">Phụ đề SRT
+            <select id="youtube-caption"></select>
+          </label>
+        </div>
+        <img id="youtube-thumb-preview" alt="Thumbnail đã chọn" hidden />
+        <div class="actions">
+          <button type="submit" id="youtube-review" class="primary">Xem lại trước khi tải lên</button>
+        </div>
+      </form>
+
+      <section id="youtube-confirmation" aria-labelledby="youtube-confirm-title" hidden>
+        <h3 id="youtube-confirm-title">Xác nhận tải lên</h3>
+        <dl id="youtube-review-details"></dl>
+        <label class="check">
+          <input type="checkbox" id="youtube-approved" />
+          <span>Mình đã duyệt video và xác nhận nội dung tuân thủ
+            <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Điều khoản YouTube</a>
+            và <a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/" target="_blank" rel="noopener noreferrer">Nguyên tắc cộng đồng</a>.
+          </span>
+        </label>
+        <div class="actions">
+          <button type="button" id="youtube-back" class="button">Sửa thông tin</button>
+          <button type="button" id="youtube-upload" class="primary" disabled>Duyệt và tải lên</button>
+        </div>
+      </section>
+    </dialog>
   </body>
 </html>

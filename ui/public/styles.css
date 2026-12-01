@@ -636,3 +636,125 @@ button:focus-visible,
 .attachments.compact .attachment {
   grid-template-columns: auto minmax(0, 9rem);
 }
+
+.youtube-dialog {
+  width: min(680px, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  padding: 1.25rem;
+}
+
+.youtube-dialog::backdrop {
+  background: #07080bd0;
+}
+
+.youtube-dialog h2,
+.youtube-dialog h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.youtube-dialog header {
+  justify-content: space-between;
+}
+
+.youtube-dialog textarea {
+  min-height: 5rem;
+}
+
+.youtube-preview {
+  margin: 0.65rem 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.youtube-preview summary {
+  cursor: pointer;
+}
+
+#youtube-player {
+  display: block;
+  width: 100%;
+  max-height: 36vh;
+  margin-top: 0.5rem;
+  background: #05060a;
+  border-radius: 9px;
+}
+
+.youtube-dialog form > .field-label {
+  margin-top: 0.75rem;
+}
+
+.youtube-dialog select,
+.youtube-dialog input[type="datetime-local"] {
+  display: block;
+  width: 100%;
+  padding: 0.64rem 0.75rem;
+  color: var(--text);
+  font: inherit;
+  background: #0f1219;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.youtube-fields {
+  margin-top: 0.7rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 0.5rem 0.85rem;
+}
+
+.youtube-account {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.youtube-dialog dl {
+  display: grid;
+  grid-template-columns: minmax(5rem, 25%) minmax(0, 1fr);
+  gap: 0.35rem 0.75rem;
+  margin: 0.75rem 0;
+}
+
+.youtube-dialog dt {
+  color: var(--muted);
+}
+
+.youtube-dialog dd,
+#youtube-video,
+#youtube-error {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+.youtube-dialog a {
+  color: var(--info);
+}
+
+#youtube-thumb-preview {
+  display: block;
+  max-height: 115px;
+  max-width: 180px;
+  border-radius: 7px;
+}
+
+#youtube-progress {
+  width: 100%;
+}
+
+#youtube-open {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 650px) {
+  .panel-head:has(#youtube-open) {
+    flex-wrap: wrap;
+  }
+}
