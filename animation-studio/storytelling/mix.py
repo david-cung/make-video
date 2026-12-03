@@ -76,14 +76,14 @@ def save(path,x):
         f.writeframes((np.clip(x,-.999,.999)*32767).astype("<i2").tobytes())
 
 
-def master(source,output,stats):
+def master(source,output,stats,*,target=-15.5,peak=-1.7):
     with wave.open(str(source),"rb") as f:
         n=f.getnframes()
     p=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",str(source),"-af",
-                      "loudnorm=I=-15.5:TP=-1.7:LRA=10:print_format=json","-f","null","-"],
+                      f"loudnorm=I={target}:TP={peak}:LRA=10:print_format=json","-f","null","-"],
                      check=True,stderr=subprocess.PIPE,text=True)
     raw=json.loads(re.search(r"\{\s*\"input_i\"[\s\S]+?\}",p.stderr).group())
-    opt=f"loudnorm=I=-15.5:TP=-1.7:LRA=10:measured_I={raw['input_i']}:measured_TP={raw['input_tp']}:measured_LRA={raw['input_lra']}:measured_thresh={raw['input_thresh']}:offset={raw['target_offset']}:linear=true"
+    opt=f"loudnorm=I={target}:TP={peak}:LRA=10:measured_I={raw['input_i']}:measured_TP={raw['input_tp']}:measured_LRA={raw['input_lra']}:measured_thresh={raw['input_thresh']}:offset={raw['target_offset']}:linear=true"
     ff("-i",source,"-af",f"{opt},aresample={RATE},atrim=end_sample={n},asetpts=N/SR/TB","-c:a","pcm_s16le",output)
     write(stats,raw)
 
